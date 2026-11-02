@@ -133,7 +133,7 @@ const UI_KIT_IMG = "img-24.webp";
 CASE_IMAGES.push(UI_KIT_IMG);
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: true, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
+  { id: "tutor", file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "Design do assistente de IA do Hotmart Club, do zero ao lançamento.", en: "Designing Hotmart Club's AI assistant, from zero to launch." },
     cs: {
