@@ -166,6 +166,7 @@ const AURELIA_PROTOS = [
   "https://claude.ai/artifact/MtsYZVqa81DFyFqZFuPhWH",
 ];
 const protoUrl = (i) => (typeof i === "string" ? i : AURELIA_PROTOS[i] + (lang === "en" ? "#play-MainEN" : "#play-Main"));
+const co = (p) => (typeof p.company === "string" ? p.company : p.company[lang]);
 const HOMEAPP_CASE_URL = "https://claude.ai/artifact/5mFk93f59sK72GiEoYbCzH";
 const HOMEAPP_IMGS = { cover: "img-41.jpg", thumb: "img-42.jpg", atual: "img-43.jpg", a: "img-44.jpg", b: "img-45.jpg", c: "img-46.jpg" };
 const AURELIA_COVER_IMAGE = "img-38.jpg";
@@ -458,15 +459,15 @@ const projects = [
       ],
     },
   },
-  { id: "home-app-hotmart", file: "home-app.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, thumb: HOMEAPP_IMGS.thumb,
+  { id: "home-app-hotmart", file: "home-app.app", company: { pt: "Hotmart · estudo independente", en: "Hotmart · independent study" }, year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, thumb: HOMEAPP_IMGS.thumb,
     title: { pt: "Home do app Hotmart", en: "Hotmart app home" },
     desc: { pt: "Redesign da home do app para o comprador voltar: criadores, retomada e o próximo produto numa tela só.", en: "Redesigning the app home so buyers come back: creators, resuming and the next product on one screen." },
     cs: {
-      eyebrow: { pt: "Estudo de caso · home do app Hotmart · visão do comprador · novembro de 2026", en: "Case study · Hotmart app home · buyer view · November 2026" },
+      eyebrow: { pt: "Estudo de caso independente · home do app Hotmart · novembro de 2026", en: "Independent case study · Hotmart app home · November 2026" },
       title: { pt: "A home que faz o comprador voltar", en: "The home that brings buyers back" },
       subtitle: { pt: "Conteúdos para continuar, criadores para acompanhar e o próximo produto certo, físico ou digital, numa tela só.", en: "Content to resume, creators to follow and the right next product, physical or digital, on one screen." },
       meta: [
-        { l: { pt: "Papel", en: "Role" }, v: { pt: "Product design end-to-end (estudo de caso)", en: "End-to-end product design (case study)" } },
+        { l: { pt: "Papel", en: "Role" }, v: { pt: "Product design end-to-end, estudo independente feito depois da minha saída da Hotmart", en: "End-to-end product design, an independent study done after I left Hotmart" } },
         { l: { pt: "Escopo", en: "Scope" }, v: { pt: "Home do app, visão do comprador", en: "App home, buyer view" } },
         { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 versões por estado de usuário, protótipo navegável, motion e métricas", en: "3 versions by user state, clickable prototype, motion and metrics" } },
         { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "App mobile iOS e Android, modos claro e escuro", en: "iOS and Android mobile app, light and dark mode" } },
@@ -1195,9 +1196,9 @@ function renderProjectsGrid() {
       const img2 = p.coverImage || p.thumb;
       return `
       <li data-reveal style="--rd:${((i % 2) * 0.08).toFixed(2)}s">
-        <button class="fold" data-project-tile="${p.id}" aria-label="${p.title[lang]} — ${p.company}, ${p.year}" style="--fback:${c.back}; --ffront:${c.front}; --fink:${c.ink}">
+        <button class="fold" data-project-tile="${p.id}" aria-label="${p.title[lang]} — ${co(p)}, ${p.year}" style="--fback:${c.back}; --ffront:${c.front}; --fink:${c.ink}">
           <span class="back" aria-hidden="true"></span>
-          <span class="tab" aria-hidden="true">${n} · ${p.company}</span>
+          <span class="tab" aria-hidden="true">${n} · ${co(p)}</span>
           ${img1 ? `<img class="p1" src="${img1}" alt="" loading="lazy"><img class="p2" src="${img2}" alt="" loading="lazy">` : ""}
           <span class="front">
             <span style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px">
@@ -1209,7 +1210,7 @@ function renderProjectsGrid() {
               <span style="font:500 15px/1.4 'Inter',sans-serif; letter-spacing:-.03em; opacity:.85">${p.desc[lang]}</span>
             </span>
             <span style="display:flex; justify-content:space-between; align-items:center; gap:12px">
-              <span style="font:600 13px/1.2 'Inter',sans-serif; letter-spacing:-.02em; opacity:.85">${p.company} · ${p.year}</span>
+              <span style="font:600 13px/1.2 'Inter',sans-serif; letter-spacing:-.02em; opacity:.85">${co(p)} · ${p.year}</span>
               <span class="go" aria-hidden="true">${arrow}</span>
             </span>
           </span>
@@ -1335,7 +1336,7 @@ function renderRelatedProjects(p) {
               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/0"></div>
               <div class="absolute bottom-0 left-0 right-0 p-5 md:p-6">
                 <p class="font-mono text-white text-lg md:text-xl font-medium">${o.title[lang]}</p>
-                <p class="font-mono text-white/60 text-[11px] mt-1">${o.company} · ${o.year}</p>
+                <p class="font-mono text-white/60 text-[11px] mt-1">${co(o)} · ${o.year}</p>
               </div>
             </div>`
             )
@@ -1633,7 +1634,7 @@ function csSection(s) {
 }
 
 function renderProjectHeader(p) {
-  const eyebrow = p.cs ? p.cs.eyebrow[lang] : `${p.company} · ${p.year}`;
+  const eyebrow = p.cs ? p.cs.eyebrow[lang] : `${co(p)} · ${p.year}`;
   const title = p.cs ? p.cs.title[lang] : p.title[lang];
   const subtitle = p.cs ? p.cs.subtitle[lang] : p.desc[lang];
   return `
