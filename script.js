@@ -50,6 +50,10 @@ const dict = {
     gate_submit: "Entrar",
     gate_error: "Senha incorreta — tente de novo.",
     back_label: "Voltar",
+    proto_open: "Navegar no protótipo",
+    proto_all: "Ver os protótipos",
+    proto_recommended: "Recomendada",
+    proto_note: "Abre numa nova aba. Funciona melhor no computador.",
     meta_year: "Ano",
     meta_industry: "Indústria",
     meta_service: "Serviço",
@@ -105,6 +109,10 @@ const dict = {
     gate_submit: "Enter",
     gate_error: "Wrong password — try again.",
     back_label: "Back",
+    proto_open: "Open the prototype",
+    proto_all: "See the prototypes",
+    proto_recommended: "Recommended",
+    proto_note: "Opens in a new tab. Works best on desktop.",
     meta_year: "Year",
     meta_industry: "Industry",
     meta_service: "Service",
@@ -152,6 +160,12 @@ CASE_IMAGES.push(PARTNER_DASHBOARD_IMG);
 const UI_KIT_IMG = "img-24.webp";
 CASE_IMAGES.push(UI_KIT_IMG);
 const AURELIA_IMGS = ["img-34.jpg", "img-35.jpg", "img-36.jpg", "img-37.jpg", "img-38.jpg", "img-39.jpg", "img-40.jpg"];
+const AURELIA_PROTOS = [
+  "https://claude.ai/artifact/Rx9vG6ALmkCjXjfSBjMypv",
+  "https://claude.ai/artifact/K2p3MqQziYc2sBa164o2it",
+  "https://claude.ai/artifact/MtsYZVqa81DFyFqZFuPhWH",
+];
+const protoUrl = (i) => AURELIA_PROTOS[i] + (lang === "en" ? "#play-MainEN" : "#play-Main");
 const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
@@ -363,6 +377,7 @@ const projects = [
         {
           num: "05",
           title: { pt: "Direção 01 · Espaço de trabalho", en: "Direction 01 · Workspace" },
+          proto: 0,
           body: {
             pt: [
               "Um dashboard clássico de operação vestido como um hotel cinco estrelas. A fila de triagem fica ao lado do caso completo do hóspede, então o concierge compara as duas opções de barco, orienta a IA num chat lateral e envia sem sair da tela.",
@@ -378,6 +393,7 @@ const projects = [
         {
           num: "06",
           title: { pt: "Direção 02 · Fluxo guiado", en: "Direction 02 · Guided flow" },
+          proto: 1,
           body: {
             pt: [
               "Cada caso vira uma sequência calma: Entender, Decidir, Seu contexto, Mensagem, Continuar. Uma pergunta por tela faz com que nada seja pulado e toda regra do hotel seja aplicada do mesmo jeito, por qualquer pessoa. A Aurelia explica cada recomendação antes da escolha.",
@@ -393,6 +409,7 @@ const projects = [
         {
           num: "07",
           title: { pt: "Direção 03 · Conversas (a recomendada)", en: "Direction 03 · Conversations (recommended)" },
+          proto: 2,
           body: {
             pt: [
               "Cada hóspede é uma conversa com a Aurelia, num formato de mensagens que a equipe já conhece. Ela conta o que fez e traz cada decisão como um cartão no chat. Quando o concierge diz \"eles fazem 10 anos no domingo\", a recomendação, a mensagem e o perfil do hóspede se atualizam.",
@@ -421,6 +438,20 @@ const projects = [
             { title: { pt: "Quando escolher outra", en: "When to choose another" }, desc: { pt: "O espaço de trabalho se a maior parte do trabalho for triagem de rotina em alto volume; o fluxo guiado se a rotatividade for alta ou um erro tiver risco jurídico ou financeiro.", en: "The workspace if most work is routine triage at high volume; the guided flow if turnover is high or one mistake carries legal or financial risk." }, verdict: { pt: "Alternativas", en: "Alternatives" } },
           ],
           signal: { pt: "As metas de cada direção são hipóteses a validar num piloto, não resultados.", en: "Each direction's targets are hypotheses to validate in a pilot, not results." },
+        },
+        {
+          isPrototypes: true,
+          num: "09",
+          title: { pt: "Navegue nos protótipos", en: "Try the prototypes" },
+          body: {
+            pt: ["As três direções viraram protótipos navegáveis, com o mesmo cenário do casal VIP. Abra cada um, clique pelas telas e teste a decisão do barco."],
+            en: ["All three directions became clickable prototypes, with the same VIP couple scenario. Open each one, click through the screens and try the boat decision."],
+          },
+          protos: [
+            { i: 0, img: AURELIA_IMGS[0], name: { pt: "01 · Espaço de trabalho", en: "01 · Workspace" }, line: { pt: "Um dashboard clássico com personalidade de luxo.", en: "A classic dashboard with a luxury personality." } },
+            { i: 1, img: AURELIA_IMGS[2], name: { pt: "02 · Fluxo guiado", en: "02 · Guided flow" }, line: { pt: "Uma decisão por tela, passo a passo.", en: "One decision per screen, step by step." } },
+            { i: 2, img: AURELIA_IMGS[4], name: { pt: "03 · Conversas", en: "03 · Conversations" }, line: { pt: "Um chat com a Aurelia por hóspede, com ações ao lado.", en: "A chat with Aurelia per guest, with actions alongside." }, chosen: true },
+          ],
         },
       ],
     },
@@ -1188,8 +1219,41 @@ function renderProjectCTA() {
   `;
 }
 
+function protoButton(i, cls = "dark") {
+  return `<a class="btn ${cls}" href="${protoUrl(i)}" target="_blank" rel="noopener"><span class="roll"><span>${dict[lang].proto_open}</span></span> <span aria-hidden="true">↗</span></a>`;
+}
+
 function csSection(s) {
   const BREAKOUT = 'style="width:100vw;margin-left:calc(50% - 50vw);"';
+
+  if (s.isPrototypes) {
+    return `
+      <div id="prototypes" data-reveal class="mb-10 pb-10 last:mb-0 last:pb-0">
+        <p class="lbl mb-4">(${s.num})</p>
+        <h3 class="h3 mb-4" style="font-size:clamp(26px,2.6vw,36px)">${s.title[lang]}</h3>
+        ${s.body[lang].map((p) => `<p class="text-[16px] text-[var(--muted)] leading-relaxed mb-3">${p}</p>`).join("")}
+        <div ${BREAKOUT}>
+          <ul class="wrap" style="list-style:none; margin-top:32px; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px">
+            ${s.protos.map((p) => `
+              <li class="card" style="display:flex; flex-direction:column; gap:16px; padding:16px">
+                <a href="${protoUrl(p.i)}" target="_blank" rel="noopener" style="display:block; border-radius:12px; overflow:hidden" aria-label="${dict[lang].proto_open}: ${p.name[lang]}">
+                  <img src="${p.img}" alt="" loading="lazy" style="width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top left; display:block; transition:transform .5s var(--ease-out)" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform=''" />
+                </a>
+                <div style="display:flex; flex-direction:column; gap:6px; padding:0 8px">
+                  <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap">
+                    <span style="font:600 22px/1.1 'Inter',sans-serif; letter-spacing:-.04em">${p.name[lang]}</span>
+                    ${p.chosen ? `<span style="font:600 12px/1 'Inter',sans-serif; padding:7px 10px; border-radius:999px; background:var(--pop); color:#0B1A13">${dict[lang].proto_recommended}</span>` : ""}
+                  </div>
+                  <span class="txt soft">${p.line[lang]}</span>
+                </div>
+                <div style="padding:0 8px 8px; margin-top:auto">${protoButton(p.i)}</div>
+              </li>`).join("")}
+          </ul>
+          <p class="wrap txt mute" style="font-size:13px; margin-top:14px">${dict[lang].proto_note}</p>
+        </div>
+      </div>
+    `;
+  }
 
   if (s.isImage) {
     if (s.src) {
@@ -1420,6 +1484,7 @@ function csSection(s) {
       <h3 class="h3 mb-4" style="font-size:clamp(26px,2.6vw,36px)">${s.title[lang]}</h3>
       ${s.body[lang].map((p) => `<p class="text-[16px] text-[var(--muted)] leading-relaxed mb-3">${p}</p>`).join("")}
       ${extra}
+      ${s.proto !== undefined ? `<div style="margin-top:20px">${protoButton(s.proto, "ghost")}</div>` : ""}
     </div>
   `;
 }
@@ -1434,6 +1499,7 @@ function renderProjectHeader(p) {
         <p class="lbl mb-6">${eyebrow}</p>
         <h1 class="giant mb-6">${title}</h1>
         <p class="h2 mute max-w-3xl mb-10" style="font-weight:500; font-size:clamp(26px,3vw,40px)">${subtitle}</p>
+        ${p.cs && p.cs.sections.some((x) => x.isPrototypes) ? `<div class="mb-10"><button type="button" class="btn dark" data-goto-protos><span class="roll"><span>${dict[lang].proto_all}</span></span> <span aria-hidden="true">↓</span></button></div>` : ""}
         ${renderMetaGrid(p)}
       </div>
     </div>
@@ -1549,6 +1615,13 @@ function openProjectPage(id) {
 }
 
 function wireRelatedProjectClicks() {
+  document.querySelectorAll("[data-goto-protos]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const page = document.getElementById("projectPage");
+      const el = document.getElementById("prototypes");
+      if (el) page.scrollTo({ top: el.getBoundingClientRect().top + page.scrollTop - 80, behavior: "smooth" });
+    });
+  });
   document.querySelectorAll("[data-related-project]").forEach((card) => {
     card.addEventListener("click", () => openProjectPage(card.getAttribute("data-related-project")));
   });
