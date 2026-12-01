@@ -272,16 +272,16 @@ const projects = [
       ],
     },
   },
-  { id: "aurelia", file: "aurelia.app", company: "Enter", year: "2026", isProtected: false, gated: false, coverImage: AURELIA_COVER_IMAGE, thumb: AURELIA_THUMB,
+  { id: "aurelia", file: "aurelia.app", company: "Product design", year: "2026", isProtected: false, gated: false, coverImage: AURELIA_COVER_IMAGE, thumb: AURELIA_THUMB,
     title: { pt: "Aurelia", en: "Aurelia" },
     desc: { pt: "Três direções de produto para um concierge de hotel de luxo que supervisiona agentes de IA.", en: "Three product directions for a luxury-hotel concierge who oversees AI agents." },
     cs: {
-      eyebrow: { pt: "Desafio de product design · Enter · dezembro de 2026", en: "Product design home task · Enter · December 2026" },
+      eyebrow: { pt: "Desafio de product design · dezembro de 2026", en: "Product design home task · December 2026" },
       title: { pt: "Aurelia", en: "Aurelia" },
       subtitle: { pt: "Desenhando o momento humano num produto nativo de IA.", en: "Designing the human moment in an AI-native product." },
       meta: [
         { l: { pt: "Papel", en: "Role" }, v: { pt: "Product Designer (desafio individual)", en: "Product Designer (individual task)" } },
-        { l: { pt: "Contexto", en: "Context" }, v: { pt: "Desafio de product design da Enter", en: "Enter's product design home task" } },
+        { l: { pt: "Contexto", en: "Context" }, v: { pt: "Desafio de product design", en: "Product design home task" } },
         { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 direções de produto, protótipos navegáveis e estudo de métricas", en: "3 product directions, clickable prototypes and a metrics study" } },
         { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "Web desktop, modos claro e escuro", en: "Desktop web, light and dark mode" } },
       ],
@@ -292,18 +292,18 @@ const projects = [
           body: {
             pt: [
               "A Aurelia é uma plataforma de concierge com IA para hotéis exclusivos. Os agentes de IA entendem os pedidos dos hóspedes, falam com fornecedores, checam disponibilidade, fazem reservas e montam roteiros.",
-              "O briefing da Enter pedia uma experiência web desktop em que o concierge supervisiona esses agentes, entra quando é preciso julgamento humano e devolve o trabalho. Um concierge acompanha cerca de 40 hóspedes ao mesmo tempo.",
+              "O briefing pedia uma experiência web desktop em que o concierge supervisiona esses agentes, entra quando é preciso julgamento humano e devolve o trabalho. Um concierge acompanha cerca de 40 hóspedes ao mesmo tempo.",
             ],
             en: [
               "Aurelia is an AI-powered concierge platform for exclusive hotels. Its AI agents understand guest requests, coordinate with providers, check availability, make bookings and prepare itineraries.",
-              "Enter's brief asked for a desktop web experience where the concierge oversees those agents, steps in when human judgment is needed and hands the work back. One concierge looks after around 40 guests at once.",
+              "The brief asked for a desktop web experience where the concierge oversees those agents, steps in when human judgment is needed and hands the work back. One concierge looks after around 40 guests at once.",
             ],
           },
           quote: {
             pt: "\"O papel do concierge não é executar cada tarefa, e sim supervisionar o trabalho da IA, intervir quando necessário e garantir uma experiência excepcional a cada hóspede.\"",
             en: "\"The concierge's role is not to execute every task, but to oversee the AI's work, intervene when necessary, and ensure every guest receives an exceptional experience.\"",
           },
-          cite: { pt: "— Briefing da Enter", en: "— Enter's brief" },
+          cite: { pt: "— Briefing do desafio", en: "— The brief" },
         },
         {
           num: "02",
