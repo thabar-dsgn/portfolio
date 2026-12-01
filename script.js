@@ -13,6 +13,16 @@ const dict = {
     hero_cycle_prefix: "Produtos pra",
     hero_cycle_words: ["fintechs", "saúde", "educação", "IA"],
     hero_cta: "Ver projetos",
+    hero_cta2: "Falar comigo",
+    hero_role: "Staff Product Designer",
+    projects_kicker: "Trabalho selecionado",
+    career_kicker: "Trajetória",
+    career_title: "Onde estive",
+    career_sub: "Do banco ao infoproduto: produtos digitais end-to-end em fintech, saúde e educação.",
+    about_stat4_n: "03",
+    about_stat4_l: "setores: fintech, saúde e educação",
+    about_side_title: "Fora das telas",
+    about_side_text: "Também sou professora de yoga e mentora de design na ADPList. As fotos ao lado são de palestras, meetups, times com quem trabalhei e aulas ao ar livre.",
     logos_label: "Já passei por",
     projects_title: "Projetos",
     projects_sub: "Uma seleção de trabalhos end-to-end em fintech, saúde e educação.",
@@ -58,6 +68,16 @@ const dict = {
     hero_cycle_prefix: "Products for",
     hero_cycle_words: ["fintech", "health", "education", "AI"],
     hero_cta: "See projects",
+    hero_cta2: "Get in touch",
+    hero_role: "Staff Product Designer",
+    projects_kicker: "Selected work",
+    career_kicker: "Career",
+    career_title: "Where I've been",
+    career_sub: "From banks to info-products: end-to-end digital products across fintech, health and education.",
+    about_stat4_n: "03",
+    about_stat4_l: "industries: fintech, health and education",
+    about_side_title: "Off screen",
+    about_side_text: "I'm also a yoga teacher and a design mentor on ADPList. The photos are from talks, meetups, teams I've worked with and outdoor classes.",
     logos_label: "Previously at",
     projects_title: "Projects",
     projects_sub: "A selection of end-to-end work across fintech, health and education.",
@@ -762,6 +782,22 @@ const logoSVGs = {
 };
 const logos = ["itau", "bradesco", "neon", "dasa", "creditas", "hotmart"];
 
+const career = [
+  { co: "Hotmart", when: { pt: "jan – jul 2026", en: "Jan – Jul 2026" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Produtos de IA. Liderei o design do Tutor, o assistente de IA do Hotmart Club.", en: "AI products. Led design for Tutor, Hotmart Club's AI assistant." } },
+  { co: "Creditas", when: { pt: "jul 2022 – dez 2025", en: "Jul 2022 – Dec 2025" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Unidade B2B: Portal do Parceiro e redesign da homepage.", en: "B2B unit: Partner Portal and homepage redesign." } },
+  { co: "ADPList", when: { pt: "mai 2022 – out 2023", en: "May 2022 – Oct 2023" }, role: { pt: "Mentora de Design", en: "Design Mentor" }, d: { pt: "Mentorias de carreira e portfólio para designers.", en: "Career and portfolio mentoring for designers." } },
+  { co: "Dasa", when: { pt: "jul 2020 – jun 2022", en: "Jul 2020 – Jun 2022" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Nav Saúde: discovery e MVP de agendamento e compra de vacinas.", en: "Nav Saúde: discovery and MVP for vaccine scheduling and purchase." } },
+  { co: "Neon", when: { pt: "nov 2018 – abr 2020", en: "Nov 2018 – Apr 2020" }, role: { pt: "Senior Product Designer", en: "Senior Product Designer" }, d: { pt: "Produto digital de banco.", en: "Digital banking product." } },
+  { co: "Bradesco", when: { pt: "mai – nov 2018", en: "May – Nov 2018" }, role: { pt: "UX/IA Designer", en: "UX/IA Designer" }, d: { pt: "Arquitetura de informação e UX.", en: "Information architecture and UX." } },
+];
+
+const foldPalette = [
+  { back: "#BCD64E", front: "#D4FF5C", ink: "#0B1A13" },
+  { back: "#2A2A2A", front: "#161616", ink: "#FFFFFF" },
+  { back: "#B8936F", front: "#CFAE8C", ink: "#1A140E" },
+  { back: "#A8441F", front: "#B24A27", ink: "#FFFFFF" },
+];
+
 const tileGradients = [
   "radial-gradient(120% 120% at 20% 20%, #6d72c3 0%, transparent 50%), radial-gradient(120% 120% at 80% 80%, #370031 0%, transparent 60%), #0b0033",
   "radial-gradient(120% 120% at 80% 20%, #eaf27c 0%, transparent 45%), radial-gradient(120% 120% at 20% 80%, #6d72c3 0%, transparent 60%), #370031",
@@ -777,7 +813,6 @@ const tileGradients = [
 let lang = "pt";
 let cycleIndex = 0;
 let cycleTimer = null;
-let hoveredId = null;
 const PROJECT_PASSWORD = "project123";
 const unlockedIds = new Set();
 
@@ -804,88 +839,89 @@ function applyI18n() {
     const key = el.getAttribute("data-i18n");
     if (dict[lang][key] !== undefined) el.textContent = dict[lang][key];
   });
-  document.getElementById("btnLangPt").classList.toggle("font-semibold", lang === "pt");
-  document.getElementById("btnLangPt").classList.toggle("text-[var(--ink)]", lang === "pt");
-  document.getElementById("btnLangPt").classList.toggle("text-[var(--muted)]", lang !== "pt");
-  document.getElementById("btnLangEn").classList.toggle("font-semibold", lang === "en");
-  document.getElementById("btnLangEn").classList.toggle("text-[var(--ink)]", lang === "en");
-  document.getElementById("btnLangEn").classList.toggle("text-[var(--muted)]", lang !== "en");
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  document.getElementById("btnLangPt").setAttribute("aria-pressed", String(lang === "pt"));
+  document.getElementById("btnLangEn").setAttribute("aria-pressed", String(lang === "en"));
 }
 
 function renderLogos() {
   const el = document.getElementById("logosMarquee");
   const doubled = [...logos, ...logos];
   el.innerHTML = doubled
-    .map((key) => `<span class="h-6 md:h-8 flex items-center shrink-0 opacity-70 hover:opacity-100 transition-opacity">${logoSVGs[key]}</span>`)
+    .map((key) => `<span style="height:30px" class="flex items-center shrink-0 opacity-60 hover:opacity-100 transition-opacity">${logoSVGs[key]}</span>`)
     .join("");
 }
 
 function renderProjectsGrid() {
   const el = document.getElementById("projectsGrid");
   const visible = projects.filter((p) => !p.hidden);
-  const spanClass = visible.length === 1 ? "col-span-2 row-span-3" : "";
+  document.getElementById("projectsCount").textContent = `(${visible.length})`;
+  const arrow = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg>';
   el.innerHTML = visible
-    .map((p, i) => `
-      <div class="group relative h-full rounded-xl md:rounded-2xl overflow-hidden md:cursor-none ${spanClass}"
-           data-reveal style="--ry:24px; --rd:${((i % 2) * 0.08).toFixed(2)}s; min-height:454px; width:max((100vw - 200px) / 2, 200px); ${p.thumb ? "" : `background:${tileGradients[i % tileGradients.length]}`}"
-           data-project-tile="${p.id}" role="button" tabindex="0">
-        ${p.thumb ? `<img src="${p.thumb}" alt="${p.title[lang]}" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />` : ""}
-
-        <div class="absolute top-0 left-0 right-0 p-3 md:p-6 bg-gradient-to-b from-black/60 via-black/10 to-transparent z-20">
-          <p class="font-mono text-white text-[13px] md:text-lg font-medium leading-snug">${p.title[lang]}</p>
-          <p class="font-mono text-white/70 text-[10px] md:text-[11px] mt-0.5">${p.company}</p>
-        </div>
-
-        ${p.gated ? `
-          <div class="absolute inset-0 backdrop-blur-md bg-black/30 flex flex-col items-center justify-center gap-1.5 z-10">
-            <div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-white/90 flex items-center justify-center shadow-sm">
-              <i data-lucide="lock" class="w-3.5 h-3.5 md:w-4 md:h-4 text-[var(--paper)]"></i>
-            </div>
-            <span class="font-mono text-[9px] md:text-[10px] uppercase tracking-widest text-white/90 bg-black/30 px-2 py-0.5 rounded">${dict[lang].locked_label}</span>
-          </div>` : ""}
-
-        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-black/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-
-        <div class="absolute bottom-0 left-0 right-0 p-3 md:p-6 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300">
-          <p class="font-mono text-white text-[13px] md:text-xl font-medium leading-snug">${p.title[lang]}</p>
-          <p class="font-mono text-white/60 text-[10px] md:text-[11px] mt-0.5 md:mt-1">${p.company} · ${p.year}</p>
-        </div>
-
-        <span class="absolute top-2 right-2 md:top-4 md:right-4 font-mono text-[10px] md:text-[11px] text-white/50 z-20">${String(i + 1).padStart(2, "0")}</span>
-      </div>
-    `)
+    .map((p, i) => {
+      const c = foldPalette[i % foldPalette.length];
+      const n = String(i + 1).padStart(2, "0");
+      const img1 = p.thumb || p.coverImage;
+      const img2 = p.coverImage || p.thumb;
+      return `
+      <li data-reveal style="--rd:${((i % 2) * 0.08).toFixed(2)}s">
+        <button class="fold" data-project-tile="${p.id}" aria-label="${p.title[lang]} — ${p.company}, ${p.year}" style="--fback:${c.back}; --ffront:${c.front}; --fink:${c.ink}">
+          <span class="back" aria-hidden="true"></span>
+          <span class="tab" aria-hidden="true">${n} · ${p.company}</span>
+          ${img1 ? `<img class="p1" src="${img1}" alt="" loading="lazy"><img class="p2" src="${img2}" alt="" loading="lazy">` : ""}
+          <span class="front">
+            <span style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px">
+              <span style="font:600 56px/.9 'Inter',sans-serif; letter-spacing:-.06em">${n}</span>
+              ${p.gated ? `<span style="font:600 13px/1 'Inter',sans-serif; padding:8px 12px; border-radius:999px; background:var(--fink); color:var(--ffront)">${dict[lang].locked_label}</span>` : ""}
+            </span>
+            <span style="display:flex; flex-direction:column; gap:6px">
+              <span style="font:600 32px/1.05 'Inter',sans-serif; letter-spacing:-.05em">${p.title[lang]}</span>
+              <span style="font:500 15px/1.4 'Inter',sans-serif; letter-spacing:-.03em; opacity:.85">${p.desc[lang]}</span>
+            </span>
+            <span style="display:flex; justify-content:space-between; align-items:center; gap:12px">
+              <span style="font:600 13px/1.2 'Inter',sans-serif; letter-spacing:-.02em; opacity:.85">${p.company} · ${p.year}</span>
+              <span class="go" aria-hidden="true">${arrow}</span>
+            </span>
+          </span>
+        </button>
+      </li>`;
+    })
     .join("");
 
-  lucide.createIcons();
   observeReveals(el);
-
   el.querySelectorAll("[data-project-tile]").forEach((tile) => {
-    const id = tile.getAttribute("data-project-tile");
-    tile.addEventListener("mouseenter", () => { hoveredId = id; updateCursor(); });
-    tile.addEventListener("mouseleave", () => { hoveredId = null; updateCursor(); });
-    tile.addEventListener("click", () => openProjectPage(id));
-    tile.addEventListener("keydown", (e) => { if (e.key === "Enter") openProjectPage(id); });
+    tile.addEventListener("click", () => openProjectPage(tile.getAttribute("data-project-tile")));
   });
 }
 
-function updateCursor() {
-  const follower = document.getElementById("cursorFollower");
-  const p = projects.find((x) => x.id === hoveredId);
-  if (!p) { follower.style.opacity = 0; return; }
-  follower.style.opacity = 1;
-  document.getElementById("cursorPill").textContent = p.gated ? dict[lang].locked_label : dict[lang].cursor_label;
-  document.getElementById("cursorIcon").setAttribute("data-lucide", p.gated ? "lock" : "folder-open");
-  lucide.createIcons();
+function renderCareer() {
+  const el = document.getElementById("careerRows");
+  el.innerHTML = career
+    .map(
+      (c) => `
+    <li data-reveal>
+      <span class="n txt mute">${c.when[lang]}</span>
+      <h3 class="t rt">${c.co}<span class="mute" style="display:block; font-size:16px; letter-spacing:-.03em; margin-top:6px">${c.role[lang]}</span></h3>
+      <p class="d txt soft">${c.d[lang]}</p>
+    </li>`
+    )
+    .join("");
+  observeReveals(el);
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  const wrap = document.getElementById("projectsWrap");
-  wrap.addEventListener("mousemove", (e) => {
-    const follower = document.getElementById("cursorFollower");
-    follower.style.left = e.clientX + "px";
-    follower.style.top = e.clientY + "px";
-  });
-});
+function renderAboutWords() {
+  const el = document.getElementById("aboutWords");
+  el.innerHTML = dict[lang].about_bio
+    .split(" ")
+    .map((w) => `<span class="wf">${w} </span>`)
+    .join("");
+}
+
+function tickClock() {
+  const el = document.getElementById("clock");
+  if (!el) return;
+  el.textContent = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" });
+}
 
 /* ------------------------------------------------------------------ */
 /* Hero word-cycle rotator                                             */
@@ -958,7 +994,7 @@ function renderRelatedProjects(p) {
   return `
     <div class="border-t border-[var(--hairline)] px-6 md:px-10 py-16 md:py-24">
       <div class="max-w-5xl mx-auto">
-        <p class="font-mono text-[11px] uppercase tracking-widest text-[var(--accent)] mb-8" data-reveal>${dict[lang].more_projects}</p>
+        <h2 class="giant mb-12" style="font-size:clamp(48px,7vw,96px)" data-reveal>${dict[lang].more_projects}</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           ${others
             .map(
@@ -982,18 +1018,14 @@ function renderRelatedProjects(p) {
 
 function renderProjectCTA() {
   return `
-    <div class="bg-[var(--ink)] text-[var(--paper)] px-6 md:px-10 py-16 md:py-24">
-      <div data-reveal class="max-w-5xl mx-auto">
-        <p class="font-mono text-[11px] uppercase tracking-widest text-black/50 mb-4">${dict[lang].contact_kicker}</p>
-        <h3 class="font-mono font-semibold text-3xl md:text-5xl leading-[0.95] mb-4">${dict[lang].project_cta_title}</h3>
-        <p class="text-black/60 mb-8 max-w-md">${dict[lang].project_cta_sub}</p>
-        <div class="flex flex-wrap gap-4">
-          <a href="mailto:tha.b@live.hk" class="inline-flex items-center gap-2 bg-[var(--pop)] text-[var(--paper)] font-mono text-[13px] px-5 py-3 rounded-full hover:opacity-90 transition-opacity">
-            <i data-lucide="mail" class="w-[14px] h-[14px]"></i> tha.b@live.hk
-          </a>
-          <a href="https://www.linkedin.com/in/thaisbarbosa/" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 border border-black/30 text-black font-mono text-[13px] px-5 py-3 rounded-full hover:bg-black/10 transition-colors">
-            <i data-lucide="linkedin" class="w-[14px] h-[14px]"></i> /in/thaisbarbosa
-          </a>
+    <div class="dk panel-dk" style="margin:0 12px 12px; padding:100px 0 64px">
+      <div class="wrap" data-reveal style="display:flex; flex-direction:column; gap:28px">
+        <p class="lbl">${dict[lang].contact_kicker}</p>
+        <h3 style="margin:0; font:600 clamp(48px,6.4vw,96px)/1 'Inter',sans-serif; letter-spacing:-.06em">${dict[lang].project_cta_title}</h3>
+        <p class="lead soft" style="max-width:560px">${dict[lang].project_cta_sub}</p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px">
+          <a href="mailto:tha.b@live.hk" class="btn light"><span class="roll"><span>tha.b@live.hk</span></span> <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/thaisbarbosa/" target="_blank" rel="noreferrer" class="btn ghost"><span class="roll"><span>/in/thaisbarbosa</span></span> <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
@@ -1167,7 +1199,7 @@ function csSection(s) {
           .map(
             (st) => `
           <div>
-            <p class="font-mono text-[24px] md:text-[32px] font-semibold text-[var(--accent)]">${st.v}</p>
+            <p style="font:600 clamp(40px,4vw,56px)/1 'Inter',sans-serif; letter-spacing:-.06em">${st.v}</p>
             <p class="text-[14px] text-[var(--muted)] mt-1">${st.l[lang]}</p>
           </div>`
           )
@@ -1219,17 +1251,17 @@ function csSection(s) {
           )
           .join("")}
       </div>
-      <div class="bg-[var(--ink)] text-[var(--paper)] rounded-lg p-5">
+      <div class="bg-[var(--ink)] text-white rounded-2xl p-8">
         <p class="font-mono text-[24px] font-semibold mb-2">${s.closing.headline[lang]}</p>
-        <p class="italic text-[16px] text-black/70 mb-2">${s.closing.quote[lang]}</p>
-        <p class="text-[16px] text-black/60">${s.closing.text[lang]}</p>
+        <p class="italic text-[16px] text-white/70 mb-2">${s.closing.quote[lang]}</p>
+        <p class="text-[16px] text-white/60">${s.closing.text[lang]}</p>
       </div>`;
   }
 
   return `
     <div data-reveal class="mb-10 pb-10 border-b border-[var(--hairline)] last:border-b-0 last:mb-0 last:pb-0">
-      <p class="font-mono text-[14px] text-[var(--accent)] mb-2">${s.num}</p>
-      <h3 class="text-[18px] md:text-[24px] font-medium mb-3">${s.title[lang]}</h3>
+      <p class="lbl mb-4">(${s.num})</p>
+      <h3 class="h3 mb-4" style="font-size:clamp(26px,2.6vw,36px)">${s.title[lang]}</h3>
       ${s.body[lang].map((p) => `<p class="text-[16px] text-[var(--muted)] leading-relaxed mb-3">${p}</p>`).join("")}
       ${extra}
     </div>
@@ -1243,9 +1275,9 @@ function renderProjectHeader(p) {
   return `
     <div class="px-6 md:px-10 pt-24 md:pt-28">
       <div data-reveal class="max-w-5xl mx-auto">
-        <p class="font-mono text-[14px] uppercase tracking-widest text-[var(--accent)] mb-4">${eyebrow}</p>
-        <h1 class="font-mono font-semibold leading-[0.92] tracking-tight text-[36px] md:text-[56px] mb-6">${title}</h1>
-        <p class="text-[var(--muted)] text-[20px] md:text-[32px] max-w-2xl mb-2">${subtitle}</p>
+        <p class="lbl mb-6">${eyebrow}</p>
+        <h1 class="giant mb-6">${title}</h1>
+        <p class="h2 mute max-w-3xl mb-10" style="font-weight:500; font-size:clamp(26px,3vw,40px)">${subtitle}</p>
         ${renderMetaGrid(p)}
       </div>
     </div>
@@ -1255,14 +1287,14 @@ function renderProjectHeader(p) {
 function renderProjectCover(p, index) {
   if (p.coverImage) {
     return `
-      <div class="w-full h-[70vh] md:h-screen overflow-hidden mb-10 md:mb-16">
+      <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
         <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" />
       </div>
     `;
   }
   if (p.coverVideo) {
     return `
-      <div class="w-full h-[70vh] md:h-screen overflow-hidden mb-10 md:mb-16">
+      <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
         <video class="w-full h-full object-cover" src="${p.coverVideo}" autoplay loop muted playsinline></video>
       </div>
     `;
@@ -1617,78 +1649,11 @@ window.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && currentProjectPageId) closeProjectPage();
 });
 
-/* ------------------------------------------------------------------ */
-/* Sticky-stack depth effect + gentle inertia scroll (desktop)         */
-/* ------------------------------------------------------------------ */
-
-const app = document.getElementById("app");
-const stackSections = Array.from(document.querySelectorAll(".stack-section"));
-const finePointer = window.matchMedia("(pointer: fine)").matches;
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const useInertia = finePointer && !reduceMotion;
-
-let currentY = app.scrollTop;
-let targetY = app.scrollTop;
-
-function clampScroll(y) {
-  return Math.min(Math.max(y, 0), app.scrollHeight - app.clientHeight);
-}
-
-function updateStack() {
-  const vh = window.innerHeight;
-  stackSections.forEach((sec, i) => {
-    const next = stackSections[i + 1];
-    const inner = sec.querySelector(".stack-inner");
-    if (!next) {
-      inner.style.transform = "";
-      inner.style.opacity = 1;
-      return;
-    }
-    const nextTop = next.getBoundingClientRect().top;
-    const progress = Math.min(Math.max((vh - nextTop) / vh, 0), 1);
-    inner.style.transform = `scale(${1 - 0.06 * progress})`;
-    inner.style.opacity = 1 - 0.35 * progress;
-  });
-}
-
-if (useInertia) {
-  app.addEventListener(
-    "wheel",
-    (e) => {
-      e.preventDefault();
-      targetY = clampScroll(targetY + e.deltaY);
-    },
-    { passive: false }
-  );
-
-  (function raf() {
-    currentY += (targetY - currentY) * 0.09;
-    if (Math.abs(targetY - currentY) < 0.4) currentY = targetY;
-    app.scrollTop = currentY;
-    updateStack();
-    requestAnimationFrame(raf);
-  })();
-} else {
-  app.addEventListener(
-    "scroll",
-    () => requestAnimationFrame(updateStack),
-    { passive: true }
-  );
-}
-
-window.addEventListener("resize", updateStack);
-
-/* ------------------------------------------------------------------ */
-/* Nav + language switch                                               */
-/* ------------------------------------------------------------------ */
-
 function scrollToSection(id) {
+  if (id === "hero") { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
   const el = document.getElementById(id);
-  if (useInertia) {
-    targetY = clampScroll(el.offsetTop);
-  } else {
-    el.scrollIntoView({ behavior: "smooth" });
-  }
+  const y = el.getBoundingClientRect().top + window.scrollY - 68;
+  window.scrollTo({ top: y, behavior: "smooth" });
 }
 
 document.getElementById("btnHome").addEventListener("click", () => scrollToSection("hero"));
@@ -1696,7 +1661,7 @@ document.getElementById("btnAbout").addEventListener("click", () => scrollToSect
 document.getElementById("btnProjects").addEventListener("click", () => scrollToSection("projects"));
 document.getElementById("btnContact").addEventListener("click", () => scrollToSection("contact"));
 document.getElementById("btnHeroCta").addEventListener("click", () => scrollToSection("projects"));
-document.getElementById("btnScrollDown").addEventListener("click", () => scrollToSection("projects"));
+document.getElementById("btnScrollDown").addEventListener("click", () => scrollToSection("contact"));
 
 document.getElementById("btnLangPt").addEventListener("click", () => setLang("pt"));
 document.getElementById("btnLangEn").addEventListener("click", () => setLang("en"));
@@ -1705,6 +1670,8 @@ function setLang(next) {
   lang = next;
   applyI18n();
   renderProjectsGrid();
+  renderCareer();
+  renderAboutWords();
   startCycle();
 }
 
@@ -1717,8 +1684,11 @@ document.getElementById("footerYear").textContent = "© " + new Date().getFullYe
 applyI18n();
 renderLogos();
 renderProjectsGrid();
+renderCareer();
+renderAboutWords();
 startCycle();
 observeReveals();
 wireLightboxClicks();
-updateStack();
+tickClock();
+setInterval(tickClock, 30000);
 lucide.createIcons();

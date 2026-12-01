@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#F5F5F5" />
 <title>Thaís Santos — Staff Product Designer</title>
 <meta name="description" content="Thaís Santos, Staff Product Designer com mais de 13 anos criando produtos digitais end-to-end para fintechs, saúde e educação. Veja meus projetos." />
 <link rel="canonical" href="https://thaissantos.work/" />
@@ -30,6 +31,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png" />
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="https://unpkg.com/lucide@1.39.0/dist/umd/lucide.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="stylesheet" href="styles.css" />
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b03d45c752ca444fb7b7f0c51c73d18b"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -38,233 +40,149 @@
 <div id="app">
 
   <!-- HEADER -->
-  <header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-[var(--paper)]/75 border-b border-[var(--hairline)]">
-    <div class="w-full px-6 md:px-10 h-16 flex items-center justify-between">
-      <button id="btnHome" class="font-mono text-sm font-semibold tracking-tight flex items-center" aria-label="Home">
-        TS<span class="inline-block w-[9px] h-[1.05em] align-[-0.15em] bg-[var(--accent)] animate-blink"></span>
-      </button>
+  <header style="position:sticky; top:0; z-index:50; background:#FFFFFF">
+    <div class="wrap" style="max-width:none; display:grid; grid-template-columns:1fr auto 1fr; gap:16px; align-items:center; height:68px">
+      <button id="btnHome" aria-label="Home" style="justify-self:start; border:0; background:none; padding:0; cursor:pointer; font:600 20px/1 'Inter',sans-serif; letter-spacing:-.06em; color:#0A0A0A">thaís/santos</button>
 
-      <nav class="hidden md:flex items-center gap-8 font-mono text-[13px] text-[var(--muted)]">
-        <button id="btnAbout" class="hover:text-[var(--ink)] transition-colors" data-i18n="nav_about"></button>
-        <button id="btnProjects" class="hover:text-[var(--ink)] transition-colors" data-i18n="nav_projects"></button>
-        <button id="btnContact" class="hover:text-[var(--ink)] transition-colors" data-i18n="nav_contact"></button>
+      <nav class="hide-sm" style="display:flex; gap:36px" aria-label="Menu">
+        <button id="btnProjects" class="navl" data-i18n="nav_projects"></button>
+        <button id="btnAbout" class="navl" data-i18n="nav_about"></button>
+        <button id="btnContact" class="navl" data-i18n="nav_contact"></button>
       </nav>
 
-      <div class="flex items-center gap-1 font-mono text-[12px]">
-        <i data-lucide="globe" class="w-[13px] h-[13px] text-[var(--muted)] mr-1"></i>
-        <button id="btnLangPt" class="px-1.5 py-0.5 rounded">PT</button>
-        <span class="text-[var(--hairline)]">/</span>
-        <button id="btnLangEn" class="px-1.5 py-0.5 rounded">EN</button>
+      <div style="display:flex; gap:16px; align-items:center; justify-content:flex-end">
+        <span class="txt mute hide-sm" style="font-size:13px">São Paulo · <span id="clock"></span></span>
+        <div class="langs" role="group" aria-label="Idioma / Language">
+          <button id="btnLangPt" lang="pt" aria-pressed="true">PT</button>
+          <button id="btnLangEn" lang="en" aria-pressed="false">EN</button>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section id="hero" class="stack-section bg-[var(--paper)]" style="z-index:1">
-    <div class="stack-inner flex flex-col justify-center px-6 md:px-10 pt-16 relative">
-    <div class="w-full">
-
-      <div data-reveal style="--rd:.05s">
-        <div class="inline-flex items-center gap-2.5 border border-[var(--hairline)] rounded-full pl-2.5 pr-4 py-1.5 font-mono text-[11px] text-[var(--muted)] mb-8">
-          <span class="relative flex h-2 w-2">
-            <span class="animate-pillPulse absolute inline-flex h-full w-full rounded-full bg-[var(--pop)]"></span>
-            <span class="relative inline-flex rounded-full h-2 w-2 bg-[var(--pop)]"></span>
-          </span>
-          <span data-i18n="hero_pill"></span>
-        </div>
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="dk panel-dk" style="position:relative; overflow:hidden; min-height:calc(100vh - 80px); padding:72px 64px 48px; display:flex; flex-direction:column; justify-content:space-between; gap:48px">
+      <div class="hero-shots par" aria-hidden="true" style="position:absolute; top:64px; right:-6%; width:56%; height:460px">
+        <img src="img-10.jpg" alt="" class="in" style="top:0; left:4%; rotate:-6deg; --d:.35s; --y:60px">
+        <img src="img-17.jpg" alt="" class="in" style="top:120px; left:34%; rotate:3deg; --d:.5s; --y:60px">
+        <img src="img-12.jpg" alt="" class="in" style="top:250px; left:12%; rotate:-2deg; --d:.65s; --y:60px">
       </div>
 
-      <div data-reveal style="--ry:24px; --rd:.2s">
-        <h1 class="font-mono font-semibold leading-[0.92] tracking-tight text-[13vw] md:text-[7vw]">Thaís Santos</h1>
+      <div style="position:relative; max-width:760px; display:flex; flex-direction:column; gap:28px">
+        <p class="lbl in" style="--d:.05s" data-i18n="hero_pill"></p>
+        <h1 class="h1 in" style="--d:.15s">Thaís Santos<br><span class="soft" data-i18n="hero_role"></span></h1>
       </div>
 
-      <p data-reveal style="--rd:.45s" class="block mt-8 max-w-xl text-lg md:text-xl text-[var(--muted)] leading-relaxed" data-i18n="hero_tagline"></p>
-
-      <div data-reveal style="--ry:14px; --rd:.75s">
-        <div class="flex flex-wrap items-center gap-6 mt-10">
-          <p class="font-mono text-[13px] md:text-[15px] text-[var(--ink)]">
+      <div style="position:relative; border-top:1px solid rgba(255,255,255,.2); padding-top:36px; display:flex; flex-wrap:wrap; gap:28px; justify-content:space-between; align-items:flex-end">
+        <div class="in" style="--d:.3s; max-width:640px; display:flex; flex-direction:column; gap:14px">
+          <p class="lead" data-i18n="hero_tagline"></p>
+          <p class="lead soft">
             <span data-i18n="hero_cycle_prefix"></span>
-            <span class="relative inline-block overflow-hidden align-middle" style="height:1.15em">
-              <span id="cycleWord" class="inline-block animate-wordIn font-semibold text-[var(--accent)]"></span>
+            <span style="position:relative; display:inline-block; overflow:hidden; vertical-align:bottom; height:1.4em">
+              <span id="cycleWord" class="animate-wordIn" style="display:inline-block; color:#D4FF5C; font-weight:500"></span>
             </span>
           </p>
-          <button id="btnHeroCta" class="inline-flex items-center gap-2 bg-[var(--pop)] text-[var(--paper)] font-mono text-[12px] px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity">
-            <span data-i18n="hero_cta"></span>
-            <i data-lucide="arrow-right" class="w-[13px] h-[13px]"></i>
-          </button>
+        </div>
+        <div class="in" style="display:flex; flex-wrap:wrap; gap:12px; --d:.42s">
+          <button id="btnHeroCta" class="btn light"><span class="roll"><span data-i18n="hero_cta"></span></span> <span aria-hidden="true">↓</span></button>
+          <button id="btnScrollDown" class="btn ghost"><span class="roll"><span data-i18n="hero_cta2"></span></span></button>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="w-full mt-16">
-      <div data-reveal style="--rd:.1s">
-        <p class="font-mono text-[11px] tracking-widest uppercase text-[var(--muted)] mb-4" data-i18n="logos_label"></p>
+    <!-- PROJECTS -->
+    <section id="projects" class="wrap" style="padding-top:140px; padding-bottom:60px">
+      <div class="g12" style="row-gap:24px; align-items:end">
+        <h2 data-reveal class="giant" style="grid-column:1 / 9"><span data-i18n="projects_title"></span><sup id="projectsCount">(4)</sup></h2>
+        <div data-reveal style="grid-column:9 / 13; display:flex; flex-direction:column; gap:14px; padding-bottom:16px" class="g-side">
+          <p class="lbl">(01) <span data-i18n="projects_kicker"></span></p>
+          <p class="txt soft" data-i18n="projects_sub"></p>
+        </div>
       </div>
-      <div class="marquee-wrap relative overflow-hidden border-t border-[var(--hairline)] py-6">
-        <div id="logosMarquee" class="marquee-track flex gap-16 w-max"></div>
-      </div>
-    </div>
+      <ul id="projectsGrid" class="cols2" style="list-style:none; margin:64px 0 0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:20px"></ul>
+    </section>
 
-    <button id="btnScrollDown" class="absolute bottom-8 left-1/2 -translate-x-1/2 font-mono text-[11px] text-[var(--muted)] flex flex-col items-center gap-2">
-      <span data-i18n="hero_scroll"></span>
-      <span class="w-px h-8 bg-[var(--hairline)]"></span>
-    </button>
-    </div>
-  </section>
+    <!-- ABOUT -->
+    <section id="about" class="wrap g12" style="padding-top:120px; padding-bottom:140px; row-gap:72px">
+      <p data-reveal class="lbl side">(02) <span data-i18n="about_kicker"></span></p>
+      <h2 id="aboutWords" class="main" style="margin:0; font:500 clamp(28px, 3.2vw, 44px)/1.2 'Inter',sans-serif; letter-spacing:-.045em"></h2>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="stack-section bg-[var(--paper)]" style="z-index:2">
-    <div class="stack-inner px-6 md:px-10 pt-20 md:pt-24 pb-6 md:pb-8 flex flex-col">
-    <div id="projectsWrap" class="w-full h-full flex flex-col relative">
-      <div data-reveal style="--ry:26px" class="shrink-0">
-        <h2 class="font-mono font-semibold leading-[0.92] tracking-tight text-[9vw] md:text-[4vw] mb-2 text-[var(--pop)]" data-i18n="projects_title"></h2>
-      </div>
-      <div data-reveal style="--rd:.1s" class="shrink-0">
-        <p class="text-[var(--muted)] text-sm md:text-base mb-4 md:mb-6 max-w-lg" data-i18n="projects_sub"></p>
-      </div>
+      <ul class="main cols4" style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px">
+        <li class="card" data-reveal style="min-height:220px; display:flex; flex-direction:column; justify-content:space-between; gap:20px"><span class="idx">01</span><span style="font:600 64px/1 'Inter',sans-serif; letter-spacing:-.06em" data-i18n="about_stat1_n"></span><span class="txt soft" data-i18n="about_stat1_l"></span></li>
+        <li class="card" data-reveal style="--rd:.08s; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; gap:20px"><span class="idx">02</span><span style="font:600 64px/1 'Inter',sans-serif; letter-spacing:-.06em" data-i18n="about_stat2_n"></span><span class="txt soft" data-i18n="about_stat2_l"></span></li>
+        <li class="card" data-reveal style="--rd:.16s; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; gap:20px"><span class="idx">03</span><span style="font:600 64px/1 'Inter',sans-serif; letter-spacing:-.06em" data-i18n="about_stat3_n"></span><span class="txt soft" data-i18n="about_stat3_l"></span></li>
+        <li class="card" data-reveal style="--rd:.24s; min-height:220px; display:flex; flex-direction:column; justify-content:space-between; gap:20px"><span class="idx">04</span><span style="font:600 64px/1 'Inter',sans-serif; letter-spacing:-.06em" data-i18n="about_stat4_n"></span><span class="txt soft" data-i18n="about_stat4_l"></span></li>
+      </ul>
 
-      <div id="projectsGrid" class="grid grid-cols-2 gap-3 md:gap-5 flex-1 min-h-0"
-           style="grid-template-rows: repeat(3, minmax(0, 1fr));"></div>
-
-      <!-- Custom cursor — pill label + circular icon badge, desktop only -->
-      <div id="cursorFollower" class="hidden md:flex fixed z-40 pointer-events-none items-center transition-opacity duration-200" style="opacity:0; transform:translate(-50%,-50%);">
-        <span id="cursorPill" class="bg-[var(--ink)] text-[var(--paper)] font-mono text-[12px] px-4 py-2 rounded-full whitespace-nowrap -mr-4"></span>
-        <span class="w-14 h-14 rounded-full bg-white shadow-xl flex items-center justify-center border border-[var(--hairline)]">
-          <i id="cursorIcon" data-lucide="folder-open" class="w-[18px] h-[18px] text-[var(--paper)]"></i>
-        </span>
-      </div>
-    </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="stack-section bg-[var(--paper)]" style="z-index:3">
-    <div class="stack-inner px-6 md:px-10 py-24 flex items-center">
-    <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
-      <div data-reveal style="--rx:-24px; --ry:0px" class="order-2 md:order-1">
-        <div class="about-gallery max-w-sm mx-auto md:mx-0">
-          <div class="gallery-tile" data-reveal style="top:0%; left:2%; width:40%; height:29%; --rot:-9deg; --rd:0s; z-index:2;">
-            <img src="img-25.jpg" alt="Thaís apresentando em um evento de tecnologia, com a plateia sentada ao redor" loading="lazy" data-lightbox-group="about" data-lightbox-idx="0" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:-2%; left:44%; width:36%; height:26%; --rot:7deg; --rd:.07s; z-index:3;">
-            <img src="img-26.jpg" alt="Thaís apresentando um fluxo de onboarding em um meetup, com o público sentado à frente" loading="lazy" data-lightbox-group="about" data-lightbox-idx="1" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:14%; left:76%; width:33%; height:27%; --rot:-6deg; --rd:.14s; z-index:2;">
-            <img src="img-27.jpg" alt="Foto em grupo de participantes de um evento de tecnologia" loading="lazy" data-lightbox-group="about" data-lightbox-idx="2" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:24%; left:28%; width:42%; height:30%; --rot:5deg; --rd:.21s; z-index:5;">
-            <img src="img-28.jpg" alt="Foto em grupo da equipe de design da Creditas" loading="lazy" data-lightbox-group="about" data-lightbox-idx="3" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:20%; left:-4%; width:33%; height:26%; --rot:10deg; --rd:.28s; z-index:1;">
-            <img src="img-29.jpg" alt="Instrutora conduzindo uma aula de yoga ao ar livre" loading="lazy" data-lightbox-group="about" data-lightbox-idx="4" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:52%; left:58%; width:40%; height:29%; --rot:-8deg; --rd:.35s; z-index:4;">
-            <img src="img-30.jpg" alt="Grupo praticando yoga ao ar livre em um parque" loading="lazy" data-lightbox-group="about" data-lightbox-idx="5" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:58%; left:8%; width:38%; height:27%; --rot:6deg; --rd:.42s; z-index:2;">
-            <img src="img-31.jpg" alt="Foto em grupo de colegas de trabalho em um escritório" loading="lazy" data-lightbox-group="about" data-lightbox-idx="6" />
-          </div>
-          <div class="gallery-tile" data-reveal style="top:70%; left:38%; width:37%; height:29%; --rot:-4deg; --rd:.49s; z-index:3;">
-            <img src="img-32.jpg" alt="Roda de conversa informal entre colegas de trabalho" loading="lazy" data-lightbox-group="about" data-lightbox-idx="7" />
-          </div>
-          <div class="gallery-tile featured" data-reveal style="top:33%; left:22%; width:54%; height:40%; --rot:-2deg; --rd:.56s; z-index:10;">
-            <img src="img-33.jpg" alt="Thaís apontando para um quadro branco durante uma discussão com o time" loading="lazy" data-lightbox-group="about" data-lightbox-idx="8" />
-          </div>
+      <div class="main" data-reveal>
+        <p class="txt mute" style="margin-bottom:8px" data-i18n="logos_label"></p>
+        <div class="marquee-wrap" style="position:relative; overflow:hidden; padding:28px 0; border-top:1px solid rgba(10,10,10,.12); border-bottom:1px solid rgba(10,10,10,.12)">
+          <div id="logosMarquee" class="marquee-track" style="display:flex; gap:72px; width:max-content"></div>
         </div>
       </div>
 
-      <div class="order-1 md:order-2">
-        <div data-reveal style="--rx:24px; --ry:0px">
-          <p class="font-mono text-[13px] tracking-widest uppercase text-[var(--accent)] mb-6" data-i18n="about_kicker"></p>
+      <div class="main cols2" style="display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; align-items:center">
+        <div class="about-gallery" style="max-width:440px">
+          <div class="gallery-tile" data-reveal style="top:0%; left:2%; width:40%; height:29%; --rot:-9deg; --rd:0s; z-index:2;"><img src="img-25.jpg" alt="Thaís apresentando em um evento de tecnologia, com a plateia sentada ao redor" loading="lazy" data-lightbox-group="about" data-lightbox-idx="0" /></div>
+          <div class="gallery-tile" data-reveal style="top:-2%; left:44%; width:36%; height:26%; --rot:7deg; --rd:.07s; z-index:3;"><img src="img-26.jpg" alt="Thaís apresentando um fluxo de onboarding em um meetup, com o público sentado à frente" loading="lazy" data-lightbox-group="about" data-lightbox-idx="1" /></div>
+          <div class="gallery-tile" data-reveal style="top:14%; left:76%; width:33%; height:27%; --rot:-6deg; --rd:.14s; z-index:2;"><img src="img-27.jpg" alt="Foto em grupo de participantes de um evento de tecnologia" loading="lazy" data-lightbox-group="about" data-lightbox-idx="2" /></div>
+          <div class="gallery-tile" data-reveal style="top:24%; left:28%; width:42%; height:30%; --rot:5deg; --rd:.21s; z-index:5;"><img src="img-28.jpg" alt="Foto em grupo da equipe de design da Creditas" loading="lazy" data-lightbox-group="about" data-lightbox-idx="3" /></div>
+          <div class="gallery-tile" data-reveal style="top:20%; left:-4%; width:33%; height:26%; --rot:10deg; --rd:.28s; z-index:1;"><img src="img-29.jpg" alt="Instrutora conduzindo uma aula de yoga ao ar livre" loading="lazy" data-lightbox-group="about" data-lightbox-idx="4" /></div>
+          <div class="gallery-tile" data-reveal style="top:52%; left:58%; width:40%; height:29%; --rot:-8deg; --rd:.35s; z-index:4;"><img src="img-30.jpg" alt="Grupo praticando yoga ao ar livre em um parque" loading="lazy" data-lightbox-group="about" data-lightbox-idx="5" /></div>
+          <div class="gallery-tile" data-reveal style="top:58%; left:8%; width:38%; height:27%; --rot:6deg; --rd:.42s; z-index:2;"><img src="img-31.jpg" alt="Foto em grupo de colegas de trabalho em um escritório" loading="lazy" data-lightbox-group="about" data-lightbox-idx="6" /></div>
+          <div class="gallery-tile" data-reveal style="top:70%; left:38%; width:37%; height:29%; --rot:-4deg; --rd:.49s; z-index:3;"><img src="img-32.jpg" alt="Roda de conversa informal entre colegas de trabalho" loading="lazy" data-lightbox-group="about" data-lightbox-idx="7" /></div>
+          <div class="gallery-tile" data-reveal style="top:33%; left:22%; width:54%; height:40%; --rot:-2deg; --rd:.56s; z-index:10;"><img src="img-33.jpg" alt="Thaís apontando para um quadro branco durante uma discussão com o time" loading="lazy" data-lightbox-group="about" data-lightbox-idx="8" /></div>
         </div>
-        <div data-reveal style="--rx:24px; --ry:0px; --rd:.1s">
-          <p class="text-xl md:text-2xl leading-relaxed mb-12 max-w-lg" data-i18n="about_bio"></p>
-        </div>
-        <div class="grid grid-cols-3 gap-6 border-t border-[var(--hairline)] pt-6 max-w-lg">
-          <div data-reveal style="--rd:.25s">
-            <p class="font-mono text-2xl md:text-3xl font-semibold text-[var(--accent)]" data-i18n="about_stat1_n"></p>
-            <p class="text-[12px] text-[var(--muted)] mt-1 leading-snug" data-i18n="about_stat1_l"></p>
-          </div>
-          <div data-reveal style="--rd:.33s">
-            <p class="font-mono text-2xl md:text-3xl font-semibold text-[var(--accent)]" data-i18n="about_stat2_n"></p>
-            <p class="text-[12px] text-[var(--muted)] mt-1 leading-snug" data-i18n="about_stat2_l"></p>
-          </div>
-          <div data-reveal style="--rd:.41s">
-            <p class="font-mono text-2xl md:text-3xl font-semibold text-[var(--accent)]" data-i18n="about_stat3_n"></p>
-            <p class="text-[12px] text-[var(--muted)] mt-1 leading-snug" data-i18n="about_stat3_l"></p>
-          </div>
+        <div data-reveal style="display:flex; flex-direction:column; gap:20px">
+          <p class="h3" data-i18n="about_side_title"></p>
+          <p class="txt soft" style="font-size:18px" data-i18n="about_side_text"></p>
         </div>
       </div>
-    </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section id="career" class="dk panel-dk zoom" style="padding:120px 0 100px">
+      <div class="wrap g12" style="row-gap:56px">
+        <p data-reveal class="lbl side" style="padding-top:18px">(03) <span data-i18n="career_kicker"></span></p>
+        <div class="main" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:24px">
+          <h2 data-reveal class="giant"><span data-i18n="career_title"></span><sup>(6)</sup></h2>
+          <p data-reveal class="txt soft" style="max-width:280px" data-i18n="career_sub"></p>
+        </div>
+        <ul id="careerRows" class="rows main"></ul>
+      </div>
+    </section>
+  </main>
 
   <!-- CONTACT -->
-  <section id="contact" class="stack-section bg-[var(--ink)]" style="z-index:4">
-    <div class="stack-inner px-6 md:px-10 py-24 flex flex-col justify-center bg-[var(--ink)] text-[var(--paper)]">
-    <div class="w-full">
-      <div data-reveal>
-        <p class="font-mono text-[13px] tracking-widest uppercase text-black/50 mb-6" data-i18n="contact_kicker"></p>
-      </div>
-      <div data-reveal style="--ry:26px; --rd:.1s">
-        <h2 class="font-mono font-semibold leading-[0.92] tracking-tight text-[12vw] md:text-[6vw] mb-6" data-i18n="contact_title"></h2>
-      </div>
-      <div data-reveal style="--rd:.2s">
-        <p class="text-black/60 text-base md:text-lg mb-14 max-w-md" data-i18n="contact_sub"></p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-black/10 rounded-xl overflow-hidden max-w-3xl">
-        <div data-reveal style="--ry:22px; --rd:.3s">
-          <a href="mailto:tha.b@live.hk" class="group bg-[var(--ink)] hover:bg-black/5 transition-colors p-6 flex flex-col gap-4 h-full">
-            <div class="flex items-center justify-between">
-              <i data-lucide="mail" class="w-[18px] h-[18px] text-black/70"></i>
-              <i data-lucide="arrow-up-right" class="w-[15px] h-[15px] text-black/30 group-hover:text-black/70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-            </div>
-            <div>
-              <p class="font-mono text-[10px] uppercase tracking-widest text-black/40 mb-1" data-i18n="contact_email_l"></p>
-              <p class="text-sm break-all">tha.b@live.hk</p>
-            </div>
-          </a>
-        </div>
-        <div data-reveal style="--ry:22px; --rd:.38s">
-          <a href="https://wa.me/5511983382985" target="_blank" rel="noreferrer" class="group bg-[var(--ink)] hover:bg-black/5 transition-colors p-6 flex flex-col gap-4 h-full">
-            <div class="flex items-center justify-between">
-              <i data-lucide="phone" class="w-[18px] h-[18px] text-black/70"></i>
-              <i data-lucide="arrow-up-right" class="w-[15px] h-[15px] text-black/30 group-hover:text-black/70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-            </div>
-            <div>
-              <p class="font-mono text-[10px] uppercase tracking-widest text-black/40 mb-1" data-i18n="contact_phone_l"></p>
-              <p class="text-sm">+55 11 98338-2985</p>
-            </div>
-          </a>
-        </div>
-        <div data-reveal style="--ry:22px; --rd:.46s">
-          <a href="https://www.linkedin.com/in/thaisbarbosa/" target="_blank" rel="noreferrer" class="group bg-[var(--ink)] hover:bg-black/5 transition-colors p-6 flex flex-col gap-4 h-full">
-            <div class="flex items-center justify-between">
-              <i data-lucide="linkedin" class="w-[18px] h-[18px] text-black/70"></i>
-              <i data-lucide="arrow-up-right" class="w-[15px] h-[15px] text-black/30 group-hover:text-black/70 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-            </div>
-            <div>
-              <p class="font-mono text-[10px] uppercase tracking-widest text-black/40 mb-1" data-i18n="contact_linkedin_l"></p>
-              <p class="text-sm">/in/thaisbarbosa</p>
-            </div>
-          </a>
+  <footer id="contact" class="dk panel-dk" style="margin:140px 12px 12px; padding:120px 0 40px">
+    <div class="wrap" style="display:flex; flex-direction:column; gap:80px">
+      <div class="g12" style="row-gap:24px">
+        <p data-reveal class="lbl side" style="padding-top:18px">(04) <span data-i18n="contact_kicker"></span></p>
+        <div class="main" style="display:flex; flex-direction:column; gap:24px">
+          <h2 data-reveal style="margin:0; font:600 clamp(52px, 7.4vw, 108px)/1 'Inter',sans-serif; letter-spacing:-.06em" data-i18n="contact_title"></h2>
+          <p data-reveal class="lead soft" style="max-width:560px" data-i18n="contact_sub"></p>
         </div>
       </div>
 
-      <div class="mt-16 pt-6 border-t border-black/10 flex items-center justify-between font-mono text-[11px] text-black/30">
-        <span id="footerYear"></span>
-        <span data-i18n="footer_rights"></span>
+      <div>
+        <a href="mailto:tha.b@live.hk" class="contact-row" data-reveal><span class="k txt mute" data-i18n="contact_email_l"></span><span class="v">tha.b@live.hk</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        <a href="https://www.linkedin.com/in/thaisbarbosa/" target="_blank" rel="noreferrer" class="contact-row" data-reveal><span class="k txt mute" data-i18n="contact_linkedin_l"></span><span class="v">/in/thaisbarbosa</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        <a href="https://wa.me/5511983382985" target="_blank" rel="noreferrer" class="contact-row" data-reveal style="border-bottom:1px solid rgba(255,255,255,.14)"><span class="k txt mute" data-i18n="contact_phone_l"></span><span class="v">+55 11 98338-2985</span><span class="ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:20px; border-top:1px solid rgba(255,255,255,.2); padding-top:24px">
+        <span class="txt" id="footerYear"></span>
+        <span class="txt mute" data-i18n="footer_rights"></span>
       </div>
     </div>
-    </div>
-  </section>
+  </footer>
 
 </div>
 
 <!-- PROJECT PAGE — opens full screen -->
 <div id="projectPage" class="fixed inset-0 z-[200] hidden bg-[var(--paper)] overflow-y-auto overflow-x-hidden">
-  <button id="btnProjectBack" class="fixed top-5 left-5 md:top-6 md:left-6 z-10 inline-flex items-center gap-2 bg-[var(--paper)]/90 backdrop-blur border border-[var(--hairline)] rounded-full pl-3 pr-4 py-2 font-mono text-[12px] hover:bg-[var(--tint)] transition-colors">
+  <button id="btnProjectBack" class="btn dark fixed top-5 left-5 md:top-6 md:left-6 z-10" style="min-height:44px; padding:0 20px 0 16px">
     <i data-lucide="arrow-left" class="w-[14px] h-[14px]"></i>
     <span data-i18n="back_label"></span>
   </button>
