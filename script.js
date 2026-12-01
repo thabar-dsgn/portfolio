@@ -165,7 +165,9 @@ const AURELIA_PROTOS = [
   "https://claude.ai/artifact/K2p3MqQziYc2sBa164o2it",
   "https://claude.ai/artifact/MtsYZVqa81DFyFqZFuPhWH",
 ];
-const protoUrl = (i) => AURELIA_PROTOS[i] + (lang === "en" ? "#play-MainEN" : "#play-Main");
+const protoUrl = (i) => (typeof i === "string" ? i : AURELIA_PROTOS[i] + (lang === "en" ? "#play-MainEN" : "#play-Main"));
+const HOMEAPP_CASE_URL = "https://claude.ai/artifact/5mFk93f59sK72GiEoYbCzH";
+const HOMEAPP_IMGS = { cover: "img-41.jpg", thumb: "img-42.jpg", atual: "img-43.jpg", a: "img-44.jpg", b: "img-45.jpg", c: "img-46.jpg" };
 const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
@@ -451,6 +453,147 @@ const projects = [
             { i: 0, img: AURELIA_IMGS[0], name: { pt: "01 · Espaço de trabalho", en: "01 · Workspace" }, line: { pt: "Um dashboard clássico com personalidade de luxo.", en: "A classic dashboard with a luxury personality." } },
             { i: 1, img: AURELIA_IMGS[2], name: { pt: "02 · Fluxo guiado", en: "02 · Guided flow" }, line: { pt: "Uma decisão por tela, passo a passo.", en: "One decision per screen, step by step." } },
             { i: 2, img: AURELIA_IMGS[4], name: { pt: "03 · Conversas", en: "03 · Conversations" }, line: { pt: "Um chat com a Aurelia por hóspede, com ações ao lado.", en: "A chat with Aurelia per guest, with actions alongside." }, chosen: true },
+          ],
+        },
+      ],
+    },
+  },
+  { id: "home-app-hotmart", file: "home-app.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, thumb: HOMEAPP_IMGS.thumb,
+    title: { pt: "Home do app Hotmart", en: "Hotmart app home" },
+    desc: { pt: "Redesign da home do app para o comprador voltar: criadores, retomada e o próximo produto numa tela só.", en: "Redesigning the app home so buyers come back: creators, resuming and the next product on one screen." },
+    cs: {
+      eyebrow: { pt: "Estudo de caso · home do app Hotmart · visão do comprador · novembro de 2026", en: "Case study · Hotmart app home · buyer view · November 2026" },
+      title: { pt: "A home que faz o comprador voltar", en: "The home that brings buyers back" },
+      subtitle: { pt: "Conteúdos para continuar, criadores para acompanhar e o próximo produto certo, físico ou digital, numa tela só.", en: "Content to resume, creators to follow and the right next product, physical or digital, on one screen." },
+      meta: [
+        { l: { pt: "Papel", en: "Role" }, v: { pt: "Product design end-to-end (estudo de caso)", en: "End-to-end product design (case study)" } },
+        { l: { pt: "Escopo", en: "Scope" }, v: { pt: "Home do app, visão do comprador", en: "App home, buyer view" } },
+        { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 versões por estado de usuário, protótipo navegável, motion e métricas", en: "3 versions by user state, clickable prototype, motion and metrics" } },
+        { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "App mobile iOS e Android, modos claro e escuro", en: "iOS and Android mobile app, light and dark mode" } },
+      ],
+      sections: [
+        {
+          num: "01",
+          title: { pt: "O problema: a retomada e os criadores ficam fora da home", en: "The problem: resuming and creators live outside the home" },
+          body: {
+            pt: [
+              "A aba Início mostra um banner que leva ao Marketplace e os logos das áreas de membros. \"Continue de onde parou\" fica na aba Produtos. Quem tem um conteúdo só lê na tela que não comprou nada.",
+            ],
+            en: [
+              "The Home tab shows a banner that leads to the Marketplace and the logos of members' areas. \"Continue where you left off\" lives in the Products tab. Someone with a single product reads a screen that says they haven't bought anything.",
+            ],
+          },
+          items: [
+            { title: { pt: "Descoberta genérica", en: "Generic discovery" }, desc: { pt: "Novidades leva para fora do app, sem saber o que a pessoa estuda.", en: "\"What's new\" takes people out of the app, without knowing what they study." } },
+            { title: { pt: "Criador sem rosto", en: "Faceless creators" }, desc: { pt: "Áreas de membros aparecem como logo, sem atividade nem conversa.", en: "Members' areas show up as a logo, with no activity or conversation." } },
+            { title: { pt: "Retomada fora da home", en: "Resuming outside the home" }, desc: { pt: "A ação de maior valor exige trocar de aba.", en: "The highest-value action requires switching tabs." } },
+            { title: { pt: "Sem físicos e sem estado", en: "No physical goods, no state" }, desc: { pt: "Produtos físicos não aparecem, e a home é a mesma para todos.", en: "Physical products don't appear, and the home is the same for everyone." } },
+          ],
+          case: { pt: "O comprador escolhe pelo criador, mas costuma levar alguns dias para decidir. A home pode manter o criador na tela durante esse intervalo.", en: "Buyers choose by creator, but usually take a few days to decide. The home can keep the creator on screen during that window." },
+        },
+        { isImage: true, src: HOMEAPP_IMGS.atual, zoomable: true, caption: { pt: "A home atual: aba Início e aba Produtos.", en: "The current home: Home tab and Products tab." } },
+        {
+          num: "02",
+          title: { pt: "A proposta: três homes, conforme o que a pessoa já comprou", en: "The proposal: three homes, based on what the person already bought" },
+          body: {
+            pt: [
+              "Quem tem vários produtos, um só ou nenhum vê uma home diferente. Cada versão tem uma métrica principal, o número que mostra se ela funciona.",
+              "Os princípios: criador primeiro, com rosto, nome e atividade; continuar antes de descobrir; físico e digital juntos, com o formato virando selo; prévia antes da compra; comunidade com sinal de vida; uma lista só no lugar das três abas.",
+            ],
+            en: [
+              "Someone with many products, one product or none sees a different home. Each version has a primary metric, the number that shows whether it works.",
+              "The principles: creator first, with face, name and activity; resume before discovering; physical and digital together, with format as a tag; preview before buying; a community with signs of life; one list instead of three tabs.",
+            ],
+          },
+        },
+        { isImage: true, src: HOMEAPP_IMGS.a, zoomable: true, caption: { pt: "Versão A · vários produtos: stories, retomada, Para você com preço, comunidade, produto dentro do story e compras por formato.", en: "Version A · many products: stories, resume, For you with prices, community, product inside the story and purchases by format." } },
+        {
+          num: "03",
+          title: { pt: "A · vários produtos: a home se organiza pelo que a pessoa mais usa", en: "A · many products: the home organises around what the person uses most" },
+          body: {
+            pt: [
+              "Stories dos criadores fixos no topo, com live, produto e preço. Continue de onde parou com prévia em vídeo, que começa muda. Para você com o motivo da indicação. Comunidades com resposta do criador e respostas rápidas. Pedido com rastreio e compras por formato.",
+              "Métrica principal: quem estuda ou compra de novo em até 7 dias a partir da home. Um toque numa capa pode ser só curiosidade, então a métrica conta aula assistida ou compra.",
+            ],
+            en: [
+              "Creator stories pinned at the top, with live, product and price. Continue where you left off with a video preview that starts muted. For you with the reason for each pick. Communities with creator replies and quick responses. Order tracking and purchases by format.",
+              "Primary metric: people who study or buy again within 7 days from the home. A tap on a cover can be mere curiosity, so the metric counts a lesson watched or a purchase.",
+            ],
+          },
+        },
+        { isImage: true, src: HOMEAPP_IMGS.b, zoomable: true, caption: { pt: "Versão B · um produto: conteúdo em destaque, primeiros passos e a comunidade do criador.", en: "Version B · one product: featured content, first steps and the creator's community." } },
+        {
+          num: "04",
+          title: { pt: "B · um produto: o primeiro produto vira o primeiro hábito", en: "B · one product: the first product becomes the first habit" },
+          body: {
+            pt: [
+              "\"Comece seu conteúdo por aqui\" mostra o conteúdo em destaque, três passos e a aula 2. Stories do criador e perfis sugeridos, com Seguir dentro do story. A comunidade vem incluída no conteúdo.",
+              "Métrica principal: aula 2 concluída em até 7 dias. A primeira aula costuma ser vista logo após a compra; a segunda já mostra intenção de continuar.",
+            ],
+            en: [
+              "\"Start your content here\" shows the featured content, three steps and lesson 2. Creator stories and suggested profiles, with Follow inside the story. The community comes included with the content.",
+              "Primary metric: lesson 2 completed within 7 days. The first lesson is usually watched right after purchase; the second already shows intent to continue.",
+            ],
+          },
+        },
+        { isImage: true, src: HOMEAPP_IMGS.c, zoomable: true, caption: { pt: "Versão C · sem produtos: busca, interesses, criadores em alta e mais vendidos com preço.", en: "Version C · no products: search, interests, trending creators and best sellers with prices." } },
+        {
+          num: "05",
+          title: { pt: "C · sem produtos: quem ainda não comprou descobre pelo criador", en: "C · no products: people who haven't bought yet discover through creators" },
+          body: {
+            pt: [
+              "Busca e interesses mudam criadores, prévias e ofertas. Criadores em alta com prévia em vídeo, muda por padrão. Mais vendidos com preço. No fim, uma linha para quem comprou com outro e-mail entrar com a outra conta.",
+              "Métrica principal: primeira compra em até 14 dias. Para quem ainda não comprou, a home funciona como vitrine.",
+            ],
+            en: [
+              "Search and interests change creators, previews and offers. Trending creators with a video preview, muted by default. Best sellers with prices. At the end, a line for people who bought with another email to sign in with that account.",
+              "Primary metric: first purchase within 14 days. For people who haven't bought yet, the home works as a storefront.",
+            ],
+          },
+        },
+        {
+          num: "06",
+          title: { pt: "A aposta", en: "The bet" },
+          body: {
+            pt: ["O comprador volta quando encontra na home uma aula pela metade ou um post novo de quem acompanha. Vender de novo para quem já comprou custa menos e converte mais do que conquistar um cliente novo."],
+            en: ["Buyers come back when the home shows a half-finished lesson or a new post from someone they follow. Selling again to existing buyers costs less and converts better than winning a new customer."],
+          },
+          quote: {
+            pt: "\"Se a home mostrar o progresso, os criadores e as comunidades do que a pessoa já comprou, então mais compradores vão estudar ou comprar de novo em até 7 dias, porque sempre haverá uma aula a terminar ou uma novidade de quem eles seguem.\"",
+            en: "\"If the home shows progress, creators and communities from what the person already bought, then more buyers will study or buy again within 7 days, because there will always be a lesson to finish or news from someone they follow.\"",
+          },
+          cite: { pt: "— Hipótese do redesign", en: "— Redesign hypothesis" },
+          stats: [
+            { v: "60–70%", l: { pt: "chance de vender para um cliente atual, contra 5% a 20% para alguém novo (Marketing Metrics)", en: "chance of selling to an existing customer, versus 5% to 20% for a new one (Marketing Metrics)" } },
+            { v: "10–15%", l: { pt: "conclusão média de cursos no próprio ritmo (Kajabi, 2026)", en: "average completion of self-paced courses (Kajabi, 2026)" } },
+            { v: "34%", l: { pt: "completaram o cartão de fidelidade com dois carimbos já marcados, contra 19% sem (Nunes e Drèze, 2006)", en: "completed the loyalty card with two stamps pre-filled, versus 19% without (Nunes & Drèze, 2006)" } },
+            { v: "81%", l: { pt: "dos brasileiros já compraram por indicação de influenciador (YOUPIX e Nielsen, 2026)", en: "of Brazilians have bought on an influencer's recommendation (YOUPIX & Nielsen, 2026)" } },
+          ],
+        },
+        {
+          num: "07",
+          title: { pt: "Como provar", en: "How to prove it" },
+          body: {
+            pt: ["Métrica norte para as três homes: compradores que estudam ou compram em até 7 dias a partir da home. Sem dados de uso nesta etapa, as direções são hipóteses."],
+            en: ["North-star metric for all three homes: buyers who study or buy within 7 days starting from the home. With no usage data at this stage, the directions are hypotheses."],
+          },
+          findings: [
+            { title: { pt: "Linha de base", en: "Baseline" }, desc: { pt: "Medir a home atual por 2 a 4 semanas.", en: "Measure the current home for 2 to 4 weeks." }, verdict: { pt: "Passo 1", en: "Step 1" } },
+            { title: { pt: "Estado C primeiro", en: "State C first" }, desc: { pt: "Não tem compra a perder e mostra o efeito em vendas mais cedo. Depois o B, medindo a aula 2; por último o A.", en: "There's no purchase to lose and sales effects show earlier. Then B, measuring lesson 2; A last." }, verdict: { pt: "Passo 2", en: "Step 2" } },
+            { title: { pt: "Guardrails", en: "Guardrails" }, desc: { pt: "Tempo até retomar a aula, reembolsos em 7 dias de compras pela home, carregamento e tempo de resposta do criador.", en: "Time to resume a lesson, 7-day refunds on purchases from the home, loading and creator response time." }, verdict: { pt: "Proteção", en: "Protection" } },
+          ],
+          signal: { pt: "Preços, descontos, posts e nomes de alunos são exemplos de interface. A mídia dos criadores foi fornecida para o protótipo.", en: "Prices, discounts, posts and student names are interface examples. Creator media was provided for the prototype." },
+        },
+        {
+          isPrototypes: true,
+          num: "08",
+          title: { pt: "Navegue no protótipo", en: "Try the prototype" },
+          body: {
+            pt: ["O estudo completo tem o protótipo navegável das três versões dentro de um celular, nos modos claro e escuro, além dos oito efeitos de motion, a revisão de acessibilidade (WCAG 2.2 AA) e as regras de iOS e Android."],
+            en: ["The full study has the clickable prototype of all three versions inside a phone, in light and dark mode, plus the eight motion effects, the accessibility review (WCAG 2.2 AA) and the iOS and Android rules."],
+          },
+          protos: [
+            { i: HOMEAPP_CASE_URL, img: HOMEAPP_IMGS.thumb, name: { pt: "Home do app Hotmart · A, B e C", en: "Hotmart app home · A, B and C" }, line: { pt: "Role, arraste os stories, puxe para atualizar e abra um story.", en: "Scroll, drag the stories, pull to refresh and open a story." } },
           ],
         },
       ],
@@ -1233,7 +1376,7 @@ function csSection(s) {
         <h3 class="h3 mb-4" style="font-size:clamp(26px,2.6vw,36px)">${s.title[lang]}</h3>
         ${s.body[lang].map((p) => `<p class="text-[16px] text-[var(--muted)] leading-relaxed mb-3">${p}</p>`).join("")}
         <div ${BREAKOUT}>
-          <ul class="wrap" style="list-style:none; margin-top:32px; display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px">
+          <ul class="wrap" style="list-style:none; margin-top:32px; display:grid; grid-template-columns:${s.protos.length === 1 ? "minmax(0, 560px)" : "repeat(auto-fit, minmax(280px, 1fr))"}; gap:20px">
             ${s.protos.map((p) => `
               <li class="card" style="display:flex; flex-direction:column; gap:16px; padding:16px">
                 <a href="${protoUrl(p.i)}" target="_blank" rel="noopener" style="display:block; border-radius:12px; overflow:hidden" aria-label="${dict[lang].proto_open}: ${p.name[lang]}">
