@@ -151,6 +151,9 @@ const PARTNER_DASHBOARD_IMG = "img-23.webp";
 CASE_IMAGES.push(PARTNER_DASHBOARD_IMG);
 const UI_KIT_IMG = "img-24.webp";
 CASE_IMAGES.push(UI_KIT_IMG);
+const AURELIA_IMGS = ["img-34.jpg", "img-35.jpg", "img-36.jpg", "img-37.jpg", "img-38.jpg", "img-39.jpg", "img-40.jpg"];
+const AURELIA_COVER_IMAGE = "img-38.jpg";
+const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
   { id: "tutor", file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
@@ -266,6 +269,159 @@ const projects = [
           },
         },
         { isSlider: true, images: [IMG6, IMG7, IMG8] },
+      ],
+    },
+  },
+  { id: "aurelia", file: "aurelia.app", company: "Enter", year: "2026", isProtected: false, gated: false, coverImage: AURELIA_COVER_IMAGE, thumb: AURELIA_THUMB,
+    title: { pt: "Aurelia", en: "Aurelia" },
+    desc: { pt: "Três direções de produto para um concierge de hotel de luxo que supervisiona agentes de IA.", en: "Three product directions for a luxury-hotel concierge who oversees AI agents." },
+    cs: {
+      eyebrow: { pt: "Desafio de product design · Enter · dezembro de 2026", en: "Product design home task · Enter · December 2026" },
+      title: { pt: "Aurelia", en: "Aurelia" },
+      subtitle: { pt: "Desenhando o momento humano num produto nativo de IA.", en: "Designing the human moment in an AI-native product." },
+      meta: [
+        { l: { pt: "Papel", en: "Role" }, v: { pt: "Product Designer (desafio individual)", en: "Product Designer (individual task)" } },
+        { l: { pt: "Contexto", en: "Context" }, v: { pt: "Desafio de product design da Enter", en: "Enter's product design home task" } },
+        { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 direções de produto, protótipos navegáveis e estudo de métricas", en: "3 product directions, clickable prototypes and a metrics study" } },
+        { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "Web desktop, modos claro e escuro", en: "Desktop web, light and dark mode" } },
+      ],
+      sections: [
+        {
+          num: "01",
+          title: { pt: "O desafio", en: "The brief" },
+          body: {
+            pt: [
+              "A Aurelia é uma plataforma de concierge com IA para hotéis exclusivos. Os agentes de IA entendem os pedidos dos hóspedes, falam com fornecedores, checam disponibilidade, fazem reservas e montam roteiros.",
+              "O briefing da Enter pedia uma experiência web desktop em que o concierge supervisiona esses agentes, entra quando é preciso julgamento humano e devolve o trabalho. Um concierge acompanha cerca de 40 hóspedes ao mesmo tempo.",
+            ],
+            en: [
+              "Aurelia is an AI-powered concierge platform for exclusive hotels. Its AI agents understand guest requests, coordinate with providers, check availability, make bookings and prepare itineraries.",
+              "Enter's brief asked for a desktop web experience where the concierge oversees those agents, steps in when human judgment is needed and hands the work back. One concierge looks after around 40 guests at once.",
+            ],
+          },
+          quote: {
+            pt: "\"O papel do concierge não é executar cada tarefa, e sim supervisionar o trabalho da IA, intervir quando necessário e garantir uma experiência excepcional a cada hóspede.\"",
+            en: "\"The concierge's role is not to execute every task, but to oversee the AI's work, intervene when necessary, and ensure every guest receives an exceptional experience.\"",
+          },
+          cite: { pt: "— Briefing da Enter", en: "— Enter's brief" },
+        },
+        {
+          num: "02",
+          title: { pt: "O cenário: um casal VIP e um barco", en: "The scenario: a VIP couple and a boat" },
+          body: {
+            pt: [
+              "Terça de manhã. Um casal VIP chega na sexta para quatro noites e pede transfer, jantar no sábado, spa e um passeio privado de barco ao pôr do sol no domingo, de preferência abaixo de €1.000. Transfer e jantar já estão confirmados; o spa aguarda o parceiro; o barco privado pedido está indisponível.",
+              "A IA encontrou duas alternativas e recomenda apresentar as duas, começando pela B. O que ela não sabe: o concierge lembra que o casal faz 10 anos de casamento no domingo.",
+            ],
+            en: [
+              "Tuesday morning. A VIP couple arrives on Friday for four nights and asks for an airport transfer, Saturday dinner, a spa treatment and a private sunset boat trip on Sunday, ideally under €1,000. Transfer and dinner are confirmed; the spa is waiting on the provider; the private boat they asked for is unavailable.",
+              "The AI found two alternatives and recommends presenting both, leading with B. What it doesn't know: the concierge remembers the couple's 10th wedding anniversary is on Sunday.",
+            ],
+          },
+          items: [
+            { title: { pt: "Opção A · passeio compartilhado · €700", en: "Option A · shared cruise · €700" }, desc: { pt: "Dentro do orçamento, mas não é privado. Exige confirmação do hóspede.", en: "Within budget, but not private. Needs guest confirmation." } },
+            { title: { pt: "Opção B · iate privado · €1.400", en: "Option B · private yacht · €1,400" }, desc: { pt: "Combina com o que o casal prefere, mas fica €400 acima do teto. Exige autorização explícita. Hold sem custo até quinta, 18:00.", en: "Fits what the couple prefers, but €400 over budget. Needs explicit authorisation. Free hold until Thursday, 18:00." } },
+          ],
+          case: { pt: "Regras: só o concierge envia mensagens ao hóspede, e a IA nunca usa verba do hotel.", en: "Rules: only the concierge sends guest messages, and the AI never uses hotel funds." },
+        },
+        {
+          num: "03",
+          title: { pt: "A oportunidade", en: "The opportunity" },
+          body: {
+            pt: [
+              "A Aurelia já resolve sozinha a maior parte dos pedidos. Ela para quando um casal VIP quer um iate privado acima do orçamento, para um aniversário que só o concierge conhece. Se o concierge acerta esse momento, o hotel vende o upgrade e o casal ganha um motivo para voltar.",
+              "Por isso desenhei três direções de produto. As três seguem o briefing e as regras do hotel; o que muda é de onde vem o dinheiro: produtividade, consistência ou reservas premium.",
+            ],
+            en: [
+              "Aurelia already handles most requests on her own. She stops when a VIP couple wants a private yacht over budget, for an anniversary only the concierge knows about. If the concierge handles that well, the hotel sells the upgrade and the couple has a reason to come back.",
+              "So I designed three product directions. All three follow the brief and the hotel's rules; they differ in where the money comes from: productivity, consistency or premium bookings.",
+            ],
+          },
+          stats: [
+            { v: "40", l: { pt: "hóspedes por concierge, com a IA fazendo a maior parte", en: "guests per concierge, with the AI doing most of the work" } },
+            { v: "€700", l: { pt: "de diferença entre o passeio compartilhado e o iate privado", en: "between the shared cruise and the private yacht" } },
+            { v: "1", l: { pt: "momento humano que a IA não resolve sozinha", en: "human moment the AI cannot handle alone" } },
+            { v: "3", l: { pt: "direções de produto, cada uma com seu caso de negócio", en: "product directions, each with its own business case" } },
+          ],
+        },
+        {
+          num: "04",
+          title: { pt: "O que toda direção garante", en: "What every direction guarantees" },
+          body: {
+            pt: ["Antes de divergir, fixei as regras que valem para as três propostas."],
+            en: ["Before diverging, I fixed the rules that hold for all three proposals."],
+          },
+          items: [
+            { title: { pt: "Só o concierge envia", en: "Only the concierge sends" }, desc: { pt: "A Aurelia rascunha toda mensagem; uma pessoa sempre aprova.", en: "Aurelia drafts every guest message; a person always approves it." } },
+            { title: { pt: "O hóspede decide", en: "The guest decides" }, desc: { pt: "Opções compartilhadas pedem confirmação; acima do orçamento pede autorização explícita.", en: "Shared options need confirmation; anything over budget needs explicit authorisation." } },
+            { title: { pt: "Sem verba do hotel", en: "No hotel funds" }, desc: { pt: "Extras são oferecidos pagos pelo hóspede, nunca por conta da casa.", en: "Extras are offered as guest-paid options, never comped." } },
+            { title: { pt: "Acessível desde o início", en: "Accessible by design" }, desc: { pt: "WCAG 2.2 AA em contraste, teclado e leitores de tela, respeitando a preferência por menos movimento.", en: "WCAG 2.2 AA for contrast, keyboard and screen readers, respecting reduced motion." } },
+          ],
+          case: { pt: "Toda mensagem ao hóspede tem 10 segundos para desfazer depois do envio.", en: "Every guest message can be undone for 10 seconds after sending." },
+        },
+        { isImage: true, src: AURELIA_IMGS[0], zoomable: true, caption: { pt: "Direção 01 · Espaço de trabalho: fila de triagem e o caso dos Laurent numa tela só, em creme, azul-marinho e dourado.", en: "Direction 01 · Workspace: triage queue and the Laurents' case on one screen, in cream, navy and gold." } },
+        {
+          num: "05",
+          title: { pt: "Direção 01 · Espaço de trabalho", en: "Direction 01 · Workspace" },
+          body: {
+            pt: [
+              "Um dashboard clássico de operação vestido como um hotel cinco estrelas. A fila de triagem fica ao lado do caso completo do hóspede, então o concierge compara as duas opções de barco, orienta a IA num chat lateral e envia sem sair da tela.",
+              "Feita para equipes experientes, com alto volume. O lucro vem da produtividade: mais hóspedes bem atendidos por concierge. Métrica norte: exceções resolvidas dentro do prazo, por concierge, por turno.",
+            ],
+            en: [
+              "A classic operations dashboard dressed like a five-star hotel. The triage queue sits beside the guest's full case, so the concierge compares both boat options, briefs the AI in a side chat and sends without leaving the screen.",
+              "Built for experienced, high-volume teams. Profit comes from productivity: more guests served well per concierge. North-star metric: exceptions resolved within SLA, per concierge, per shift.",
+            ],
+          },
+        },
+        { isImage: true, src: AURELIA_IMGS[2], zoomable: true, caption: { pt: "Direção 02 · Fluxo guiado: o dia abre com três decisões em ordem de prazo.", en: "Direction 02 · Guided flow: the day opens with three decisions ordered by deadline." } },
+        {
+          num: "06",
+          title: { pt: "Direção 02 · Fluxo guiado", en: "Direction 02 · Guided flow" },
+          body: {
+            pt: [
+              "Cada caso vira uma sequência calma: Entender, Decidir, Seu contexto, Mensagem, Continuar. Uma pergunta por tela faz com que nada seja pulado e toda regra do hotel seja aplicada do mesmo jeito, por qualquer pessoa. A Aurelia explica cada recomendação antes da escolha.",
+              "Feita para hotéis com equipe nova ou alta rotatividade. O lucro vem da consistência: treinamento mais barato e menos erros caros. Métrica norte: exceções resolvidas certas de primeira.",
+            ],
+            en: [
+              "Each case becomes a calm sequence: Understand, Decide, Your context, Message, Continue. One question per screen means nothing is skipped and every hotel rule is applied the same way, by anyone. Aurelia explains each recommendation before the choice.",
+              "Built for hotels onboarding new staff or with high turnover. Profit comes from consistency: cheaper training and fewer expensive mistakes. North-star metric: exceptions resolved right the first time.",
+            ],
+          },
+        },
+        { isImage: true, src: AURELIA_IMGS[4], zoomable: true, caption: { pt: "Direção 03 · Conversas: o chat dos Laurent com cartões de decisão e o painel do caso ao vivo.", en: "Direction 03 · Conversations: the Laurents' chat with decision cards and the live case panel." } },
+        {
+          num: "07",
+          title: { pt: "Direção 03 · Conversas (a recomendada)", en: "Direction 03 · Conversations (recommended)" },
+          body: {
+            pt: [
+              "Cada hóspede é uma conversa com a Aurelia, num formato de mensagens que a equipe já conhece. Ela conta o que fez e traz cada decisão como um cartão no chat. Quando o concierge diz \"eles fazem 10 anos no domingo\", a recomendação, a mensagem e o perfil do hóspede se atualizam.",
+              "Um painel ao vivo mantém à vista o próximo passo, a contagem do hold e os serviços. A autonomia é configurável: as regras do hotel ficam travadas e cada outra ação pode ser \"faz sozinha\", \"pede a você\" ou \"não faz\".",
+              "Métrica norte: exceções personalizadas convertidas, ou seja, casos em que o concierge mudou o plano e o hóspede aceitou.",
+            ],
+            en: [
+              "Each guest is a conversation with Aurelia, in a messaging format the team already knows. She reports what she has done and brings each decision as a card in the chat. When the concierge says \"it's their 10th anniversary on Sunday\", the recommendation, the message and the guest profile all update.",
+              "A live panel keeps the next step, the hold countdown and the services in view. Autonomy is configurable: hotel rules are locked and every other action can be set to \"does it alone\", \"asks you\" or \"never\".",
+              "North-star metric: personalised exceptions converted, meaning cases where the concierge changed the plan and the guest accepted.",
+            ],
+          },
+        },
+        { isImage: true, src: AURELIA_IMGS[5], zoomable: true, caption: { pt: "Autonomia da Aurelia: regras fixas do hotel e níveis por ação.", en: "Aurelia's autonomy: fixed hotel rules and per-action levels." } },
+        { isImage: true, src: AURELIA_IMGS[6], zoomable: true, caption: { pt: "Um hóspede escreve: a Aurelia separa os pedidos, confere regras e parceiros e escreve a resposta (modo escuro).", en: "A guest writes in: Aurelia sorts the requests, checks rules and partners and drafts the reply (dark mode)." } },
+        {
+          num: "08",
+          title: { pt: "Minha recomendação: comece por Conversas", en: "My recommendation: start with Conversations" },
+          body: {
+            pt: ["Ela transforma o que o concierge sabe em reservas premium. Num piloto, eu acompanharia aceite do premium, contexto adicionado pelo concierge, tempo do alerta ao envio e trabalho devolvido à IA."],
+            en: ["It turns what the concierge knows into premium bookings. In a pilot, I'd track premium acceptance, context added by the concierge, time from flag to send, and work handed back to the AI."],
+          },
+          findings: [
+            { title: { pt: "Por quê", en: "Why" }, desc: { pt: "O briefing gira em torno do momento em que a IA precisa de uma pessoa. Em Conversas o concierge resolve isso numa frase, e essa frase pode virar uma reserva premium e um perfil mais completo para a próxima estadia.", en: "The brief centres on the moment the AI needs a person. In Conversations the concierge handles it in one sentence, and that sentence can become a premium booking and a richer profile for the next stay." }, verdict: { pt: "Decisão", en: "Decision" } },
+            { title: { pt: "O trade-off que aceitei", en: "The trade-off I accepted" }, desc: { pt: "Menos densidade que o espaço de trabalho. O painel ao vivo fixa serviços, hold e próximo passo, então o estado nunca fica só nas mensagens.", en: "Less density than the workspace. The live panel keeps services, hold and next step pinned, so state never lives only in messages." }, verdict: { pt: "Trade-off", en: "Trade-off" } },
+            { title: { pt: "Quando escolher outra", en: "When to choose another" }, desc: { pt: "O espaço de trabalho se a maior parte do trabalho for triagem de rotina em alto volume; o fluxo guiado se a rotatividade for alta ou um erro tiver risco jurídico ou financeiro.", en: "The workspace if most work is routine triage at high volume; the guided flow if turnover is high or one mistake carries legal or financial risk." }, verdict: { pt: "Alternativas", en: "Alternatives" } },
+          ],
+          signal: { pt: "As metas de cada direção são hipóteses a validar num piloto, não resultados.", en: "Each direction's targets are hypotheses to validate in a pilot, not results." },
+        },
       ],
     },
   },
