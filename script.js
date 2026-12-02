@@ -51,6 +51,18 @@ const dict = {
     gate_error: "Senha incorreta — tente de novo.",
     back_label: "Voltar",
     proto_open: "Navegar no protótipo",
+    d_best: "Feita para",
+    d_why: "Por que vence",
+    d_asks: "O que pede de você",
+    d_ns: "Métrica norte",
+    d_metrics: "Estudo de métricas",
+    d_col_metric: "Métrica",
+    d_col_how: "Como medir",
+    d_col_target: "Meta do piloto",
+    d_guards: "Métricas de proteção",
+    d_measure: "Como medimos",
+    d_profit: "Oportunidade de lucro",
+    d_recommended: "Recomendada",
     proto_all: "Ver os protótipos",
     proto_recommended: "Recomendada",
     proto_note: "Abre numa nova aba. Funciona melhor no computador.",
@@ -110,6 +122,18 @@ const dict = {
     gate_error: "Wrong password — try again.",
     back_label: "Back",
     proto_open: "Open the prototype",
+    d_best: "Built for",
+    d_why: "Why it wins",
+    d_asks: "What it asks of you",
+    d_ns: "North-star metric",
+    d_metrics: "Metrics study",
+    d_col_metric: "Metric",
+    d_col_how: "How to measure",
+    d_col_target: "Pilot target",
+    d_guards: "Guardrail metrics",
+    d_measure: "How we measure",
+    d_profit: "Profit opportunity",
+    d_recommended: "Recommended",
     proto_all: "See the prototypes",
     proto_recommended: "Recommended",
     proto_note: "Opens in a new tab. Works best on desktop.",
@@ -289,7 +313,7 @@ const projects = [
       ],
     },
   },
-  { id: "aurelia", file: "aurelia.app", company: "Product design", year: "2026", isProtected: false, gated: false, coverImage: AURELIA_COVER_IMAGE, thumb: AURELIA_THUMB,
+  { id: "aurelia", file: "aurelia.app", company: "Product design", year: "2026", isProtected: false, gated: false, coverContained: true, coverImage: AURELIA_COVER_IMAGE, thumb: AURELIA_THUMB,
     title: { pt: "Aurelia", en: "Aurelia" },
     desc: { pt: "Três direções de produto para um concierge de hotel de luxo que supervisiona agentes de IA.", en: "Three product directions for a luxury-hotel concierge who oversees AI agents." },
     cs: {
@@ -376,60 +400,110 @@ const projects = [
           ],
           case: { pt: "Toda mensagem ao hóspede tem 10 segundos para desfazer depois do envio.", en: "Every guest message can be undone for 10 seconds after sending." },
         },
-        { isImage: true, src: AURELIA_IMGS[0], zoomable: true, caption: { pt: "Direção 01 · Espaço de trabalho: fila de triagem e o caso dos Laurent numa tela só, em creme, azul-marinho e dourado.", en: "Direction 01 · Workspace: triage queue and the Laurents' case on one screen, in cream, navy and gold." } },
         {
-          num: "05",
+          isDirection: true, anchor: "prototypes", num: "05", proto: 0, video: "aurelia-c1.mp4", poster: "aurelia-c1.jpg",
           title: { pt: "Direção 01 · Espaço de trabalho", en: "Direction 01 · Workspace" },
-          proto: 0,
-          body: {
-            pt: [
-              "Um dashboard clássico de operação vestido como um hotel cinco estrelas. A fila de triagem fica ao lado do caso completo do hóspede, então o concierge compara as duas opções de barco, orienta a IA num chat lateral e envia sem sair da tela.",
-              "Feita para equipes experientes, com alto volume. O lucro vem da produtividade: mais hóspedes bem atendidos por concierge. Métrica norte: exceções resolvidas dentro do prazo, por concierge, por turno.",
-            ],
-            en: [
-              "A classic operations dashboard dressed like a five-star hotel. The triage queue sits beside the guest's full case, so the concierge compares both boat options, briefs the AI in a side chat and sends without leaving the screen.",
-              "Built for experienced, high-volume teams. Profit comes from productivity: more guests served well per concierge. North-star metric: exceptions resolved within SLA, per concierge, per shift.",
-            ],
+          line: { pt: "Veja todos os hóspedes e decida cada caso sem sair da tela.", en: "See every guest and decide each case without leaving the screen." },
+          caption: { pt: "No vídeo: o concierge abre o barco, conta à Aurelia sobre o aniversário, revisa o rascunho e passa para o próximo hóspede.", en: "In the video: the concierge opens the boat, tells Aurelia about the anniversary, reviews the draft and moves to the next guest." },
+          concept: {
+            pt: "Um dashboard clássico de operação vestido como um hotel cinco estrelas: serifa, creme, azul-marinho e dourado. A fila de triagem fica ao lado do caso completo do hóspede, então o concierge compara opções, orienta a IA e envia sem sair da tela.",
+            en: "A classic operations dashboard dressed like a five-star hotel: serif type, cream, navy and gold. The triage queue sits beside the guest's full case, so the concierge compares options, briefs the AI and sends without leaving the screen.",
           },
+          bestFor: { pt: "Equipes experientes de concierge, com alto volume, trabalhando numa mesa.", en: "Experienced, high-volume concierge teams working at a desk." },
+          strengths: {
+            pt: ["O caminho mais rápido para quem já conhece a operação.", "As duas opções de barco ficam lado a lado, então comparar €700 e €1.400 leva um olhar.", "Padrão de dashboard conhecido, então a implantação exige pouca mudança.", "Visual de luxo alinhado à marca que o hóspede vê."],
+            en: ["The fastest path for people who already know the operation.", "Both boat options sit side by side, so comparing €700 and €1,400 takes one look.", "Familiar dashboard pattern, so rollout needs little change management.", "Luxury look that matches the brand guests see."],
+          },
+          asks: { pt: ["Tela grande e equipe experiente.", "Conforto com informação densa."], en: ["A large screen and a seasoned team.", "Comfort with dense information."] },
+          ns: { pt: "Exceções resolvidas dentro do prazo, por concierge, por turno.", en: "Exceptions resolved within SLA, per concierge, per shift." },
+          nsWhy: { pt: "Conta quantos hóspedes a mesma equipe atende bem, então a velocidade nunca custa qualidade.", en: "It counts how many guests the same team serves well, so speed never comes at the cost of quality." },
+          kpis: [
+            [{ pt: "Tempo até a decisão", en: "Time to decision" }, { pt: "Do caso sinalizado à opção escolhida", en: "From case flagged to option chosen" }, "−30%"],
+            [{ pt: "Casos por concierge por turno", en: "Cases per concierge per shift" }, { pt: "Exceções resolvidas ÷ turnos", en: "Resolved exceptions ÷ staffed shifts" }, "+20%"],
+            [{ pt: "Conversão de holds", en: "Hold conversion" }, { pt: "Holds que viram reserva antes de vencer", en: "Holds that become bookings before expiry" }, { pt: "+15 p.p.", en: "+15 pts" }],
+            [{ pt: "Aceite do premium", en: "Premium acceptance" }, { pt: "Hóspedes que aceitam a opção superior", en: "Guests who accept the higher-tier option" }, { pt: "+10 p.p.", en: "+10 pts" }],
+          ],
+          guards: { pt: ["Holds vencendo sem decisão (meta: zero).", "Mensagens corrigidas depois do envio.", "Carga de trabalho do concierge (NASA-TLX) não pode subir."], en: ["Holds expiring without a decision (target: zero).", "Messages corrected after sending.", "Concierge workload score (NASA-TLX) must not rise."] },
+          measure: { pt: "Registro de eventos por caso: sinalizado, aberto, opção escolhida, rascunho editado, enviado, desfazer usado, hold liberado ou vencido. Piloto de quatro semanas num hotel, comparado às ferramentas atuais, separado por senioridade.", en: "Event log per case: flagged, opened, option selected, draft edited, sent, undo used, hold released or expired. Four-week pilot in one property against current tools, split by concierge seniority." },
+          profit: { pt: "O lucro vem da produtividade: mais hóspedes bem atendidos por concierge.", en: "Profit comes from productivity: more guests served well per concierge." },
+          formula: { pt: "Ganho mensal = horas economizadas × custo-hora + holds recuperados × valor médio do premium", en: "Monthly gain = hours saved × hourly cost + holds recovered × average premium value" },
         },
-        { isImage: true, src: AURELIA_IMGS[2], zoomable: true, caption: { pt: "Direção 02 · Fluxo guiado: o dia abre com três decisões em ordem de prazo.", en: "Direction 02 · Guided flow: the day opens with three decisions ordered by deadline." } },
         {
-          num: "06",
+          isDirection: true, num: "06", proto: 1, video: "aurelia-c2.mp4", poster: "aurelia-c2.jpg",
           title: { pt: "Direção 02 · Fluxo guiado", en: "Direction 02 · Guided flow" },
-          proto: 1,
-          body: {
-            pt: [
-              "Cada caso vira uma sequência calma: Entender, Decidir, Seu contexto, Mensagem, Continuar. Uma pergunta por tela faz com que nada seja pulado e toda regra do hotel seja aplicada do mesmo jeito, por qualquer pessoa. A Aurelia explica cada recomendação antes da escolha.",
-              "Feita para hotéis com equipe nova ou alta rotatividade. O lucro vem da consistência: treinamento mais barato e menos erros caros. Métrica norte: exceções resolvidas certas de primeira.",
-            ],
-            en: [
-              "Each case becomes a calm sequence: Understand, Decide, Your context, Message, Continue. One question per screen means nothing is skipped and every hotel rule is applied the same way, by anyone. Aurelia explains each recommendation before the choice.",
-              "Built for hotels onboarding new staff or with high turnover. Profit comes from consistency: cheaper training and fewer expensive mistakes. North-star metric: exceptions resolved right the first time.",
-            ],
+          line: { pt: "Concierges novos seguem os mesmos passos do seu melhor concierge, desde o primeiro dia.", en: "New concierges follow the same steps as your best one, from day one." },
+          caption: { pt: "No vídeo: a fila do dia, a escolha do iate, a ocasião contada à Aurelia, o tom da mensagem e o envio com desfazer.", en: "In the video: the day's queue, choosing the yacht, telling Aurelia about the occasion, the message tone and sending with undo." },
+          concept: {
+            pt: "O dia abre numa fila curta de decisões em ordem de prazo. Cada caso vira uma sequência calma: Entender, Decidir, Seu contexto, Mensagem, Continuar. Uma pergunta por tela faz com que nada seja pulado e toda regra do hotel seja aplicada do mesmo jeito, por qualquer pessoa.",
+            en: "The day opens as a short queue of decisions ordered by deadline. Each case becomes a calm sequence: Understand, Decide, Your context, Message, Continue. One question per screen means nothing is skipped and every hotel rule is applied the same way, by anyone.",
           },
-        },
-        { isImage: true, src: AURELIA_IMGS[4], zoomable: true, caption: { pt: "Direção 03 · Conversas: o chat dos Laurent com cartões de decisão e o painel do caso ao vivo.", en: "Direction 03 · Conversations: the Laurents' chat with decision cards and the live case panel." } },
-        {
-          num: "07",
-          title: { pt: "Direção 03 · Conversas (a recomendada)", en: "Direction 03 · Conversations (recommended)" },
-          proto: 2,
-          body: {
-            pt: [
-              "Cada hóspede é uma conversa com a Aurelia, num formato de mensagens que a equipe já conhece. Ela conta o que fez e traz cada decisão como um cartão no chat. Quando o concierge diz \"eles fazem 10 anos no domingo\", a recomendação, a mensagem e o perfil do hóspede se atualizam.",
-              "Um painel ao vivo mantém à vista o próximo passo, a contagem do hold e os serviços. A autonomia é configurável: as regras do hotel ficam travadas e cada outra ação pode ser \"faz sozinha\", \"pede a você\" ou \"não faz\".",
-              "Métrica norte: exceções personalizadas convertidas, ou seja, casos em que o concierge mudou o plano e o hóspede aceitou.",
-            ],
-            en: [
-              "Each guest is a conversation with Aurelia, in a messaging format the team already knows. She reports what she has done and brings each decision as a card in the chat. When the concierge says \"it's their 10th anniversary on Sunday\", the recommendation, the message and the guest profile all update.",
-              "A live panel keeps the next step, the hold countdown and the services in view. Autonomy is configurable: hotel rules are locked and every other action can be set to \"does it alone\", \"asks you\" or \"never\".",
-              "North-star metric: personalised exceptions converted, meaning cases where the concierge changed the plan and the guest accepted.",
-            ],
+          bestFor: { pt: "Hotéis integrando equipe nova, com alta rotatividade ou decisões de alto risco.", en: "Hotels onboarding new staff, with high turnover or high-stakes decisions." },
+          strengths: {
+            pt: ["Serviço consistente, não importa quem está no turno.", "As regras estão nos passos, então erros caros ficam difíceis.", "Rápido de ensinar, porque quem chega aprende fazendo.", "Explica cada recomendação, o que ajuda a equipe a confiar na IA."],
+            en: ["Consistent service no matter who is on shift.", "Rules are built into the steps, so costly mistakes are hard to make.", "Fast to teach, because new hires learn the job by doing it.", "It explains each recommendation, which helps the team trust the AI."],
           },
+          asks: { pt: ["Mais cliques para quem é experiente.", "Menos visão da carteira inteira durante um caso."], en: ["More clicks for experts.", "Less view of the wider workload during a case."] },
+          ns: { pt: "Exceções resolvidas certas de primeira.", en: "Exceptions resolved right the first time." },
+          nsWhy: { pt: "Conta casos fechados sem retrabalho, regra quebrada ou mensagem corrigida, para a qualidade não depender de senioridade.", en: "Counts cases closed without rework, broken rules or corrected messages, so quality stops depending on seniority." },
+          kpis: [
+            [{ pt: "Tempo até a autonomia", en: "Time to proficiency" }, { pt: "Dias até um novato assumir turnos sozinho", en: "Days until a new hire runs shifts alone" }, "−40%"],
+            [{ pt: "Acerto de primeira", en: "First-pass accuracy" }, { pt: "Casos fechados sem retrabalho ou correção", en: "Cases closed without rework or override" }, "≥ 95%"],
+            [{ pt: "Alertas da conferência", en: "Draft check catches" }, { pt: "Edições de risco sinalizadas antes do envio", en: "Risky edits flagged before sending" }, { pt: "Acompanhar, sem meta", en: "Tracked, no target" }],
+            [{ pt: "“Por quê” aberto", en: "“Why” opened" }, { pt: "Decisões em que a explicação é lida", en: "Decisions where the explanation is read" }, { pt: "Sinal de confiança", en: "Trust signal" }],
+          ],
+          guards: { pt: ["Tempo por caso deve ficar até 15% acima da base.", "Abandono em qualquer passo.", "Taxa de correção por seniores."], en: ["Time per case must stay within baseline + 15%.", "Drop-off at any single step.", "Senior override rate."] },
+          measure: { pt: "Eventos por passo: visto, tempo no passo, voltar, pular, explicação aberta, alerta levantado e reconhecido. Coorte de novatos contra veteranos por quatro semanas.", en: "Step-level events: step viewed, time on step, back, skip, explanation opened, warning raised and acknowledged. Cohort of new hires against tenured staff for four weeks." },
+          profit: { pt: "O lucro vem da consistência: treinamento mais barato e menos erros caros.", en: "Profit comes from consistency: cheaper training and fewer costly mistakes." },
+          formula: { pt: "Ganho mensal = dias de treinamento economizados × custo diário + erros evitados × custo médio do erro", en: "Monthly gain = training days saved × daily cost + errors avoided × average cost of an error" },
         },
-        { isImage: true, src: AURELIA_IMGS[5], zoomable: true, caption: { pt: "Autonomia da Aurelia: regras fixas do hotel e níveis por ação.", en: "Aurelia's autonomy: fixed hotel rules and per-action levels." } },
-        { isImage: true, src: AURELIA_IMGS[6], zoomable: true, caption: { pt: "Um hóspede escreve: a Aurelia separa os pedidos, confere regras e parceiros e escreve a resposta (modo escuro).", en: "A guest writes in: Aurelia sorts the requests, checks rules and partners and drafts the reply (dark mode)." } },
         {
-          num: "08",
+          isDirection: true, chosen: true, num: "07", proto: 2, video: "aurelia-c3.mp4", poster: "aurelia-c3.jpg",
+          title: { pt: "Direção 03 · Conversas", en: "Direction 03 · Conversations" },
+          line: { pt: "O conhecimento do seu concierge vira receita numa frase.", en: "Your concierge's knowledge becomes revenue in one sentence." },
+          caption: { pt: "No vídeo: o concierge conta o aniversário numa frase, a Aurelia salva no perfil e escreve a mensagem; depois, a autonomia e o modo escuro.", en: "In the video: the concierge mentions the anniversary in one sentence, Aurelia saves it to the profile and writes the message; then autonomy settings and dark mode." },
+          concept: {
+            pt: "Cada hóspede é uma conversa com a Aurelia, num formato de mensagens que a equipe já conhece. Ela conta o que fez e traz cada decisão como um cartão no chat. Quando o concierge diz “eles fazem 10 anos no domingo”, a recomendação, a mensagem e o perfil do hóspede se atualizam. Um painel ao vivo mantém à vista o próximo passo, o hold e os serviços.",
+            en: "Each guest is a conversation with Aurelia, in a messaging format the team already knows. She reports what she has done and brings each decision as a card in the chat. When the concierge says “it's their 10th anniversary on Sunday”, the recommendation, the message and the guest profile all update. A live panel keeps the next step, the hold and the services in view.",
+          },
+          bestFor: { pt: "Hotéis de luxo que competem por serviço pessoal e experiências premium.", en: "Luxury hotels competing on personal service and premium experiences." },
+          strengths: {
+            pt: ["Transforma o que o concierge sabe numa reserva premium enquanto a decisão ainda está aberta.", "Devolver o trabalho à IA parece natural, então a equipe confia mais nela.", "Cada ocasião salva no perfil rende de novo na próxima estadia.", "Escala: a autonomia cresce conforme a equipe aprova a mesma decisão."],
+            en: ["Turns what the concierge knows into a premium booking while the decision is still open.", "Handing work back to the AI feels natural, so the team trusts it with more.", "Every occasion saved to the profile pays off again on the next stay.", "Scales: autonomy grows as the team approves the same decision repeatedly."],
+          },
+          asks: { pt: ["Um painel lateral para manter o estado à vista.", "Clareza nas respostas da IA, medida desde o primeiro dia."], en: ["A side panel to keep state visible.", "Clear AI wording, measured from day one."] },
+          ns: { pt: "Exceções personalizadas convertidas: casos em que o concierge mudou o plano e o hóspede aceitou.", en: "Personalised exceptions converted: cases where the concierge's input changed the plan and the guest accepted." },
+          nsWhy: { pt: "Liga o momento humano direto à receita e à fidelidade, que é o centro do briefing.", en: "Ties the human moment straight to revenue and loyalty, which is what the brief is about." },
+          kpis: [
+            [{ pt: "Aceite do premium", en: "Premium acceptance" }, { pt: "Hóspedes que autorizam a opção superior", en: "Guests who authorise the higher-tier option" }, { pt: "+15 p.p.", en: "+15 pts" }],
+            [{ pt: "Contexto adicionado", en: "Context added" }, { pt: "Casos em que o concierge traz o que a IA não sabia", en: "Cases where the concierge adds knowledge the AI lacked" }, { pt: "≥ 30% dos casos", en: "≥ 30% of cases" }],
+            [{ pt: "Do alerta ao envio", en: "Flag to send" }, { pt: "Tempo entre o alerta da IA e a mensagem enviada", en: "Time from AI flag to message sent" }, "−40%"],
+            [{ pt: "Trabalho devolvido", en: "Work handed back" }, { pt: "Ações que passam a “faz sozinha” após aprovação", en: "Actions moved to “does it alone” after approval" }, { pt: "Cresce mês a mês", en: "Grows monthly" }],
+          ],
+          guards: { pt: ["Mensagens bloqueadas pela conferência (devem cair com o tempo).", "Taxa de incompreensão da IA (respostas genéricas).", "Holds ou respostas perdidos no chat."], en: ["Messages blocked by the draft check (should fall over time).", "AI misunderstanding rate (fallback replies).", "Holds or replies missed while in chat."] },
+          measure: { pt: "Eventos da conversa: intenção da mensagem, ação no cartão, contexto adicionado, perfil salvo, rascunho editado e conferido, enviado, desfazer, autonomia alterada. Teste A/B num hotel: casos pelo chat contra a ferramenta atual por seis semanas.", en: "Conversation events: message intent, card action, context added, profile saved, draft edited and checked, sent, undo, autonomy changed. A/B within one property: chat-led cases against the current tool for six weeks." },
+          profit: { pt: "O lucro vem da personalização: mais reservas premium e mais estadias de volta.", en: "Profit comes from personalisation: more premium bookings and more repeat stays." },
+          formula: { pt: "Ganho mensal = casos personalizados × aceite do premium × valor médio do upgrade + estadias de volta × valor médio da reserva", en: "Monthly gain = personalised cases × premium acceptance × average upgrade value + repeat stays × average booking value" },
+        },
+        {
+          isCompare: true, num: "08",
+          title: { pt: "Lado a lado: como as três direções se comparam", en: "Side by side: how the three directions compare" },
+          heads: [{ pt: "01 · Espaço de trabalho", en: "01 · Workspace" }, { pt: "02 · Fluxo guiado", en: "02 · Guided flow" }, { pt: "03 · Conversas", en: "03 · Conversations" }],
+          chosenCol: 2,
+          rows: [
+            [{ pt: "Feita para", en: "Best for" }, { pt: "Equipes experientes e alto volume", en: "High-volume, seasoned teams" }, { pt: "Equipes novas ou rotativas", en: "New or rotating teams" }, { pt: "Serviço pessoal e premium", en: "Personal, premium service" }],
+            [{ pt: "Velocidade do concierge", en: "Concierge speed" }, { pt: "A mais rápida para especialistas", en: "Fastest for experts" }, { pt: "Constante, mais lenta para experientes", en: "Steady, slower for experts" }, { pt: "Rápida, uma frase para intervir", en: "Fast, one sentence to intervene" }],
+            [{ pt: "Potencial de upsell", en: "Upsell potential" }, { pt: "Médio: opções lado a lado", en: "Medium: options side by side" }, { pt: "Baixo a médio: seguro, pelo manual", en: "Low to medium: safe, by the book" }, { pt: "Alto: ocasiões viram upgrades", en: "High: occasions become upgrades" }],
+            [{ pt: "Curva de aprendizado", en: "Learning curve" }, { pt: "Média", en: "Medium" }, { pt: "A mais baixa", en: "Lowest" }, { pt: "Baixa: chat conhecido", en: "Low: familiar chat" }],
+            [{ pt: "Principal alavanca de lucro", en: "Main profit lever" }, { pt: "Produtividade", en: "Productivity" }, { pt: "Menos erros, integração mais barata", en: "Fewer errors, cheaper onboarding" }, { pt: "Reservas premium e estadias de volta", en: "Premium bookings and repeat stays" }],
+            [{ pt: "Métrica norte", en: "North-star metric" }, { pt: "Exceções no prazo por turno", en: "Exceptions in SLA per shift" }, { pt: "Certo de primeira", en: "Right first time" }, { pt: "Exceções personalizadas convertidas", en: "Personalised exceptions converted" }],
+            [{ pt: "Métrica-chave do piloto", en: "Key pilot metric" }, { pt: "Tempo até a decisão −30%", en: "Time to decision −30%" }, { pt: "Tempo até a autonomia −40%", en: "Time to proficiency −40%" }, { pt: "Aceite do premium +15 p.p.", en: "Premium acceptance +15 pts" }],
+            [{ pt: "Desenho do teste", en: "Test design" }, { pt: "Piloto de 4 semanas, por senioridade", en: "4-week pilot, by seniority" }, { pt: "Coorte de novatos × veteranos, 4 semanas", en: "New hires × tenured cohort, 4 weeks" }, { pt: "A/B num hotel, 6 semanas", en: "A/B in one property, 6 weeks" }],
+            [{ pt: "Principal risco", en: "Main risk" }, { pt: "Denso, a IA parece ferramenta", en: "Dense, AI feels like a tool" }, { pt: "Lento para veteranos", en: "Slow for veterans" }, { pt: "Estado escondido no chat (resolvido pelo painel)", en: "State hidden in chat (solved by the panel)" }],
+          ],
+          note: { pt: "Avaliação qualitativa da designer, a confirmar num piloto. A base de cada métrica vem das duas primeiras semanas do hotel piloto; as metas são hipóteses a validar, não resultados.", en: "Qualitative assessment by the designer, to be confirmed in a pilot. Each metric's baseline comes from the pilot hotel's first two weeks; targets are hypotheses to validate, not results." },
+        },
+        {
+          num: "09",
           title: { pt: "Minha recomendação: comece por Conversas", en: "My recommendation: start with Conversations" },
           body: {
             pt: ["Ela transforma o que o concierge sabe em reservas premium. Num piloto, eu acompanharia aceite do premium, contexto adicionado pelo concierge, tempo do alerta ao envio e trabalho devolvido à IA."],
@@ -441,20 +515,6 @@ const projects = [
             { title: { pt: "Quando escolher outra", en: "When to choose another" }, desc: { pt: "O espaço de trabalho se a maior parte do trabalho for triagem de rotina em alto volume; o fluxo guiado se a rotatividade for alta ou um erro tiver risco jurídico ou financeiro.", en: "The workspace if most work is routine triage at high volume; the guided flow if turnover is high or one mistake carries legal or financial risk." }, verdict: { pt: "Alternativas", en: "Alternatives" } },
           ],
           signal: { pt: "As metas de cada direção são hipóteses a validar num piloto, não resultados.", en: "Each direction's targets are hypotheses to validate in a pilot, not results." },
-        },
-        {
-          isPrototypes: true,
-          num: "09",
-          title: { pt: "Navegue nos protótipos", en: "Try the prototypes" },
-          body: {
-            pt: ["As três direções viraram protótipos navegáveis, com o mesmo cenário do casal VIP. Abra cada um, clique pelas telas e teste a decisão do barco."],
-            en: ["All three directions became clickable prototypes, with the same VIP couple scenario. Open each one, click through the screens and try the boat decision."],
-          },
-          protos: [
-            { i: 0, img: AURELIA_IMGS[0], name: { pt: "01 · Espaço de trabalho", en: "01 · Workspace" }, line: { pt: "Um dashboard clássico com personalidade de luxo.", en: "A classic dashboard with a luxury personality." } },
-            { i: 1, img: AURELIA_IMGS[2], name: { pt: "02 · Fluxo guiado", en: "02 · Guided flow" }, line: { pt: "Uma decisão por tela, passo a passo.", en: "One decision per screen, step by step." } },
-            { i: 2, img: AURELIA_IMGS[4], name: { pt: "03 · Conversas", en: "03 · Conversations" }, line: { pt: "Um chat com a Aurelia por hóspede, com ações ao lado.", en: "A chat with Aurelia per guest, with actions alongside." }, chosen: true },
-          ],
         },
       ],
     },
@@ -507,7 +567,7 @@ const projects = [
             ],
           },
         },
-        { isImage: true, src: HOMEAPP_IMGS.a, zoomable: true, caption: { pt: "Versão A · vários produtos: stories, retomada, Para você com preço, comunidade, produto dentro do story e compras por formato.", en: "Version A · many products: stories, resume, For you with prices, community, product inside the story and purchases by format." } },
+        { isVideo: true, loop: true, src: "home-nav.mp4", poster: "img-47.jpg", caption: { pt: "Versão A · vários produtos, em navegação: stories, retomada, comunidades com resposta rápida, Para você com preço e um story com produto. Gravado do protótipo.", en: "Version A · many products, in use: stories, resume, communities with quick replies, For you with prices and a story with a product. Recorded from the prototype." } },
         {
           num: "03",
           title: { pt: "A · vários produtos: a home se organiza pelo que a pessoa mais usa", en: "A · many products: the home organises around what the person uses most" },
@@ -1369,6 +1429,89 @@ function protoButton(i, cls = "dark") {
 
 function csSection(s) {
   const BREAKOUT = 'style="width:100vw;margin-left:calc(50% - 50vw);"';
+  const WIDE = 'style="width:min(1120px, calc(100vw - 48px)); margin-left:50%; transform:translateX(-50%);"';
+  const T = (v) => (typeof v === "string" ? v : v[lang]);
+
+  if (s.isDirection) {
+    const D = dict[lang];
+    const li = (arr) => `<ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px">${arr.map((x) => `<li class="txt soft" style="display:grid; grid-template-columns:14px 1fr; gap:10px"><span aria-hidden="true" style="width:7px; height:7px; border-radius:99px; background:var(--ink); margin-top:8px"></span><span>${x}</span></li>`).join("")}</ul>`;
+    return `
+      <div ${s.anchor ? `id="${s.anchor}"` : ""} class="mb-20 pb-4">
+        <div data-reveal style="display:flex; align-items:center; gap:12px; flex-wrap:wrap" class="mb-4">
+          <p class="lbl" style="margin:0">(${s.num})</p>
+          ${s.chosen ? `<span style="font:600 12px/1 'Inter',sans-serif; padding:7px 10px; border-radius:999px; background:var(--pop); color:#0B1A13">${D.d_recommended}</span>` : ""}
+        </div>
+        <h3 data-reveal class="h3 mb-3" style="font-size:clamp(30px,3.2vw,44px)">${s.title[lang]}</h3>
+        <p data-reveal class="lead soft mb-8">${s.line[lang]}</p>
+
+        <figure data-reveal ${WIDE} class="mb-0">
+          <div style="border-radius:16px; overflow:hidden; background:#fff; box-shadow:0 1px 0 rgba(10,10,10,.06), 0 24px 60px -24px rgba(10,10,10,.25)">
+            <div aria-hidden="true" style="display:flex; align-items:center; gap:6px; height:34px; padding:0 14px; background:#EDEDED"><i style="width:10px;height:10px;border-radius:99px;background:#FF5F57"></i><i style="width:10px;height:10px;border-radius:99px;background:#FEBC2E"></i><i style="width:10px;height:10px;border-radius:99px;background:#28C840"></i></div>
+            <video src="${s.video}" poster="${s.poster}" autoplay loop muted playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/10; object-fit:cover; background:#F5F5F5" aria-label="${s.caption[lang]}"></video>
+          </div>
+          <figcaption style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin-top:16px">
+            <span class="txt mute" style="font-size:14px; max-width:640px">${s.caption[lang]}</span>
+            ${protoButton(s.proto)}
+          </figcaption>
+        </figure>
+
+        <div data-reveal style="margin-top:56px; display:flex; flex-direction:column; gap:14px">
+          <p class="text-[16px] text-[var(--muted)] leading-relaxed">${s.concept[lang]}</p>
+          <p class="txt"><b>${D.d_best}:</b> <span class="soft">${s.bestFor[lang]}</span></p>
+        </div>
+
+        <div data-reveal class="cols2" style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:36px">
+          <div><p class="lbl mb-4">${D.d_why}</p>${li(s.strengths[lang])}</div>
+          <div><p class="lbl mb-4">${D.d_asks}</p>${li(s.asks[lang])}</div>
+        </div>
+
+        <div data-reveal style="margin-top:36px; padding:28px; border-radius:16px; background:var(--ink); color:#fff">
+          <p style="margin:0; font:600 12px/1 'Inter',sans-serif; letter-spacing:-.01em; color:var(--pop)">${D.d_ns}</p>
+          <p style="margin:12px 0 0; font:600 clamp(22px,2.2vw,28px)/1.2 'Inter',sans-serif; letter-spacing:-.04em">${s.ns[lang]}</p>
+          <p style="margin:10px 0 0; font:400 15px/1.5 'Inter',sans-serif; color:rgba(255,255,255,.7)">${s.nsWhy[lang]}</p>
+        </div>
+
+        <div data-reveal style="margin-top:28px">
+          <p class="lbl mb-4">${D.d_metrics}</p>
+          <div style="border-radius:16px; overflow:hidden; background:#fff">
+            <table style="width:100%; border-collapse:collapse; font:400 15px/1.4 'Inter',sans-serif; letter-spacing:-.02em">
+              <thead><tr style="text-align:left; color:rgba(10,10,10,.5); font-size:13px"><th style="padding:14px 18px; font-weight:600">${D.d_col_metric}</th><th style="padding:14px 18px; font-weight:600">${D.d_col_how}</th><th style="padding:14px 18px; font-weight:600; white-space:nowrap">${D.d_col_target}</th></tr></thead>
+              <tbody>${s.kpis.map((k) => `<tr style="border-top:1px solid rgba(10,10,10,.08)"><td style="padding:14px 18px; font-weight:600">${T(k[0])}</td><td style="padding:14px 18px; color:rgba(10,10,10,.62)">${T(k[1])}</td><td style="padding:14px 18px; font-weight:600; white-space:nowrap">${T(k[2])}</td></tr>`).join("")}</tbody>
+            </table>
+          </div>
+        </div>
+
+        <div data-reveal class="cols2" style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:28px">
+          <div><p class="lbl mb-4">${D.d_guards}</p>${li(s.guards[lang])}</div>
+          <div><p class="lbl mb-4">${D.d_measure}</p><p class="txt soft">${s.measure[lang]}</p></div>
+        </div>
+
+        <div data-reveal class="card" style="margin-top:28px">
+          <p class="lbl mb-3">${D.d_profit}</p>
+          <p class="txt" style="font-size:17px">${s.profit[lang]}</p>
+          <p class="txt mute" style="margin-top:8px; font-size:14px">${s.formula[lang]}</p>
+        </div>
+      </div>
+    `;
+  }
+
+  if (s.isCompare) {
+    return `
+      <div class="mb-20">
+        <p data-reveal class="lbl mb-4">(${s.num})</p>
+        <h3 data-reveal class="h3 mb-8" style="font-size:clamp(28px,3vw,40px)">${s.title[lang]}</h3>
+        <div data-reveal ${WIDE}>
+          <div style="overflow-x:auto; border-radius:16px; background:#fff">
+            <table style="width:100%; min-width:760px; border-collapse:collapse; font:400 15px/1.4 'Inter',sans-serif; letter-spacing:-.02em">
+              <thead><tr><th style="padding:18px"></th>${s.heads.map((h, i) => `<th scope="col" style="padding:18px; text-align:left; font-weight:600; font-size:16px; ${i === s.chosenCol ? "background:var(--pop);" : ""}">${h[lang]}${i === s.chosenCol ? ` <span style="font-size:12px; font-weight:600; opacity:.7">· ${dict[lang].d_recommended}</span>` : ""}</th>`).join("")}</tr></thead>
+              <tbody>${s.rows.map((r) => `<tr style="border-top:1px solid rgba(10,10,10,.08)"><th scope="row" style="padding:16px 18px; text-align:left; font-weight:600; color:rgba(10,10,10,.55); font-size:14px; white-space:nowrap">${r[0][lang]}</th>${r.slice(1).map((c, i) => `<td style="padding:16px 18px; ${i === s.chosenCol ? "background:rgba(212,255,92,.18); font-weight:500;" : "color:rgba(10,10,10,.72);"}">${c[lang]}</td>`).join("")}</tr>`).join("")}</tbody>
+            </table>
+          </div>
+          <p class="txt mute" style="font-size:14px; margin-top:14px">${s.note[lang]}</p>
+        </div>
+      </div>
+    `;
+  }
 
   if (s.isPrototypes) {
     return `
@@ -1475,7 +1618,7 @@ function csSection(s) {
   }
 
   if (s.isVideo) {
-    const videoAttrs = s.loop ? "autoplay loop muted playsinline" : "controls playsinline muted";
+    const videoAttrs = (s.loop ? "autoplay loop muted playsinline" : "controls playsinline muted") + (s.poster ? ` poster="${s.poster}"` : "") + ' preload="metadata"';
     if (s.centered) {
       return `
         <div data-reveal class="mb-10 pb-10 border-b border-[var(--hairline)] last:border-b-0 last:mb-0 last:pb-0 text-center">
@@ -1643,7 +1786,7 @@ function renderProjectHeader(p) {
         <p class="lbl mb-6">${eyebrow}</p>
         <h1 class="giant mb-6">${title}</h1>
         <p class="h2 mute max-w-3xl mb-10" style="font-weight:500; font-size:clamp(26px,3vw,40px)">${subtitle}</p>
-        ${p.cs && p.cs.sections.some((x) => x.isPrototypes) ? `<div class="mb-10"><button type="button" class="btn dark" data-goto-protos><span class="roll"><span>${dict[lang].proto_all}</span></span> <span aria-hidden="true">↓</span></button></div>` : ""}
+        ${p.cs && p.cs.sections.some((x) => x.isPrototypes || x.anchor === "prototypes") ? `<div class="mb-10"><button type="button" class="btn dark" data-goto-protos><span class="roll"><span>${dict[lang].proto_all}</span></span> <span aria-hidden="true">↓</span></button></div>` : ""}
         ${renderMetaGrid(p)}
       </div>
     </div>
@@ -1651,6 +1794,15 @@ function renderProjectHeader(p) {
 }
 
 function renderProjectCover(p, index) {
+  if (p.coverImage && p.coverContained) {
+    return `
+      <div class="px-6 md:px-10 mb-10 md:mb-16">
+        <div style="max-width:1120px; margin:0 auto; border-radius:20px; overflow:hidden; aspect-ratio:16/9">
+          <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" style="object-position:top left" />
+        </div>
+      </div>
+    `;
+  }
   if (p.coverImage) {
     return `
       <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
