@@ -149,7 +149,7 @@ const dict = {
 
 const TUTOR_COVER_IMAGE = "img-01.jpg";
 
-const IMG1 = "img-02.jpg";
+const IMG1 = "tutor-antes.jpg";
 const IMG2 = "img-03.webp";
 const IMG3 = "img-04.webp";
 const IMG4 = "img-05.jpg";
