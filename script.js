@@ -9,7 +9,7 @@ const dict = {
     nav_contact: "Contato",
     hero_tagline: "Especialista em criar produtos digitais com visão estratégica e foco na experiência.",
     hero_scroll: "role para ver o trabalho",
-    hero_pill: "Staff Product Designer · Hotmart",
+    hero_pill: "Fintech · Saúde · Educação · IA",
     hero_cycle_prefix: "Produtos pra",
     hero_cycle_words: ["fintechs", "saúde", "educação", "IA"],
     hero_cta: "Ver projetos",
@@ -22,7 +22,7 @@ const dict = {
     about_stat4_n: "03",
     about_stat4_l: "setores: fintech, saúde e educação",
     about_side_title: "Fora das telas",
-    about_side_text: "Também sou professora de yoga e mentora de design na ADPList. As fotos ao lado são de palestras, meetups, times com quem trabalhei e aulas ao ar livre.",
+    about_side_text: "Também sou professora de yoga e já fui mentora de design na ADPList. As fotos ao lado são de palestras, meetups, times com quem trabalhei e aulas ao ar livre.",
     logos_label: "Já passei por",
     projects_title: "Projetos",
     projects_sub: "Uma seleção de trabalhos end-to-end em fintech, saúde e educação.",
@@ -30,13 +30,13 @@ const dict = {
     locked_label: "restrito",
     locked_hint: "acesso sob senha",
     about_kicker: "Sobre",
-    about_bio: "Sou Thaís Santos, Staff Product Designer com mais de 13 anos desenhando produtos digitais end-to-end para fintechs, saúde e educação. Hoje lidero o design do Tutor, o assistente de IA da Hotmart Club, usando Claude e Figma Make no dia a dia. Também sou mentora na ADPList.",
+    about_bio: "Sou Thaís Santos, Staff Product Designer com mais de 13 anos desenhando produtos digitais end-to-end para fintechs, saúde e educação. Mais recentemente liderei o design do Tutor, o assistente de IA do Hotmart Club. Uso Claude e Figma Make no dia a dia e já fui mentora na ADPList.",
     about_stat1_n: "13+",
     about_stat1_l: "anos de experiência",
     about_stat2_n: "06",
     about_stat2_l: "empresas, do banco ao infoproduto",
     about_stat3_n: "01",
-    about_stat3_l: "IA que ajudo a desenhar todo dia",
+    about_stat3_l: "assistente de IA redesenhado de ponta a ponta",
     contact_kicker: "Contato",
     contact_title: "Vamos conversar?",
     contact_sub: "Aberta a novos projetos, mentorias e boas conversas sobre produto.",
@@ -80,7 +80,7 @@ const dict = {
     nav_contact: "Contact",
     hero_tagline: "A product designer building digital products with strategic vision and a focus on experience.",
     hero_scroll: "scroll to see the work",
-    hero_pill: "Staff Product Designer · Hotmart",
+    hero_pill: "Fintech · Health · Education · AI",
     hero_cycle_prefix: "Products for",
     hero_cycle_words: ["fintech", "health", "education", "AI"],
     hero_cta: "See projects",
@@ -93,7 +93,7 @@ const dict = {
     about_stat4_n: "03",
     about_stat4_l: "industries: fintech, health and education",
     about_side_title: "Off screen",
-    about_side_text: "I'm also a yoga teacher and a design mentor on ADPList. The photos are from talks, meetups, teams I've worked with and outdoor classes.",
+    about_side_text: "I'm also a yoga teacher and a former design mentor on ADPList. The photos are from talks, meetups, teams I've worked with and outdoor classes.",
     logos_label: "Previously at",
     projects_title: "Projects",
     projects_sub: "A selection of end-to-end work across fintech, health and education.",
@@ -101,13 +101,13 @@ const dict = {
     locked_label: "restricted",
     locked_hint: "password protected",
     about_kicker: "About",
-    about_bio: "I'm Thaís Santos, a Staff Product Designer with 13+ years designing end-to-end digital products for fintechs, health and education. I currently lead design for Tutor, Hotmart Club's AI assistant, using Claude and Figma Make daily. I also mentor on ADPList.",
+    about_bio: "I'm Thaís Santos, a Staff Product Designer with 13+ years designing end-to-end digital products for fintechs, health and education. Most recently I led design for Tutor, Hotmart Club's AI assistant. I use Claude and Figma Make daily and have mentored designers on ADPList.",
     about_stat1_n: "13+",
     about_stat1_l: "years of experience",
     about_stat2_n: "06",
     about_stat2_l: "companies, from banks to info-products",
     about_stat3_n: "01",
-    about_stat3_l: "AI I help design every day",
+    about_stat3_l: "AI assistant redesigned end to end",
     contact_kicker: "Contact",
     contact_title: "Let's talk?",
     contact_sub: "Open to new projects, mentoring and good conversations about product.",
@@ -199,7 +199,7 @@ const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.
 const projects = [
   { id: "tutor", file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
-    desc: { pt: "Design do assistente de IA do Hotmart Club, do zero ao lançamento.", en: "Designing Hotmart Club's AI assistant, from zero to launch." },
+    desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
     cs: {
       eyebrow: { pt: "Case de Product Design · Hotmart Club · Q2 2026", en: "Product Design Case · Hotmart Club · Q2 2026" },
       title: { pt: "Tutor IA", en: "Tutor AI" },
@@ -660,7 +660,7 @@ const projects = [
       ],
     },
   },
-  { id: "portal-parceiro", file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
+  { id: "homepage-creditas", file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
     title: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
     desc: { pt: "Redesenho da homepage da Creditas para equilibrar conversão e construção de marca.", en: "Redesigning the Creditas homepage to balance conversion and brand-building." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
@@ -702,7 +702,7 @@ const projects = [
             { title: { pt: "Discovery & Research", en: "Discovery & Research" }, desc: { pt: "Análise de dados, entrevistas com usuários e benchmarking.", en: "Data analysis, user interviews, and benchmarking." } },
             { title: { pt: "Definição", en: "Definition" }, desc: { pt: "Identificação de pontos de dor e redefinição da arquitetura.", en: "Identifying pain points and redefining architecture." } },
             { title: { pt: "Design", en: "Design" }, desc: { pt: "Prototipação, validação e testes A/B.", en: "Prototyping, validation, and A/B testing." } },
-            { title: { pt: "Entrega", en: "Delivery" }, desc: { pt: "Prototipação, validação e testes A/B.", en: "Prototyping, validation, and A/B testing." } },
+            { title: { pt: "Entrega", en: "Delivery" }, desc: { pt: "Lançamento e comparação das métricas antes e depois.", en: "Launch and before-and-after metrics comparison." } },
           ],
           case: { pt: "Colaboração constante com marketing, engenharia e áreas de negócio foi a base de cada etapa do processo.", en: "Ongoing collaboration with marketing, engineering, and business teams underpinned every stage of the process." },
         },
@@ -776,7 +776,7 @@ const projects = [
               [{ pt: "Cliques (click-throughs)", en: "Click-throughs" }, "453", "623 (+37%)"],
               [{ pt: "Tempo médio na página", en: "Avg. time on page" }, "1:00", "0:57 (-5%)"],
               [{ pt: "Taxa de rejeição", en: "Bounce rate" }, "58,5%", "62,3% (↑ usuários encontram info. mais rápido)"],
-              [{ pt: "Usuários recorrentes", en: "Returning users" }, "33,9%", "40,5% (+6,6%)"],
+              [{ pt: "Usuários recorrentes", en: "Returning users" }, "33,9%", "40,5% (+6,6 p.p.)"],
             ],
           },
           learnings: [
@@ -793,7 +793,7 @@ const projects = [
       ],
     },
   },
-  { id: "portal-parceiro-2", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, thumb: PARTNER2_THUMB,
+  { id: "portal-parceiro", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, thumb: PARTNER2_THUMB,
     title: { pt: "Portal do Parceiro", en: "Partner Portal" },
     desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas para reduzir dependência operacional e aumentar a autonomia dos parceiros.", en: "Discovery and redesign of Creditas' Partner Portal to reduce operational dependency and increase partner autonomy." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
@@ -893,7 +893,7 @@ const projects = [
         },
         { isImage: true, src: PARTNER_DASHBOARD_IMG, centered: true, width: 1920, caption: { pt: "Dashboard do agente — visão geral, propostas, performance e relatórios.", en: "Agent dashboard — overview, proposals, performance, and reports." } },
         {
-          num: "",
+          num: "06",
           title: { pt: "Resultados alcançados", en: "Results Achieved" },
           body: {
             pt: ["Alguns ganhos já saíram do papel enquanto o discovery avançava."],
@@ -913,7 +913,7 @@ const projects = [
           case: { pt: "Cinco entregas, uma mesma direção: tirar do parceiro a dependência de perguntar e dar a ele clareza para agir sozinho.", en: "Five releases, one direction: freeing the partner from having to ask, and giving them clarity to act on their own." },
         },
         {
-          num: "",
+          num: "07",
           title: { pt: "UI Kit", en: "UI Kit" },
           body: {
             pt: [
@@ -936,7 +936,7 @@ const projects = [
         { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal do Parceiro em funcionamento.", en: "Prototype of the Partner Portal in action." } },
         { isImage: true, src: SCREENS_IMG, zoomable: true, caption: { pt: "Telas do fluxo de propostas — do envio de documentos à listagem e ao detalhamento. Clique para dar zoom em alta definição.", en: "Proposal flow screens — from document submission to the listing and detail views. Click to zoom in high definition." } },
         {
-          num: "06",
+          num: "08",
           title: { pt: "Próximos passos", en: "Next Steps" },
           body: {
             pt: [
@@ -956,7 +956,7 @@ const projects = [
           case: { pt: "Do onboarding ao dashboard, a meta é a mesma: um parceiro cada vez mais autônomo.", en: "From onboarding to dashboard, the goal stays the same: an increasingly autonomous partner." },
         },
         {
-          num: "07",
+          num: "09",
           title: { pt: "Impacto", en: "Impact" },
           body: {
             pt: [
@@ -970,7 +970,7 @@ const projects = [
           },
         },
         {
-          num: "08",
+          num: "10",
           title: { pt: "Meu papel", en: "My Role" },
           body: {
             pt: ["Conduzi esse discovery de ponta a ponta:"],
@@ -1028,7 +1028,7 @@ const projects = [
           },
           items: [
             { title: { pt: "Levantamento de dados", en: "Data gathering" }, desc: { pt: "Analytics de e-commerce e agendamento de vacinas; NPS, benchmark, desk research e CRM.", en: "E-commerce and vaccine-scheduling analytics; NPS, benchmarking, desk research, and CRM." } },
-            { title: { pt: "Entrevistas e iterações", en: "Interviews & iterations" }, desc: { pt: "Entrevistas com o time de e-commerce e operação de vacinas. Qualitativo com 6 usuários que compraram vacinas e quantitativo em Lavoisier, Delboni e Lavoisier (6.500 pessoas).", en: "Interviews with the e-commerce and vaccine operations teams. Qualitative research with 6 users who purchased vaccines, and quantitative research across Lavoisier, Delboni, and Lavoisier (6,500 people)." } },
+            { title: { pt: "Entrevistas e iterações", en: "Interviews & iterations" }, desc: { pt: "Entrevistas com o time de e-commerce e operação de vacinas. Qualitativo com 6 usuários que compraram vacinas e quantitativo em Lavoisier e Delboni (6.500 pessoas).", en: "Interviews with the e-commerce and vaccine operations teams. Qualitative research with 6 users who purchased vaccines, and quantitative research across Lavoisier and Delboni (6,500 people)." } },
             { title: { pt: "Consolidação", en: "Consolidation" }, desc: { pt: "Entendimento de usuários, comportamentos, dores e necessidades; mapeamento dos problemas de operação; definição de soluções futuras e do recorte para o momento atual.", en: "Understanding users, behaviors, pain points, and needs; mapping operational problems; defining future solutions and the scope for the current moment." } },
           ],
           case: { pt: "Da coleta de dados à consolidação — um processo estruturado para embasar cada decisão.", en: "From data collection to consolidation — a structured process to ground every decision." },
@@ -1175,7 +1175,7 @@ const logos = ["itau", "bradesco", "neon", "dasa", "creditas", "hotmart"];
 
 const career = [
   { co: "Hotmart", when: { pt: "jan – jul 2026", en: "Jan – Jul 2026" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Produtos de IA. Liderei o design do Tutor, o assistente de IA do Hotmart Club.", en: "AI products. Led design for Tutor, Hotmart Club's AI assistant." } },
-  { co: "Creditas", when: { pt: "jul 2022 – dez 2025", en: "Jul 2022 – Dec 2025" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Unidade B2B: Portal do Parceiro e redesign da homepage.", en: "B2B unit: Partner Portal and homepage redesign." } },
+  { co: "Creditas", when: { pt: "jul 2022 – set 2025", en: "Jul 2022 – Sep 2025" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Unidade B2B: Portal do Parceiro e redesign da homepage.", en: "B2B unit: Partner Portal and homepage redesign." } },
   { co: "ADPList", when: { pt: "mai 2022 – out 2023", en: "May 2022 – Oct 2023" }, role: { pt: "Mentora de Design", en: "Design Mentor" }, d: { pt: "Mentorias de carreira e portfólio para designers.", en: "Career and portfolio mentoring for designers." } },
   { co: "Dasa", when: { pt: "jul 2020 – jun 2022", en: "Jul 2020 – Jun 2022" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Nav Saúde: discovery e MVP de agendamento e compra de vacinas.", en: "Nav Saúde: discovery and MVP for vaccine scheduling and purchase." } },
   { co: "Neon", when: { pt: "nov 2018 – abr 2020", en: "Nov 2018 – Apr 2020" }, role: { pt: "Senior Product Designer", en: "Senior Product Designer" }, d: { pt: "Produto digital de banco.", en: "Digital banking product." } },
@@ -1201,7 +1201,13 @@ const tileGradients = [
 /* State                                                               */
 /* ------------------------------------------------------------------ */
 
-let lang = "pt";
+// Lançados primeiro, estudos conceituais por último.
+const projectOrder = ["tutor", "portal-parceiro", "homepage-creditas", "nav-saude", "home-app-hotmart", "aurelia"];
+const orderOf = (p) => { const i = projectOrder.indexOf(p.id); return i < 0 ? projectOrder.length : i; };
+projects.sort((a, b) => orderOf(a) - orderOf(b));
+
+// thaissantos.work/?lang=en abre o site em inglês.
+let lang = new URLSearchParams(location.search).get("lang") === "en" ? "en" : "pt";
 let cycleIndex = 0;
 let cycleTimer = null;
 const PROJECT_PASSWORD = "project123";
@@ -1908,6 +1914,7 @@ function openProjectPage(id) {
   page.classList.remove("hidden");
   page.scrollTop = 0;
   document.body.style.overflow = "hidden";
+  if (location.hash.slice(1) !== id) history.pushState(null, "", "#" + id);
 }
 
 function wireRelatedProjectClicks() {
@@ -2157,6 +2164,7 @@ function closeProjectPage() {
   document.getElementById("projectPage").classList.add("hidden");
   document.body.style.overflow = "";
   currentProjectPageId = null;
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
 }
 
 document.getElementById("btnProjectBack").addEventListener("click", closeProjectPage);
@@ -2217,3 +2225,12 @@ wireLightboxClicks();
 tickClock();
 setInterval(tickClock, 30000);
 lucide.createIcons();
+
+// Link direto para um case: thaissantos.work/#portal-parceiro
+const projectFromHash = () => projects.find((p) => !p.hidden && p.id === location.hash.slice(1));
+window.addEventListener("popstate", () => {
+  const p = projectFromHash();
+  if (p && p.id !== currentProjectPageId) openProjectPage(p.id);
+  else if (!p && currentProjectPageId) closeProjectPage();
+});
+if (projectFromHash()) openProjectPage(projectFromHash().id);
