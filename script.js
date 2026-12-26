@@ -181,8 +181,8 @@ CASE_IMAGES.push(NAVSAUDE_MVP_SCREENS_IMG);
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
 const PARTNER2_COVER_IMAGE = "img-21.jpg";
 const PARTNER2_THUMB = "img-22.jpg";
-const PORTAL_DASHBOARD_VIDEO = "portal-dashboard.mp4";
-const PORTAL_DASHBOARD_POSTER = "portal-dashboard.jpg";
+const PORTAL_DASHBOARD_VIDEO = "portal-capa.mp4";
+const PORTAL_DASHBOARD_POSTER = "portal-capa.jpg";
 const UI_KIT_IMGS = { fundamentos: "portal-ds-fundamentos.jpg", componentes: "portal-ds-componentes.jpg", padroes: "portal-ds-padroes.jpg" };
 CASE_IMAGES.push(...Object.values(UI_KIT_IMGS));
 const AURELIA_IMGS = ["img-34.jpg", "img-35.jpg", "img-36.jpg", "img-37.jpg", "img-38.jpg", "img-39.jpg", "img-40.jpg"];
@@ -795,7 +795,7 @@ const projects = [
       ],
     },
   },
-  { id: "portal-parceiro", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, thumb: PARTNER2_THUMB,
+  { id: "portal-parceiro", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, coverVideo: PORTAL_DASHBOARD_VIDEO, coverVideoStart: "portal-capa-inicio.jpg", coverVideoStill: PORTAL_DASHBOARD_POSTER, thumb: PARTNER2_THUMB,
     title: { pt: "Portal do Parceiro", en: "Partner Portal" },
     desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas para reduzir dependência operacional e aumentar a autonomia dos parceiros.", en: "Discovery and redesign of Creditas' Partner Portal to reduce operational dependency and increase partner autonomy." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
@@ -893,7 +893,6 @@ const projects = [
           ],
           case: { pt: "As quatro frentes compartilhavam o mesmo princípio: tirar do executivo o peso de ser a única fonte de informação e controle.", en: "All four fronts shared the same principle: taking off the executive's shoulders the weight of being the only source of information and control." },
         },
-        { isVideo: true, src: PORTAL_DASHBOARD_VIDEO, poster: PORTAL_DASHBOARD_POSTER, loop: true, caption: { pt: "Dashboard do agente: ações pendentes, contratos do mês, performance e histórico em uma única tela.", en: "Agent dashboard: pending actions, monthly contracts, performance, and history on a single screen." } },
         {
           num: "06",
           title: { pt: "Resultados alcançados", en: "Results Achieved" },
@@ -1808,6 +1807,14 @@ function renderProjectHeader(p) {
 }
 
 function renderProjectCover(p, index) {
+  if (p.coverVideo) {
+    // box follows the video ratio, so the mockup is never cropped (including on phones)
+    return `
+      <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; aspect-ratio:1920/1160; max-height:min(86vh, 900px); width:calc(100% - 24px); background:#1A2517">
+        <video class="w-full h-full object-contain" src="${p.coverVideo}" poster="${p.coverVideoStart}" data-cover-video data-still="${p.coverVideoStill}" aria-label="${p.title[lang]}" autoplay loop muted playsinline preload="auto"></video>
+      </div>
+    `;
+  }
   if (p.coverImage && p.coverContained) {
     return `
       <div class="px-6 md:px-10 mb-10 md:mb-16">
@@ -1821,13 +1828,6 @@ function renderProjectCover(p, index) {
     return `
       <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
         <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" />
-      </div>
-    `;
-  }
-  if (p.coverVideo) {
-    return `
-      <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
-        <video class="w-full h-full object-cover" src="${p.coverVideo}" autoplay loop muted playsinline></video>
       </div>
     `;
   }
@@ -1905,6 +1905,7 @@ function openProjectPage(id) {
         wireLightboxClicks();
         wireCanvasViewers(body);
         wireZoomClicks();
+        wireCoverVideo();
         observeReveals(body);
         playCoverVideo();
       } else {
@@ -1916,6 +1917,7 @@ function openProjectPage(id) {
     wireLightboxClicks();
     wireCanvasViewers(body);
     wireZoomClicks();
+    wireCoverVideo();
   }
 
   const page = document.getElementById("projectPage");
@@ -2012,6 +2014,16 @@ function closeZoomLightbox() {
 
 function isZoomLightboxOpen() {
   return !document.getElementById("zoomLightbox").classList.contains("hidden");
+}
+
+// cover video: if autoplay is blocked or the visitor prefers less motion, show the finished screen
+function wireCoverVideo() {
+  document.querySelectorAll("[data-cover-video]").forEach((v) => {
+    const still = () => { v.removeAttribute("autoplay"); v.pause(); v.poster = v.dataset.still; v.load(); };
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { still(); return; }
+    const pr = v.play();
+    if (pr) pr.catch((e) => { if (e.name === "NotAllowedError") still(); });
+  });
 }
 
 function wireZoomClicks() {
