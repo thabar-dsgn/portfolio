@@ -176,8 +176,8 @@ const NAVSAUDE_VACCOV_IMG = "img-18.jpg";
 CASE_IMAGES.push(NAVSAUDE_VACCOV_IMG);
 const NAVSAUDE_BENCHMATRIX_IMG = "img-19.jpg";
 CASE_IMAGES.push(NAVSAUDE_BENCHMATRIX_IMG);
-const NAVSAUDE_MVP_SCREENS_IMG = "img-20.webp";
-CASE_IMAGES.push(NAVSAUDE_MVP_SCREENS_IMG);
+const NAVSAUDE_SCREENS = { vacinas: "nav-vacinas.jpg", unidade: "nav-unidade.jpg", confirmacao: "nav-confirmacao.jpg" };
+CASE_IMAGES.push(...Object.values(NAVSAUDE_SCREENS));
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
 const PARTNER2_COVER_IMAGE = "img-21.jpg";
 const PARTNER2_THUMB = "img-22.jpg";
@@ -1131,7 +1131,9 @@ const projects = [
           ],
           case: { pt: "Conscientização, organização e segurança como as três necessidades centrais do usuário.", en: "Awareness, organization, and safety as the user's three core needs." },
         },
-        { isImage: true, src: NAVSAUDE_MVP_SCREENS_IMG, caption: { pt: "Telas do fluxo de agendamento — da busca por vacina à confirmação do agendamento.", en: "Scheduling flow screens — from the vaccine search to the booking confirmation." } },
+        { isImage: true, src: NAVSAUDE_SCREENS.vacinas, zoomable: true, caption: { pt: "Escolha das vacinas: convite na home, filtro por idade e mais de uma vacina no mesmo agendamento.", en: "Choosing vaccines: a prompt on the home screen, an age filter, and more than one vaccine in the same booking." } },
+        { isImage: true, src: NAVSAUDE_SCREENS.unidade, zoomable: true, caption: { pt: "Unidade, data e horário: busca por endereço, preço por laboratório e horários de cada vacina.", en: "Unit, date, and time: address search, price per lab, and time slots for each vaccine." } },
+        { isImage: true, src: NAVSAUDE_SCREENS.confirmacao, zoomable: true, caption: { pt: "Resumo, confirmação e o agendamento em destaque na home.", en: "Summary, confirmation, and the booking featured on the home screen." } },
         {
           num: "08",
           title: { pt: "Features do MVP", en: "MVP features" },
