@@ -170,13 +170,13 @@ const PORTAL_DEMO_VIDEO = "portal-demo.mp4";
 const PORTAL_SCREENS = {
   criacao: "portal-criacao.jpg", acompanhamento: "portal-acompanhamento.jpg", documentos: "portal-documentos.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
 };
-const NAVSAUDE_COVER_IMAGE = "img-16.jpg";
-const NAVSAUDE_THUMB = "img-17.jpg";
+const NAVSAUDE_COVER_IMAGE = "nav-capa.jpg";
+const NAVSAUDE_THUMB = "nav-capa-thumb.jpg";
 const NAVSAUDE_VACCOV_IMG = "img-18.jpg";
 CASE_IMAGES.push(NAVSAUDE_VACCOV_IMG);
 const NAVSAUDE_BENCHMATRIX_IMG = "img-19.jpg";
 CASE_IMAGES.push(NAVSAUDE_BENCHMATRIX_IMG);
-const NAVSAUDE_SCREENS = { vacinas: "nav-vacinas.jpg", unidade: "nav-unidade.jpg", confirmacao: "nav-confirmacao.jpg" };
+const NAVSAUDE_SCREENS = { vacinas: "nav-tela-vacinas.jpg", unidade: "nav-tela-unidade.jpg", confirmacao: "nav-tela-confirmacao.jpg" };
 CASE_IMAGES.push(...Object.values(NAVSAUDE_SCREENS));
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
 const PARTNER2_COVER_IMAGE = "img-21.jpg";
@@ -1017,7 +1017,7 @@ const projects = [
     cs: {
       eyebrow: { pt: "Case de Product Design · Dasa · 2020", en: "Product Design Case · Dasa · 2020" },
       title: { pt: "Nav Saúde", en: "Nav Saúde" },
-      subtitle: { pt: "Entender o cenário de vacinas no Brasil e na Dasa, mapear as necessidades do usuário e propor solução para o MVP e melhorias futuras.", en: "Understanding the vaccination landscape in Brazil and at Dasa, mapping user needs, and proposing a solution for the MVP and future improvements." },
+      subtitle: { pt: "Agendamento e compra de vacinas na Dasa, da pesquisa ao MVP.", en: "Vaccine scheduling and purchasing at Dasa, from research to MVP." },
       meta: [
         { l: { pt: "Ano", en: "Year" }, v: { pt: "2020", en: "2020" } },
         { l: { pt: "Cliente", en: "Client" }, v: { pt: "Dasa", en: "Dasa" } },
@@ -1028,108 +1028,129 @@ const projects = [
           num: "01",
           title: { pt: "Objetivos do projeto", en: "Project goals" },
           body: {
-            pt: ["Entender o cenário de vacinas no Brasil e na Dasa, mapear as necessidades do usuário e propor solução para o MVP e melhorias futuras."],
-            en: ["Understand the vaccination landscape in Brazil and at Dasa, map user needs, and propose a solution for the MVP and future improvements."],
+            pt: [
+              "Entender o cenário de vacinas no Brasil e na Dasa, mapear do que as pessoas precisavam e propor uma solução para o MVP, já pensando nas melhorias seguintes.",
+            ],
+            en: [
+              "Understand the vaccination scenario in Brazil and at Dasa, map what people needed, and propose a solution for the MVP, with the next improvements already in mind.",
+            ],
           },
           items: [
-            { title: { pt: "Panorama de vacinação", en: "Vaccination landscape" }, desc: { pt: "Entendimento e alinhamento do panorama atual de vacinação no Brasil e na Dasa.", en: "Understanding and aligning on the current vaccination landscape in Brazil and at Dasa." } },
-            { title: { pt: "Necessidades do cliente", en: "Client needs" }, desc: { pt: "Mapeamento das necessidades, dores, ganhos e oportunidades do cliente de vacinas.", en: "Mapping the vaccine client's needs, pain points, gains, and opportunities." } },
-            { title: { pt: "Solução: futuro e momento atual", en: "Solution: present and future" }, desc: { pt: "Definição de uma solução que atendesse o momento atual do produto e também sua visão de futuro.", en: "Defining a solution that addressed the product's current moment as well as its future vision." } },
+            { title: { pt: "Panorama de vacinação", en: "Vaccination overview" }, desc: { pt: "Levantar como estava a vacinação no Brasil e na Dasa e alinhar o time em torno disso.", en: "Find out where vaccination stood in Brazil and at Dasa, and align the team around it." } },
+            { title: { pt: "Necessidades do cliente", en: "Client needs" }, desc: { pt: "Mapear necessidades, dores, ganhos e oportunidades de quem compra vacinas.", en: "Map the needs, pain points, gains, and opportunities of people who buy vaccines." } },
+            { title: { pt: "Solução para agora e para depois", en: "A solution for now and for later" }, desc: { pt: "Definir algo que servisse ao momento do produto e também à visão de futuro.", en: "Define something that fit both the product's current moment and its future vision." } },
           ],
-          case: { pt: "Da compreensão do cenário à proposta de solução — do MVP às melhorias futuras.", en: "From understanding the landscape to proposing a solution — from MVP to future improvements." },
         },
         {
           num: "02",
           title: { pt: "Processo", en: "Process" },
           body: {
-            pt: ["A pesquisa combinou dados quantitativos e qualitativos em três etapas, da coleta de dados à consolidação dos aprendizados."],
-            en: ["The research combined quantitative and qualitative data across three stages, from data collection to consolidating the learnings."],
+            pt: [
+              "A pesquisa juntou dados quantitativos e qualitativos, em três etapas.",
+            ],
+            en: [
+              "The research combined quantitative and qualitative data, in three stages.",
+            ],
           },
           items: [
-            { title: { pt: "Levantamento de dados", en: "Data gathering" }, desc: { pt: "Analytics de e-commerce e agendamento de vacinas; NPS, benchmark, desk research e CRM.", en: "E-commerce and vaccine-scheduling analytics; NPS, benchmarking, desk research, and CRM." } },
-            { title: { pt: "Entrevistas e iterações", en: "Interviews & iterations" }, desc: { pt: "Entrevistas com o time de e-commerce e operação de vacinas. Qualitativo com 6 usuários que compraram vacinas e quantitativo em Lavoisier e Delboni (6.500 pessoas).", en: "Interviews with the e-commerce and vaccine operations teams. Qualitative research with 6 users who purchased vaccines, and quantitative research across Lavoisier and Delboni (6,500 people)." } },
-            { title: { pt: "Consolidação", en: "Consolidation" }, desc: { pt: "Entendimento de usuários, comportamentos, dores e necessidades; mapeamento dos problemas de operação; definição de soluções futuras e do recorte para o momento atual.", en: "Understanding users, behaviors, pain points, and needs; mapping operational problems; defining future solutions and the scope for the current moment." } },
+            { title: { pt: "Levantamento de dados", en: "Data gathering" }, desc: { pt: "Analytics do e-commerce e do agendamento de vacinas, NPS, CRM, benchmark e desk research.", en: "E-commerce and vaccine-scheduling analytics, NPS, CRM, benchmarking, and desk research." } },
+            { title: { pt: "Entrevistas e iterações", en: "Interviews and iterations" }, desc: { pt: "Entrevistas com os times de e-commerce e de operação de vacinas, pesquisa qualitativa com 6 pessoas que compraram vacinas e quantitativa com 6.500 pessoas no Lavoisier e no Delboni.", en: "Interviews with the e-commerce and vaccine operations teams, qualitative research with 6 people who had bought vaccines, and quantitative research with 6,500 people at Lavoisier and Delboni." } },
+            { title: { pt: "Consolidação", en: "Consolidation" }, desc: { pt: "Juntamos o que aprendemos sobre os usuários e os problemas da operação, definimos as soluções futuras e o que caberia naquele momento.", en: "We brought together what we learned about users and operational problems, then defined the future solutions and what would fit at that moment." } },
           ],
-          case: { pt: "Da coleta de dados à consolidação — um processo estruturado para embasar cada decisão.", en: "From data collection to consolidation — a structured process to ground every decision." },
         },
-        { isImage: true, src: NAVSAUDE_VACCOV_IMG, centered: true, width: 1999, caption: { pt: "Cobertura vacinal por capital brasileira, 2012–2020 — queda acentuada nos últimos anos do período.", en: "Vaccination coverage by Brazilian state capital, 2012–2020 — a sharp decline in the last years of the period." } },
+        { isImage: true, src: NAVSAUDE_VACCOV_IMG, centered: true, width: 1999, caption: { pt: "Cobertura vacinal em capitais brasileiras, de 2012 a 2020. No último ano, o total caiu 34% em relação a 2019.", en: "Vaccination coverage in Brazilian state capitals, from 2012 to 2020. In the last year, the total fell 34% compared with 2019." } },
         {
           num: "03",
-          title: { pt: "Pesquisa: panorama de vacinas no Brasil", en: "Research: the vaccine landscape in Brazil" },
+          title: { pt: "Pesquisa: vacinas no Brasil", en: "Research: vaccines in Brazil" },
           body: {
-            pt: ["Três achados moldaram o entendimento sobre como os brasileiros se relacionam com a vacinação."],
-            en: ["Three findings shaped our understanding of how Brazilians relate to vaccination."],
+            pt: [
+              "Três achados orientaram a estratégia de conscientização e o desenho do agendamento.",
+            ],
+            en: [
+              "Three findings guided the awareness strategy and the design of the scheduling journey.",
+            ],
           },
           findings: [
-            { title: { pt: "Qual vacina tomar?", en: "Which vaccine to take?" }, desc: { pt: "A vacina certa depende da faixa etária, mas boa parte das pessoas não sabe que a imunização é essencial em todas as fases da vida — não apenas na infância ou na terceira idade.", en: "The right vaccine depends on age group, but many people aren't aware that immunization is essential at every stage of life — not just in childhood or old age." }, verdict: { pt: "Falta de clareza", en: "Lack of clarity" } },
-            { title: { pt: "Calendário de vacinação complexo", en: "A complex vaccination calendar" }, desc: { pt: "Metade dos brasileiros não verifica a própria carteirinha. Isso só muda quando alguém lembra, um médico solicita, ou surge um surto, epidemia ou pandemia.", en: "Half of Brazilians never check their own vaccination card. That only changes when someone reminds them, a doctor requests it, or an outbreak, epidemic, or pandemic emerges." }, verdict: { pt: "Baixo acompanhamento", en: "Low follow-through" } },
-            { title: { pt: "Falsa sensação de segurança", en: "A false sense of safety" }, desc: { pt: "Como doenças, epidemias e surtos deixaram de ser visíveis no dia a dia, parte da população não vê motivo para se vacinar.", en: "Since diseases, epidemics, and outbreaks are no longer visible in everyday life, part of the population sees no reason to get vaccinated." }, verdict: { pt: "Risco silencioso", en: "Silent risk" } },
+            { title: { pt: "Qual vacina tomar?", en: "Which vaccine should I take?" }, desc: { pt: "A vacina certa depende da idade, e muita gente não sabe que precisa se imunizar em todas as fases da vida, inclusive entre a infância e a terceira idade.", en: "The right vaccine depends on age, and many people don't know they need immunization at every stage of life, including the years between childhood and old age." }, verdict: { pt: "Falta de clareza", en: "Lack of clarity" } },
+            { title: { pt: "Calendário de vacinação complexo", en: "A complex vaccination calendar" }, desc: { pt: "Metade dos brasileiros não verifica a própria carteirinha. Isso só muda quando alguém lembra, um médico pede ou aparece um surto, uma epidemia ou uma pandemia.", en: "Half of Brazilians don't check their own vaccination card. That only changes when someone reminds them, a doctor asks for it, or there is an outbreak, epidemic, or pandemic." }, verdict: { pt: "Baixo acompanhamento", en: "Low follow-through" } },
+            { title: { pt: "Falsa sensação de segurança", en: "A false sense of safety" }, desc: { pt: "Como doenças, epidemias e surtos deixaram de ser visíveis no dia a dia, parte da população não vê motivo para se vacinar.", en: "Since diseases, epidemics, and outbreaks are no longer visible in everyday life, part of the population sees no reason to get vaccinated." }, verdict: { pt: "Baixa percepção de risco", en: "Low risk perception" } },
           ],
-          signal: { pt: "Esses três pontos moldaram a estratégia de conscientização e o desenho da jornada de agendamento.", en: "These three points shaped the awareness strategy and the design of the scheduling journey." },
         },
         {
           num: "04",
           title: { pt: "OKRs", en: "OKRs" },
           body: {
-            pt: ["O projeto foi guiado por três objetivos de negócio de longo prazo."],
-            en: ["The project was guided by three long-term business objectives."],
+            pt: [
+              "O projeto respondia a três objetivos de negócio de longo prazo.",
+            ],
+            en: [
+              "The project answered to three long-term business objectives.",
+            ],
           },
           items: [
-            { title: { pt: "Liderança", en: "Leadership" }, desc: { pt: "Ser a maior empresa de vacinação do país.", en: "Becoming the country's largest vaccination company." } },
-            { title: { pt: "Experiência do cliente", en: "Customer experience" }, desc: { pt: "Ser reconhecida como a melhor experiência em vacinação.", en: "Being recognized for the best vaccination experience." } },
-            { title: { pt: "Diversificação de receita", en: "Revenue diversification" }, desc: { pt: "Possuir novas frentes de vacinação — B2B e B2C.", en: "Building new vaccination revenue streams — B2B and B2C." } },
+            { title: { pt: "Liderança", en: "Leadership" }, desc: { pt: "Ser a maior empresa de vacinação do país.", en: "Be the country's largest vaccination company." } },
+            { title: { pt: "Experiência do cliente", en: "Customer experience" }, desc: { pt: "Ser reconhecida pela melhor experiência em vacinação.", en: "Be recognized for the best vaccination experience." } },
+            { title: { pt: "Diversificação de receita", en: "Revenue diversification" }, desc: { pt: "Abrir novas frentes de vacinação, em B2B e B2C.", en: "Open new vaccination revenue streams, in B2B and B2C." } },
           ],
-          case: { pt: "Liderança, experiência e diversificação de receita como pilares de negócio do produto.", en: "Leadership, experience, and revenue diversification as the product's business pillars." },
         },
         {
           num: "05",
-          title: { pt: "Panorama benchmark", en: "Benchmark landscape" },
+          title: { pt: "Benchmark", en: "Benchmark" },
           body: {
-            pt: ["O mapeamento de referências do mercado revelou funcionalidades recorrentes entre os principais players de vacinação."],
-            en: ["Mapping market references revealed recurring features among the leading vaccination players."],
+            pt: [
+              "Estas funcionalidades se repetiam entre os principais players de vacinação e ajudaram a priorizar o MVP.",
+            ],
+            en: [
+              "These features kept appearing across the main vaccination players and helped us prioritize the MVP.",
+            ],
           },
           items: [
-            { title: { pt: "Vacinação domiciliar", en: "At-home vaccination" }, desc: { pt: "Aplicação da vacina no conforto de casa.", en: "Vaccine administration in the comfort of home." } },
-            { title: { pt: "Serviço de conferência de vacinas", en: "Vaccine record check" }, desc: { pt: "Serviço para checar quais vacinas já foram tomadas e quais estão em dia.", en: "A service to check which vaccines have already been taken and which are up to date." } },
-            { title: { pt: "Compra por categoria", en: "Purchase by category" }, desc: { pt: "Filtrar vacinas por categorias, como infantil, viagem ou gripe.", en: "Filtering vaccines by category, such as children's, travel, or flu." } },
-            { title: { pt: "Combos de vacina", en: "Vaccine bundles" }, desc: { pt: "Pacotes com mais de uma vacina em uma única compra.", en: "Bundles with more than one vaccine in a single purchase." } },
-            { title: { pt: "Comprar para outra pessoa", en: "Buying for someone else" }, desc: { pt: "Permitir agendar e pagar a vacina de terceiros, como filhos e familiares.", en: "Allowing users to schedule and pay for someone else's vaccine, like a child or family member." } },
-            { title: { pt: "Pagamento flexível", en: "Flexible payment" }, desc: { pt: "Escolher entre pagar no local ou antecipadamente, online.", en: "Choosing to pay on-site or in advance, online." } },
+            { title: { pt: "Vacinação domiciliar", en: "At-home vaccination" }, desc: { pt: "A pessoa recebe a vacina em casa.", en: "People get the vaccine at home." } },
+            { title: { pt: "Conferência da carteirinha", en: "Vaccine record check" }, desc: { pt: "Mostra quais vacinas já foram tomadas e quais estão em dia.", en: "Shows which vaccines have been taken and which are up to date." } },
+            { title: { pt: "Compra por categoria", en: "Purchase by category" }, desc: { pt: "Filtro por tipo, como infantil, viagem ou gripe.", en: "Filter by type, such as children's, travel, or flu." } },
+            { title: { pt: "Combos de vacina", en: "Vaccine bundles" }, desc: { pt: "Mais de uma vacina em uma única compra.", en: "More than one vaccine in a single purchase." } },
+            { title: { pt: "Compra para outra pessoa", en: "Buying for someone else" }, desc: { pt: "Agendar e pagar a vacina de filhos e familiares.", en: "Schedule and pay for a child's or family member's vaccine." } },
+            { title: { pt: "Pagamento flexível", en: "Flexible payment" }, desc: { pt: "Pagar na hora, no local, ou antes, online.", en: "Pay on site or in advance, online." } },
           ],
-          case: { pt: "Key learnings que orientaram as features priorizadas para o MVP.", en: "Key learnings that guided the features prioritized for the MVP." },
         },
-        { isImage: true, src: NAVSAUDE_BENCHMATRIX_IMG, centered: true, width: 1734, caption: { pt: "Matriz de benchmark comparando features entre players de vacinação.", en: "Benchmark matrix comparing features across vaccination players." } },
+        { isImage: true, src: NAVSAUDE_BENCHMATRIX_IMG, centered: true, width: 1734, caption: { pt: "Matriz de benchmark com as features de cada player de vacinação.", en: "Benchmark matrix with the features of each vaccination player." } },
         {
           num: "06",
           title: { pt: "Nosso usuário", en: "Our user" },
           body: {
-            pt: ["Entender como e por que o usuário agenda vacinas hoje foi essencial para desenhar a nova jornada."],
-            en: ["Understanding how and why users schedule vaccines today was essential to designing the new journey."],
+            pt: [
+              "Quem agenda vacina ainda usa os canais tradicionais, mas está pronto para o digital.",
+            ],
+            en: [
+              "People who schedule vaccines still use traditional channels, but they are ready for digital.",
+            ],
           },
           items: [
-            { title: { pt: "Canal de agendamento", en: "Scheduling channel" }, desc: { pt: "Costuma marcar primeiro pessoalmente, depois por telefone e, por último, pelo site da clínica ou laboratório.", en: "Usually schedules in person first, then by phone, and lastly through the clinic or lab's website." } },
-            { title: { pt: "Quem agenda primeiro", en: "Who gets scheduled first" }, desc: { pt: "Agenda a própria vacina primeiro; o agendamento para os filhos costuma ser sazonal.", en: "Schedules their own vaccine first; scheduling for children tends to be seasonal." } },
-            { title: { pt: "Critérios de escolha", en: "Selection criteria" }, desc: { pt: "Localização, data, horário e disponibilidade da vacina são os principais critérios na hora de agendar.", en: "Location, date, time, and vaccine availability are the main criteria when scheduling." } },
+            { title: { pt: "Canal de agendamento", en: "Scheduling channel" }, desc: { pt: "Primeiro vai pessoalmente, depois liga e só por último usa o site da clínica ou do laboratório.", en: "They go in person first, then call, and only then use the clinic's or lab's website." } },
+            { title: { pt: "Para quem agenda", en: "Who they schedule for" }, desc: { pt: "Marca a própria vacina primeiro. Para os filhos, o agendamento costuma ser sazonal.", en: "They schedule their own vaccine first. For children, scheduling tends to be seasonal." } },
+            { title: { pt: "Critérios de escolha", en: "Selection criteria" }, desc: { pt: "Decide por localização, data, horário e disponibilidade da vacina.", en: "They decide based on location, date, time, and vaccine availability." } },
           ],
-          case: { pt: "Um usuário que ainda depende de canais tradicionais, mas está pronto para migrar para o digital.", en: "A user who still relies on traditional channels, but is ready to move to digital." },
         },
         {
           num: "07",
           title: { pt: "Necessidades", en: "Needs" },
           body: {
-            pt: ["A pesquisa quantitativa reforçou o que as entrevistas já sinalizavam: falta de clareza e de organização são as maiores barreiras."],
-            en: ["The quantitative research reinforced what the interviews had already signaled: lack of clarity and organization are the biggest barriers."],
+            pt: [
+              "A pesquisa quantitativa confirmou as entrevistas: o que mais atrapalha é a falta de clareza e de organização.",
+            ],
+            en: [
+              "The quantitative research confirmed the interviews: what gets in the way most is a lack of clarity and organization.",
+            ],
           },
           stats: [
-            { v: "45%", l: { pt: "dizem ser fundamental ter clareza de quais vacinas tomar antes de comprar.", en: "say it's essential to have clarity on which vaccines to take before buying." } },
-            { v: "25%", l: { pt: "garantem estar com a vacina em dia.", en: "confirm they're up to date on their vaccines." } },
+            { v: "45%", l: { pt: "dizem ser fundamental ter clareza de quais vacinas tomar antes de comprar.", en: "say it's essential to be clear on which vaccines to take before buying." } },
+            { v: "25%", l: { pt: "garantem estar com a vacina em dia.", en: "are sure their vaccines are up to date." } },
           ],
           items: [
-            { title: { pt: "Conscientização", en: "Awareness" }, desc: { pt: "Falta de clareza sobre quais vacinas são indicadas em cada momento dificulta a decisão de compra.", en: "Lack of clarity about which vaccines are indicated at each moment makes the purchase decision harder." } },
-            { title: { pt: "Organização e planejamento", en: "Organization & planning" }, desc: { pt: "A rotina de quem tem filhos, trabalha e precisa conciliar horários exige otimizar a experiência para respeitar o tempo do cliente e do paciente.", en: "The routine of people with children and jobs, juggling schedules, calls for an experience that respects the client's and patient's time." } },
-            { title: { pt: "Segurança", en: "Safety" }, desc: { pt: "Em contexto de pandemia, insegurança em comparecer a laboratórios sem necessidade e dúvida se a vacina indicada é realmente a certa para cada pessoa.", en: "In a pandemic context, unease about visiting labs unnecessarily, and doubt about whether the indicated vaccine is really the right one for each person." } },
+            { title: { pt: "Conscientização", en: "Awareness" }, desc: { pt: "Sem saber quais vacinas são indicadas em cada momento, fica difícil decidir a compra.", en: "Without knowing which vaccines are indicated at each moment, it's hard to decide what to buy." } },
+            { title: { pt: "Organização e planejamento", en: "Organization and planning" }, desc: { pt: "Quem trabalha e tem filhos vive conciliando horários. O agendamento precisa respeitar esse tempo.", en: "People with jobs and children are always juggling schedules. Booking has to respect their time." } },
+            { title: { pt: "Segurança", en: "Safety" }, desc: { pt: "Na pandemia, havia receio de ir ao laboratório sem necessidade e dúvida se a vacina indicada era mesmo a certa.", en: "During the pandemic, people were wary of visiting a lab unnecessarily and unsure whether the vaccine indicated was really the right one." } },
           ],
-          case: { pt: "Conscientização, organização e segurança como as três necessidades centrais do usuário.", en: "Awareness, organization, and safety as the user's three core needs." },
         },
         { isImage: true, src: NAVSAUDE_SCREENS.vacinas, zoomable: true, caption: { pt: "Escolha das vacinas: convite na home, filtro por idade e mais de uma vacina no mesmo agendamento.", en: "Choosing vaccines: a prompt on the home screen, an age filter, and more than one vaccine in the same booking." } },
         { isImage: true, src: NAVSAUDE_SCREENS.unidade, zoomable: true, caption: { pt: "Unidade, data e horário: busca por endereço, preço por laboratório e horários de cada vacina.", en: "Unit, date, and time: address search, price per lab, and time slots for each vaccine." } },
@@ -1138,22 +1159,25 @@ const projects = [
           num: "08",
           title: { pt: "Features do MVP", en: "MVP features" },
           body: {
-            pt: ["A partir da pesquisa e do benchmark, definimos o escopo de features para o MVP da nova jornada de agendamento."],
-            en: ["Based on the research and benchmark, we defined the feature scope for the MVP of the new scheduling journey."],
+            pt: [
+              "Com base na pesquisa e no benchmark, definimos dez features para o MVP.",
+            ],
+            en: [
+              "Based on the research and the benchmark, we defined ten features for the MVP.",
+            ],
           },
           items: [
-            { title: { pt: "Filtro por idade", en: "Age filter" }, desc: { pt: "Filtrar vacinas indicadas por faixa etária.", en: "Filter vaccines indicated by age group." } },
-            { title: { pt: "Mais de uma vacina", en: "More than one vaccine" }, desc: { pt: "Adicionar mais de uma vacina em um mesmo agendamento.", en: "Add more than one vaccine to the same booking." } },
-            { title: { pt: "Busca por endereço ou CEP", en: "Search by address or zip code" }, desc: { pt: "Buscar unidades pelo endereço ou CEP cadastrado.", en: "Find units by registered address or zip code." } },
-            { title: { pt: "Filtrar e ordenar resultados", en: "Filter & sort results" }, desc: { pt: "Refinar e ordenar a lista de unidades disponíveis.", en: "Refine and sort the list of available units." } },
-            { title: { pt: "Escolher laboratório, data e horário", en: "Choose lab, date & time" }, desc: { pt: "Selecionar o laboratório, a data e o horário do agendamento.", en: "Select the lab, date, and time for the appointment." } },
-            { title: { pt: "Resumo do agendamento", en: "Booking summary" }, desc: { pt: "Resumo do agendamento com informações sobre pagamento.", en: "A booking summary with payment information." } },
-            { title: { pt: "Comprovante de agendamento", en: "Booking confirmation" }, desc: { pt: "Tela de comprovante após concluir o agendamento.", en: "A confirmation screen after completing the booking." } },
-            { title: { pt: "Adicionar ao calendário", en: "Add to calendar" }, desc: { pt: "Adicionar o evento de vacinação ao calendário pessoal.", en: "Add the vaccination event to a personal calendar." } },
-            { title: { pt: "Compartilhar agendamento", en: "Share the booking" }, desc: { pt: "Compartilhar os detalhes do agendamento com outra pessoa.", en: "Share the booking details with someone else." } },
-            { title: { pt: "Card de agendamento na home", en: "Booking card on the home" }, desc: { pt: "Card com as informações do agendamento na home da plataforma.", en: "A card with booking information on the platform's home screen." } },
+            { title: { pt: "Filtro por idade", en: "Age filter" }, desc: { pt: "Mostra as vacinas indicadas para cada faixa etária.", en: "Shows the vaccines indicated for each age group." } },
+            { title: { pt: "Mais de uma vacina", en: "More than one vaccine" }, desc: { pt: "Todas no mesmo agendamento.", en: "All in the same booking." } },
+            { title: { pt: "Busca por endereço ou CEP", en: "Search by address or zip code" }, desc: { pt: "Encontra as unidades a partir do endereço ou do CEP cadastrado.", en: "Finds units from the registered address or zip code." } },
+            { title: { pt: "Filtrar e ordenar", en: "Filter and sort" }, desc: { pt: "Refina a lista de unidades disponíveis.", en: "Refines the list of available units." } },
+            { title: { pt: "Laboratório, data e horário", en: "Lab, date, and time" }, desc: { pt: "A pessoa escolhe onde e quando se vacinar.", en: "People choose where and when to get vaccinated." } },
+            { title: { pt: "Resumo do agendamento", en: "Booking summary" }, desc: { pt: "Reúne os dados do agendamento e do pagamento.", en: "Brings together booking and payment details." } },
+            { title: { pt: "Comprovante", en: "Confirmation" }, desc: { pt: "Aparece assim que o agendamento é concluído.", en: "Appears as soon as the booking is complete." } },
+            { title: { pt: "Adicionar ao calendário", en: "Add to calendar" }, desc: { pt: "Leva a vacinação para o calendário pessoal.", en: "Adds the vaccination to a personal calendar." } },
+            { title: { pt: "Compartilhar", en: "Share" }, desc: { pt: "Envia os detalhes do agendamento para outra pessoa.", en: "Sends the booking details to someone else." } },
+            { title: { pt: "Card na home", en: "Card on the home screen" }, desc: { pt: "Mantém o próximo agendamento visível na home.", en: "Keeps the next booking visible on the home screen." } },
           ],
-          case: { pt: "Dez features essenciais para levar o agendamento de vacinas do zero ao MVP.", en: "Ten essential features to take vaccine scheduling from zero to MVP." },
         },
       ],
     },
