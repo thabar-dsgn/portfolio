@@ -181,8 +181,8 @@ CASE_IMAGES.push(NAVSAUDE_MVP_SCREENS_IMG);
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
 const PARTNER2_COVER_IMAGE = "img-21.jpg";
 const PARTNER2_THUMB = "img-22.jpg";
-const PARTNER_DASHBOARD_IMG = "img-23.webp";
-CASE_IMAGES.push(PARTNER_DASHBOARD_IMG);
+const PORTAL_DASHBOARD_VIDEO = "portal-dashboard.mp4";
+const PORTAL_DASHBOARD_POSTER = "portal-dashboard.jpg";
 const UI_KIT_IMGS = { fundamentos: "portal-ds-fundamentos.jpg", componentes: "portal-ds-componentes.jpg", padroes: "portal-ds-padroes.jpg" };
 CASE_IMAGES.push(...Object.values(UI_KIT_IMGS));
 const AURELIA_IMGS = ["img-34.jpg", "img-35.jpg", "img-36.jpg", "img-37.jpg", "img-38.jpg", "img-39.jpg", "img-40.jpg"];
@@ -893,13 +893,13 @@ const projects = [
           ],
           case: { pt: "As quatro frentes compartilhavam o mesmo princípio: tirar do executivo o peso de ser a única fonte de informação e controle.", en: "All four fronts shared the same principle: taking off the executive's shoulders the weight of being the only source of information and control." },
         },
-        { isImage: true, src: PARTNER_DASHBOARD_IMG, centered: true, width: 1920, caption: { pt: "Dashboard do agente — visão geral, propostas, performance e relatórios.", en: "Agent dashboard — overview, proposals, performance, and reports." } },
+        { isVideo: true, src: PORTAL_DASHBOARD_VIDEO, poster: PORTAL_DASHBOARD_POSTER, loop: true, caption: { pt: "Dashboard do agente: ações pendentes, contratos do mês, performance e histórico em uma única tela.", en: "Agent dashboard: pending actions, monthly contracts, performance, and history on a single screen." } },
         {
           num: "06",
           title: { pt: "Resultados alcançados", en: "Results Achieved" },
           body: {
-            pt: ["Alguns ganhos já saíram do papel enquanto o discovery avançava."],
-            en: ["A few wins already shipped while the discovery moved forward."],
+            pt: ["As cinco entregas abaixo e a nova dashboard do agente foram lançadas. O novo formulário trouxe o ganho mais direto em conversão."],
+            en: ["All five releases below and the new agent dashboard have launched. The new form brought the most direct conversion gain."],
           },
           stats: [
             { v: "+23p.p.", l: { pt: "de conversão no funil de lead (60,8% → 83,8%).", en: "conversion gain in the lead funnel (60.8% → 83.8%)." } },
@@ -958,7 +958,7 @@ const projects = [
           },
           items: [
             { title: { pt: "01. Onboarding personalizado", en: "01. Personalized onboarding" }, desc: { pt: "Por tipo de parceiro, segmentando conteúdo de apoio e orientações na plataforma.", en: "By partner type, segmenting support content and guidance across the platform." } },
-            { title: { pt: "02. Dashboards integrados", en: "02. Integrated dashboards" }, desc: { pt: "Com funil, KPIs e performance, flexibilizando relatórios.", en: "With funnel, KPIs, and performance, making reporting more flexible." } },
+            { title: { pt: "02. Evolução da dashboard", en: "02. Dashboard evolution" }, desc: { pt: "Ampliar a visão de funil, KPIs e performance, com relatórios mais flexíveis.", en: "Expand the funnel, KPI, and performance views, with more flexible reporting." } },
             { title: { pt: "03. Autonomia de ponta a ponta", en: "03. End-to-end autonomy" }, desc: { pt: "Maior transparência nas etapas e motivos de negativa.", en: "Greater transparency into stages and reasons for decline." } },
           ],
           case: { pt: "Do onboarding ao dashboard, a meta é a mesma: um parceiro cada vez mais autônomo.", en: "From onboarding to dashboard, the goal stays the same: an increasingly autonomous partner." },
@@ -968,11 +968,11 @@ const projects = [
           title: { pt: "Impacto", en: "Impact" },
           body: {
             pt: [
-              "Embora ainda em andamento, o discovery já gerou um entendimento unificado das necessidades dos parceiros entre as equipes, um roadmap de melhorias de curto, médio e longo prazo, e aumento na conversão de leads a partir de ajustes orientados por dados.",
+              "Com todas as entregas lançadas, o projeto gerou um entendimento unificado das necessidades dos parceiros entre as equipes, um roadmap de melhorias de curto, médio e longo prazo, e aumento na conversão de leads a partir de ajustes orientados por dados.",
               "Também reduziu a dependência operacional dos executivos e aproximou o Portal de uma experiência mais escalável, consistente e educativa para o parceiro.",
             ],
             en: [
-              "Although still in progress, the discovery has already created a unified understanding of partner needs across teams, a roadmap of short-, mid-, and long-term improvements, and increased lead conversion through data-informed adjustments.",
+              "With every release launched, the project created a unified understanding of partner needs across teams, a roadmap of short-, mid-, and long-term improvements, and increased lead conversion through data-informed adjustments.",
               "It has also reduced operational dependency on executives and moved toward a more scalable, consistent, and educational partner experience.",
             ],
           },
