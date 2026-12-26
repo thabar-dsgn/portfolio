@@ -797,19 +797,19 @@ const projects = [
   },
   { id: "portal-parceiro", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, coverVideo: PORTAL_DASHBOARD_VIDEO, coverVideoStart: "portal-capa-inicio.jpg", coverVideoStill: PORTAL_DASHBOARD_POSTER, thumb: PARTNER2_THUMB,
     title: { pt: "Portal do Parceiro", en: "Partner Portal" },
-    desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas para reduzir dependência operacional e aumentar a autonomia dos parceiros.", en: "Discovery and redesign of Creditas' Partner Portal to reduce operational dependency and increase partner autonomy." },
+    desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas, para o parceiro depender menos dos executivos e resolver mais coisas sozinho.", en: "Discovery and redesign of Creditas' Partner Portal, so partners rely less on account executives and get more done on their own." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
     service: { pt: "Design de produto", en: "Product design" },
     solution: { pt: "Portal do Parceiro", en: "Partner Portal" },
     cs: {
       eyebrow: { pt: "Case de Product Design · Creditas · 2025", en: "Product Design Case · Creditas · 2025" },
       title: { pt: "Portal do Parceiro", en: "Partner Portal" },
-      subtitle: { pt: "Transformando o Portal do Parceiro em um hub de autoaprendizagem e operação para hunters, executivos e parceiros.", en: "Turning the Partner Portal into a self-learning and operational hub for hunters, executives, and partners." },
+      subtitle: { pt: "Um só lugar para hunters, executivos e parceiros aprenderem sobre os produtos e tocarem a operação.", en: "One place for hunters, executives, and partners to learn the products and run their operation." },
       meta: [
         { l: { pt: "Ano", en: "Year" }, v: { pt: "2025", en: "2025" } },
         { l: { pt: "Cliente", en: "Client" }, v: { pt: "Creditas", en: "Creditas" } },
         { l: { pt: "Categoria", en: "Category" }, v: { pt: "Portal do Parceiro", en: "Partner Portal" } },
-        { l: { pt: "Duração do produto", en: "Product Duration" }, v: { pt: "10 meses", en: "10 months" } },
+        { l: { pt: "Duração", en: "Duration" }, v: { pt: "10 meses", en: "10 months" } },
       ],
       sections: [
         {
@@ -817,126 +817,138 @@ const projects = [
           title: { pt: "O problema", en: "The problem" },
           body: {
             pt: [
-              "Com a expansão das parcerias de Home Equity e Auto, cresceu a demanda por um onboarding eficiente de parceiros — mas os processos seguiam manuais, descentralizados e sem padronização, com onboarding e gestão do relacionamento concentrados em cada executivo de conta.",
-              "Isso resultava em materiais inconsistentes, dificuldade para medir o real entendimento dos parceiros, alto volume de dúvidas recorrentes e gargalos em fluxos críticos como simulação e criação de leads.",
-              "O objetivo deste discovery foi entender a jornada completa do parceiro, ponta a ponta, e desenhar oportunidades para transformar o Portal em um verdadeiro hub de autoaprendizagem e operação.",
+              "As parcerias de Home Equity e Auto cresceram e, com elas, o número de parceiros para treinar. O onboarding continuava manual e sem padrão: cada executivo de conta treinava e acompanhava os próprios parceiros do seu jeito.",
+              "Na prática, os materiais não batiam entre si, era difícil medir o que o parceiro tinha entendido e as mesmas dúvidas voltavam o tempo todo. Simular e criar um lead, dois passos críticos, também travavam.",
+              "Comecei pelo discovery, para entender a jornada do parceiro de ponta a ponta e desenhar como o Portal poderia ensinar e apoiar a operação em um só lugar.",
             ],
             en: [
-              "As Creditas expanded its Home Equity and Auto partnerships, demand grew for efficient partner onboarding — but the processes stayed manual, decentralized, and unstandardized, with onboarding and relationship management concentrated in each account executive.",
-              "This led to inconsistent materials, difficulty measuring how well partners actually understood the process, a high volume of recurring questions, and bottlenecks in critical flows like simulation and lead creation.",
-              "The goal of this discovery was to understand the end-to-end partner journey and design opportunities to make the Portal a true self-learning and operational hub.",
+              "Home Equity and Auto partnerships were growing, and so was the number of partners to train. Onboarding was still manual, with no standard: each account executive trained and supported their own partners in their own way.",
+              "In practice, materials didn't match, it was hard to measure what partners had understood, and the same questions kept coming back. Two critical steps, simulating and creating a lead, were also getting stuck.",
+              "I started with discovery, to understand the partner journey end to end and design how the Portal could teach and support daily operations in one place.",
             ],
           },
         },
         {
           num: "02",
-          title: { pt: "Objetivos do discovery", en: "Goals of the Discovery" },
+          title: { pt: "Objetivos do discovery", en: "Discovery goals" },
           body: {
-            pt: ["Entender a jornada do parceiro do hunting → onboarding → farming."],
-            en: ["Understand the partner journey from hunting → onboarding → farming."],
+            pt: [
+              "O recorte foi a jornada inteira: da prospecção (hunting) ao onboarding e ao relacionamento contínuo (farming).",
+            ],
+            en: [
+              "The scope was the whole journey: from prospecting (hunting) to onboarding and the ongoing relationship (farming).",
+            ],
           },
           items: [
-            { title: { pt: "Reduzir dependência", en: "Reduce dependency" }, desc: { pt: "Identificar oportunidades para reduzir a dependência dos executivos de conta.", en: "Identify opportunities to reduce dependency on executives." } },
-            { title: { pt: "Mapear dores", en: "Map pain points" }, desc: { pt: "Mapear dores, necessidades e expectativas entre executivos, hunters e parceiros.", en: "Map pains, needs, and expectations across executives, hunters, and partners." } },
-            { title: { pt: "Analisar dados", en: "Analyze data" }, desc: { pt: "Analisar os dados do Portal para identificar padrões de comportamento e pontos de abandono.", en: "Analyze Portal data to identify behavioral patterns and drop-off points." } },
-            { title: { pt: "Propor melhorias", en: "Propose improvements" }, desc: { pt: "Propor melhorias de produto que aumentem adoção, autonomia e geração de leads.", en: "Propose product improvements that increase adoption, autonomy, and lead generation." } },
+            { title: { pt: "Reduzir dependência", en: "Reduce dependency" }, desc: { pt: "Encontrar o que o parceiro poderia resolver sem acionar o executivo de conta.", en: "Find what partners could solve without calling their account executive." } },
+            { title: { pt: "Mapear dores", en: "Map pain points" }, desc: { pt: "Entender dores, necessidades e expectativas de executivos, hunters e parceiros.", en: "Understand the pains, needs, and expectations of executives, hunters, and partners." } },
+            { title: { pt: "Analisar dados", en: "Analyze data" }, desc: { pt: "Ver nos dados do Portal como as pessoas se comportavam e onde abandonavam o fluxo.", en: "Use Portal data to see how people behaved and where they dropped off." } },
+            { title: { pt: "Propor melhorias", en: "Propose improvements" }, desc: { pt: "Sugerir mudanças de produto para aumentar adoção, autonomia e geração de leads.", en: "Suggest product changes to increase adoption, autonomy, and lead generation." } },
           ],
-          case: { pt: "Entender a jornada do parceiro do hunting → onboarding → farming era a lente que guiava todas as outras frentes.", en: "Understanding the partner journey from hunting → onboarding → farming was the lens guiding every other workstream." },
         },
         {
           num: "03",
           title: { pt: "Metodologia", en: "Methodology" },
           body: {
-            pt: ["Mapeamos o ciclo de vida completo do parceiro, com foco em lacunas de aprendizagem, atrito operacional e pontos recorrentes de confusão (Journey Mapping)."],
-            en: ["We mapped the complete partner lifecycle, focusing on learning gaps, operational friction, and recurring points of confusion (Journey Mapping)."],
+            pt: [
+              "Fiz o mapeamento da jornada (journey mapping) em todo o ciclo de vida do parceiro, procurando onde faltava informação, onde a operação travava e quais dúvidas se repetiam. Ouvi três públicos, e todos apontaram a mesma causa: o suporte era fragmentado e dependia de pessoas.",
+            ],
+            en: [
+              "I mapped the journey across the full partner lifecycle, looking for missing information, operational bottlenecks, and recurring questions. I listened to three groups, and all of them pointed to the same cause: support was fragmented and depended on people.",
+            ],
           },
           findings: [
-            { title: { pt: "Executivos", en: "Executives" }, desc: { pt: "Identificaram dores relacionadas a materiais desatualizados, regras de elegibilidade pouco claras e falta de visibilidade sobre a compreensão dos parceiros.", en: "Identified pains related to outdated materials, unclear eligibility rules, and lack of visibility into partner comprehension." }, verdict: { pt: "5 entrevistados", en: "5 respondents" } },
-            { title: { pt: "Hunters", en: "Hunters" }, desc: { pt: "Destacaram a necessidade de apresentações atualizadas, materiais intuitivos e mais transparência sobre o status das propostas.", en: "Highlighted the need for updated presentations, intuitive materials, and better transparency on proposal statuses." }, verdict: { pt: "3 entrevistados", en: "3 respondents" } },
-            { title: { pt: "Pesquisa com parceiros", en: "Partner Survey" }, desc: { pt: "Mediu o nível de conhecimento, a qualidade do onboarding e dúvidas recorrentes sobre os produtos AE e HE.", en: "Measured knowledge levels, onboarding quality, and recurring doubts across AE and HE products." }, verdict: { pt: "90 respondentes", en: "90 respondents" } },
+            { title: { pt: "Executivos", en: "Executives" }, desc: { pt: "Falaram de materiais desatualizados, regras de elegibilidade confusas e da dificuldade de saber se o parceiro tinha entendido.", en: "They mentioned outdated materials, confusing eligibility rules, and how hard it was to know whether partners had understood." }, verdict: { pt: "5 entrevistados", en: "5 interviewed" } },
+            { title: { pt: "Hunters", en: "Hunters" }, desc: { pt: "Pediram apresentações atualizadas, materiais fáceis de usar e mais clareza sobre o status das propostas.", en: "They asked for updated presentations, easy-to-use materials, and more clarity on proposal status." }, verdict: { pt: "3 entrevistados", en: "3 interviewed" } },
+            { title: { pt: "Pesquisa com parceiros", en: "Partner survey" }, desc: { pt: "Mediu o que os parceiros sabiam, a qualidade do onboarding e as dúvidas mais comuns sobre Auto e Home Equity.", en: "It measured what partners knew, the quality of onboarding, and the most common questions about Auto and Home Equity." }, verdict: { pt: "90 respondentes", en: "90 respondents" } },
           ],
-          signal: { pt: "As três frentes de escuta apontaram para a mesma causa raiz: suporte fragmentado e dependente de pessoas.", en: "All three listening tracks pointed to the same root cause: fragmented, people-dependent support." },
           stats: [
-            { v: "-32%", l: { pt: "em simulações de Home Equity — sinal claro de atrito em um fluxo crítico de receita.", en: "drop in Home Equity simulation — a clear sign of friction in a revenue-critical flow." } },
-            { v: "-83%", l: { pt: "na criação de leads de Home Equity (dados de Amplitude).", en: "drop in HE lead creation (Amplitude data)." } },
+            { v: "-32%", l: { pt: "em simulações de Home Equity, um fluxo crítico para a receita.", en: "in Home Equity simulations, a revenue-critical flow." } },
+            { v: "-83%", l: { pt: "na criação de leads de Home Equity (dados do Amplitude).", en: "in Home Equity lead creation (Amplitude data)." } },
           ],
         },
-        { isImage: true, src: PARTNER_JOURNEY_IMG, centered: true, width: 1920, caption: { pt: "Mapeamento da jornada do parceiro no contexto de Home Equity — do contato comercial ao atendimento recorrente.", en: "Partner journey mapping for the Home Equity context — from first commercial contact to ongoing support." } },
+        { isImage: true, src: PARTNER_JOURNEY_IMG, centered: true, width: 1920, caption: { pt: "Jornada do parceiro em Home Equity, do primeiro contato comercial ao atendimento recorrente.", en: "The partner journey in Home Equity, from first commercial contact to ongoing support." } },
         {
           num: "04",
-          title: { pt: "Principais insights", en: "Key Insights" },
+          title: { pt: "Principais insights", en: "Main insights" },
           body: {
-            pt: ["A análise cruzada de dados, entrevistas e pesquisa revelou um padrão claro."],
-            en: ["The cross-analysis of data, interviews, and survey revealed a clear pattern."],
+            pt: [
+              "Cruzei os dados com as entrevistas e a pesquisa. A experiência do parceiro dependia demais de pessoas e pouco do produto.",
+            ],
+            en: [
+              "I cross-checked the data with the interviews and the survey. The partner experience depended too much on people and too little on the product.",
+            ],
           },
           items: [
-            { title: { pt: "Onboarding não padronizado", en: "Lack of standardized onboarding" }, desc: { pt: "Os materiais de treinamento variam por executivo, muitas vezes desatualizados e raramente revisitados pelo parceiro.", en: "Training materials vary by executive, often outdated and rarely revisited by the partner." } },
-            { title: { pt: "Demanda por autoaprendizagem", en: "Demand for self-learning content" }, desc: { pt: "Executivos e parceiros pediram vídeos, guias passo a passo, resumos de política e diretrizes comerciais.", en: "Executives and partners requested videos, step-by-step guides, policy summaries, and commercial guidelines." } },
-            { title: { pt: "Baixa visibilidade do status da proposta", en: "Low visibility of proposal status" }, desc: { pt: "Parceiros têm dificuldade para entender etapas, documentação necessária, elegibilidade e motivos de reprovação.", en: "Partners struggle to understand stages, documentation needs, eligibility, and disapproval reasons." } },
-            { title: { pt: "Alto atrito em fluxos críticos", en: "High friction in critical flows" }, desc: { pt: "Simulação e criação de lead apresentam taxas de abandono significativas, impactando diretamente a receita.", en: "Simulation and lead creation show significant drop-off rates, directly impacting revenue." } },
-            { title: { pt: "Alta rotatividade de executivos", en: "High rotation of executives" }, desc: { pt: "Parceiros frequentemente recebem suporte inconsistente.", en: "Partners often receive inconsistent support." } },
+            { title: { pt: "Onboarding sem padrão", en: "No standard onboarding" }, desc: { pt: "O material de treinamento mudava de executivo para executivo, muitas vezes estava desatualizado e o parceiro raramente voltava a ele.", en: "Training materials changed from one executive to another, were often outdated, and partners rarely went back to them." } },
+            { title: { pt: "Vontade de aprender sozinho", en: "Demand for self-learning" }, desc: { pt: "Executivos e parceiros pediram vídeos, guias passo a passo, resumos de política e diretrizes comerciais.", en: "Executives and partners asked for videos, step-by-step guides, policy summaries, and commercial guidelines." } },
+            { title: { pt: "Status da proposta pouco visível", en: "Low visibility of proposal status" }, desc: { pt: "O parceiro tinha dificuldade para entender as etapas, os documentos necessários, a elegibilidade e os motivos de reprovação.", en: "Partners struggled to understand the stages, the documents required, eligibility, and the reasons for rejection." } },
+            { title: { pt: "Atrito em fluxos críticos", en: "Friction in critical flows" }, desc: { pt: "A simulação e a criação de lead tinham abandono alto, com impacto direto na receita.", en: "Simulation and lead creation had high drop-off, with a direct impact on revenue." } },
+            { title: { pt: "Alta rotatividade de executivos", en: "High executive turnover" }, desc: { pt: "Com a troca de executivos, o suporte ao parceiro ficava irregular.", en: "As executives changed, partner support became uneven." } },
           ],
-          case: { pt: "Juntos, esses pontos mostravam um padrão: a experiência do parceiro dependia demais de pessoas, e pouco de produto.", en: "Together, these points showed a pattern: the partner experience depended too much on people, and too little on product." },
         },
         {
           num: "05",
-          title: { pt: "Oportunidades identificadas", en: "Opportunities Identified" },
+          title: { pt: "Oportunidades identificadas", en: "Opportunities" },
           body: {
-            pt: ["A partir do discovery, mapeamos quatro frentes de oportunidade para o Portal."],
-            en: ["From the discovery, we mapped four opportunity areas for the Portal."],
+            pt: [
+              "O discovery apontou quatro frentes. Todas tiravam do executivo o peso de ser a única fonte de informação e controle.",
+            ],
+            en: [
+              "The discovery pointed to four areas. All of them took away from executives the burden of being the only source of information and control.",
+            ],
           },
           items: [
-            { title: { pt: "A. Hub de autoaprendizagem", en: "A. Self-Learning Hub" }, desc: { pt: "Um espaço centralizado com apresentações atualizadas, vídeos curtos (\"pílulas de conhecimento\"), resumos de política, regras de elegibilidade, condições comerciais, checklists de documentação e scripts de venda — reduzindo a dependência dos executivos e garantindo informação consistente e atualizada.", en: "A centralized space with updated presentations, short \"knowledge pills\" videos, policy summaries, eligibility rules, commercial conditions, documentation checklists, and sales scripts — reducing dependency on executives and ensuring consistent, up-to-date information." } },
-            { title: { pt: "B. Novo modelo de permissões", en: "B. New Permission Model" }, desc: { pt: "Introdução de papéis distintos para escalar a governança do Portal: Admin da matriz, Admin de filial, Consultor/Agente e Desenvolvedor.", en: "Introducing distinct roles to scale Portal governance: Head Office Admin, Branch Admin, Consultant/Agent, and Developer." } },
-            { title: { pt: "C. Transparência de proposta e status", en: "C. Proposal and Status Transparency" }, desc: { pt: "Visão kanban de todas as etapas, visibilidade detalhada do funil, melhor experiência de upload de documentos e motivos de reprovação com próximos passos.", en: "Kanban view of all stages, detailed funnel visibility, improved document upload experience, and disapproval reasons with next steps." } },
-            { title: { pt: "D. Relatórios e analytics de performance", en: "D. Reporting & Performance Analytics" }, desc: { pt: "Métricas de originação, funil de leads (aprovados, em andamento, recusados), insights de performance de crédito e histórico de comportamento — hoje dependentes de planilhas manuais que o Portal pode centralizar e automatizar.", en: "Origination metrics, lead funnel (approved, in progress, declined), credit performance insights, and historical behavior — today reliant on manual spreadsheets that the Portal can centralize and automate." } },
+            { title: { pt: "A. Hub de autoaprendizagem", en: "A. Self-learning hub" }, desc: { pt: "Um lugar com apresentações atualizadas, vídeos curtos (as \"pílulas de conhecimento\"), resumos de política, regras de elegibilidade, condições comerciais, checklists de documentos e scripts de venda. A informação fica igual para todos, e o parceiro depende menos do executivo.", en: "One place with updated presentations, short videos (\"knowledge pills\"), policy summaries, eligibility rules, commercial conditions, document checklists, and sales scripts. Everyone sees the same information, and partners rely less on executives." } },
+            { title: { pt: "B. Novo modelo de permissões", en: "B. New permission model" }, desc: { pt: "Quatro papéis para organizar a gestão do Portal conforme ele cresce: Admin da matriz, Admin de filial, Consultor/Agente e Desenvolvedor.", en: "Four roles to keep the Portal manageable as it grows: Head Office Admin, Branch Admin, Consultant/Agent, and Developer." } },
+            { title: { pt: "C. Transparência de proposta e status", en: "C. Proposal and status transparency" }, desc: { pt: "Todas as etapas em kanban, detalhe do funil, envio de documentos mais simples e motivos de reprovação com o próximo passo.", en: "Every stage on a kanban board, funnel detail, simpler document upload, and rejection reasons with the next step." } },
+            { title: { pt: "D. Relatórios e performance", en: "D. Reporting and performance" }, desc: { pt: "Originação, funil de leads (aprovados, em andamento, recusados), performance de crédito e histórico de comportamento. Tudo isso dependia de planilhas manuais, e a proposta era centralizar e automatizar no Portal.", en: "Origination, lead funnel (approved, in progress, declined), credit performance, and historical behavior. All of it depended on manual spreadsheets, and the proposal was to centralize and automate it in the Portal." } },
           ],
-          case: { pt: "As quatro frentes compartilhavam o mesmo princípio: tirar do executivo o peso de ser a única fonte de informação e controle.", en: "All four fronts shared the same principle: taking off the executive's shoulders the weight of being the only source of information and control." },
         },
         {
           num: "06",
-          title: { pt: "Resultados alcançados", en: "Results Achieved" },
+          title: { pt: "Resultados", en: "Results" },
           body: {
-            pt: ["As cinco entregas abaixo e a nova dashboard do agente foram lançadas. O novo formulário trouxe o ganho mais direto em conversão."],
-            en: ["All five releases below and the new agent dashboard have launched. The new form brought the most direct conversion gain."],
+            pt: [
+              "Lançamos as cinco entregas abaixo e a nova dashboard do agente. O ganho mais direto veio do formulário, na conversão.",
+            ],
+            en: [
+              "We launched the five releases below and the new agent dashboard. The most direct gain came from the form, in conversion.",
+            ],
           },
           stats: [
-            { v: "+23p.p.", l: { pt: "de conversão no funil de lead (60,8% → 83,8%).", en: "conversion gain in the lead funnel (60.8% → 83.8%)." } },
-            { v: "31 → 19", l: { pt: "campos no formulário — quase metade a menos.", en: "fields in the form — almost half as many." } },
+            { v: "+23 p.p.", l: { pt: "de conversão no funil de lead (60,8% → 83,8%).", en: "in lead funnel conversion (60.8% → 83.8%)." } },
+            { v: "31 → 19", l: { pt: "campos no formulário.", en: "fields in the form." } },
           ],
           items: [
-            { title: { pt: "Novo formulário one-page", en: "New one-page form" }, desc: { pt: "Fluxo simplificado em página única, com redução de campos de 31 para 19, elevou a conversão de 60,8% para 83,8%.", en: "A simplified one-page flow, cutting fields from 31 to 19, raised conversion from 60.8% to 83.8%." } },
-            { title: { pt: "Coleta de dados do cônjuge", en: "Spouse data collection" }, desc: { pt: "Para Home Equity, melhora a qualidade do lead e reduz retrabalho nas etapas de análise de crédito.", en: "For Home Equity, improves lead quality and reduces rework in later credit-analysis stages." } },
-            { title: { pt: "Novo fluxo de envio de documentos", en: "New document submission flow" }, desc: { pt: "Permite que o parceiro anexe todos os documentos do cliente de uma só vez, com tipagem automática que agiliza o processo.", en: "Lets the partner attach all client documents at once, with automatic typing that speeds up the process." } },
-            { title: { pt: "Nova listagem de propostas", en: "New proposal listing" }, desc: { pt: "Mais clareza e autonomia para o parceiro, reduzindo dúvidas recorrentes e retrabalho dos executivos.", en: "More clarity and autonomy for the partner, reducing recurring doubts and executive rework." } },
-            { title: { pt: "Novo detalhamento de proposta", en: "New proposal detail" }, desc: { pt: "Maior previsibilidade da operação, com parceiros entendendo melhor as etapas e requisitos do processo.", en: "Greater operational predictability, with partners better understanding the process stages and requirements." } },
+            { title: { pt: "Formulário em uma página", en: "One-page form" }, desc: { pt: "O fluxo passou a caber em uma única página, com 19 campos em vez de 31. A conversão foi de 60,8% para 83,8%.", en: "The flow now fits on a single page, with 19 fields instead of 31. Conversion went from 60.8% to 83.8%." } },
+            { title: { pt: "Dados do cônjuge", en: "Spouse data" }, desc: { pt: "Em Home Equity, coletar esses dados melhora a qualidade do lead e evita retrabalho na análise de crédito.", en: "In Home Equity, collecting this data improves lead quality and avoids rework in credit analysis." } },
+            { title: { pt: "Envio de documentos", en: "Document submission" }, desc: { pt: "O parceiro anexa todos os documentos do cliente de uma vez, e o sistema identifica o tipo de cada um.", en: "Partners attach all of the client's documents at once, and the system identifies each type." } },
+            { title: { pt: "Listagem de propostas", en: "Proposal listing" }, desc: { pt: "O parceiro acompanha as propostas sozinho, o que reduz dúvidas repetidas e retrabalho dos executivos.", en: "Partners track proposals on their own, which cuts repeated questions and rework for executives." } },
+            { title: { pt: "Detalhe da proposta", en: "Proposal detail" }, desc: { pt: "Mostra em que etapa a proposta está e o que falta para ela avançar.", en: "Shows which stage the proposal is in and what it still needs to move forward." } },
           ],
-          case: { pt: "Cinco entregas, uma mesma direção: tirar do parceiro a dependência de perguntar e dar a ele clareza para agir sozinho.", en: "Five releases, one direction: freeing the partner from having to ask, and giving them clarity to act on their own." },
         },
         {
           num: "07",
-          title: { pt: "UI Kit", en: "UI Kit" },
+          title: { pt: "UI kit", en: "UI kit" },
           body: {
             pt: [
-              "Como parte do projeto, criei um UI kit próprio para o Portal do Parceiro. O conjunto inclui painéis de visualização de dados que facilitam a gestão de performance e a geração de relatórios em cada nível — do parceiro ao time de executivos — além dos níveis de navegação que sustentam essa gestão.",
-              "O projeto foi todo modularizado para que outros designers pudessem integrar facilmente seus produtos ao Portal.",
+              "Criei um UI kit próprio para o Portal do Parceiro. Os componentes são modulares, para que outros designers integrem seus produtos ao Portal com facilidade.",
             ],
             en: [
-              "As part of the project, I created a dedicated UI kit for the Partner Portal. The set includes data-visualization panels that make performance management and reporting easier at every level — from partner to the executive team — along with the navigation levels that support that management.",
-              "The whole project was modularized so other designers could easily integrate their products into the Portal.",
+              "I created a dedicated UI kit for the Partner Portal. Its components are modular, so other designers can easily integrate their products into the Portal.",
             ],
           },
           items: [
-            { title: { pt: "Painéis de dados", en: "Data panels" }, desc: { pt: "Visualizações de performance e relatórios para parceiros e para o time de executivos, em cada nível de gestão.", en: "Performance visualizations and reporting for partners and the executive team, at every management level." } },
-            { title: { pt: "Navegação em níveis", en: "Layered navigation" }, desc: { pt: "Estrutura de navegação que organiza o acesso de acordo com o papel de cada usuário no Portal.", en: "Navigation structure that organizes access according to each user's role in the Portal." } },
-            { title: { pt: "Sistema modular", en: "Modular system" }, desc: { pt: "Componentes reutilizáveis para que outros times de design integrem seus produtos ao Portal com consistência.", en: "Reusable components so other design teams can integrate their products into the Portal consistently." } },
+            { title: { pt: "Painéis de dados", en: "Data panels" }, desc: { pt: "Performance e relatórios para cada nível de gestão, do parceiro ao time de executivos.", en: "Performance and reports for each management level, from partners to the executive team." } },
+            { title: { pt: "Navegação por papel", en: "Navigation by role" }, desc: { pt: "O menu organiza o acesso conforme o papel de cada usuário no Portal.", en: "The menu organizes access according to each user's role in the Portal." } },
+            { title: { pt: "Componentes reutilizáveis", en: "Reusable components" }, desc: { pt: "Outros times de design usam as mesmas peças, e os novos produtos mantêm a linguagem visual do Portal.", en: "Other design teams use the same parts, and new products keep the Portal's visual language." } },
           ],
-          case: { pt: "O UI kit deu ao Portal uma linguagem visual própria e escalável — a base para que cada novo produto do parceiro nascesse consistente.", en: "The UI kit gave the Portal its own scalable visual language — the foundation for every new partner product to launch consistent." },
         },
         { isImage: true, src: UI_KIT_IMGS.fundamentos, zoomable: true, caption: { pt: "Fundamentos do UI kit: cores por função, tipografia e ícones.", en: "UI kit foundations: colors by role, typography, and icons." } },
         { isImage: true, src: UI_KIT_IMGS.componentes, zoomable: true, caption: { pt: "Componentes e estados: campos, seleção, botões, envio de arquivo, tags de status, avisos, notificações e tabela.", en: "Components and states: fields, selection, buttons, file upload, status tags, toasts, notifications, and table." } },
         { isImage: true, src: UI_KIT_IMGS.padroes, zoomable: true, caption: { pt: "Padrões do Portal: navegação por papel, andamento da proposta, card de proposta e painéis de dados.", en: "Portal patterns: navigation by role, proposal progress, proposal card, and data panels." } },
-        { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal do Parceiro em funcionamento.", en: "Prototype of the Partner Portal in action." } },
+        { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal em funcionamento.", en: "The Portal prototype in action." } },
         { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
         { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
         { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, com confirmação do tipo de cada um.", en: "Document submission: all files at once, with confirmation of each document type." } },
@@ -944,54 +956,54 @@ const projects = [
         { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
         {
           num: "08",
-          title: { pt: "Próximos passos", en: "Next Steps" },
+          title: { pt: "Próximos passos", en: "Next steps" },
           body: {
             pt: [
-              "O projeto redefiniu a forma como os parceiros interagem com a Creditas, trazendo clareza, eficiência e um caminho estruturado para o crescimento B2B.",
-              "A partir daqui, a visão de longo prazo é um portal autônomo, educacional, orientado a dados e preparado para o futuro:",
+              "A visão de longo prazo é um Portal que ensina, usa dados e dá autonomia ao parceiro.",
             ],
             en: [
-              "The project redefined how partners interact with Creditas, bringing clarity, efficiency, and a structured path for B2B growth.",
-              "From here, the long-term vision is an autonomous, educational, data-driven portal built for the future:",
+              "The long-term vision is a Portal that teaches, uses data, and gives partners autonomy.",
             ],
           },
           items: [
-            { title: { pt: "01. Onboarding personalizado", en: "01. Personalized onboarding" }, desc: { pt: "Por tipo de parceiro, segmentando conteúdo de apoio e orientações na plataforma.", en: "By partner type, segmenting support content and guidance across the platform." } },
-            { title: { pt: "02. Evolução da dashboard", en: "02. Dashboard evolution" }, desc: { pt: "Ampliar a visão de funil, KPIs e performance, com relatórios mais flexíveis.", en: "Expand the funnel, KPI, and performance views, with more flexible reporting." } },
-            { title: { pt: "03. Autonomia de ponta a ponta", en: "03. End-to-end autonomy" }, desc: { pt: "Maior transparência nas etapas e motivos de negativa.", en: "Greater transparency into stages and reasons for decline." } },
+            { title: { pt: "Onboarding personalizado", en: "Personalized onboarding" }, desc: { pt: "Conteúdo e orientações diferentes para cada tipo de parceiro.", en: "Different content and guidance for each type of partner." } },
+            { title: { pt: "Evolução da dashboard", en: "Dashboard evolution" }, desc: { pt: "Mais visões de funil, KPIs e performance, com relatórios mais flexíveis.", en: "More funnel, KPI, and performance views, with more flexible reports." } },
+            { title: { pt: "Autonomia de ponta a ponta", en: "End-to-end autonomy" }, desc: { pt: "Mais clareza sobre as etapas e os motivos de negativa.", en: "More clarity on the stages and the reasons for rejection." } },
           ],
-          case: { pt: "Do onboarding ao dashboard, a meta é a mesma: um parceiro cada vez mais autônomo.", en: "From onboarding to dashboard, the goal stays the same: an increasingly autonomous partner." },
         },
         {
           num: "09",
           title: { pt: "Impacto", en: "Impact" },
           body: {
             pt: [
-              "Com todas as entregas lançadas, o projeto gerou um entendimento unificado das necessidades dos parceiros entre as equipes, um roadmap de melhorias de curto, médio e longo prazo, e aumento na conversão de leads a partir de ajustes orientados por dados.",
-              "Também reduziu a dependência operacional dos executivos e aproximou o Portal de uma experiência mais escalável, consistente e educativa para o parceiro.",
+              "O discovery deu aos times uma visão comum do que o parceiro precisa e um roadmap de curto, médio e longo prazo. Com as entregas no ar, os ajustes guiados por dados aumentaram a conversão de leads.",
+              "Os parceiros passaram a depender menos dos executivos na operação, e o Portal ficou mais consistente e didático, com uma base mais fácil de escalar.",
             ],
             en: [
-              "With every release launched, the project created a unified understanding of partner needs across teams, a roadmap of short-, mid-, and long-term improvements, and increased lead conversion through data-informed adjustments.",
-              "It has also reduced operational dependency on executives and moved toward a more scalable, consistent, and educational partner experience.",
+              "The discovery gave teams a shared view of what partners need and a short-, mid-, and long-term roadmap. With the releases live, data-informed changes increased lead conversion.",
+              "Partners came to rely less on executives for daily operations, and the Portal became more consistent and educational, with a base that is easier to scale.",
             ],
           },
         },
         {
           num: "10",
-          title: { pt: "Meu papel", en: "My Role" },
+          title: { pt: "Meu papel", en: "My role" },
           body: {
-            pt: ["Conduzi esse discovery de ponta a ponta:"],
-            en: ["I led this discovery end to end:"],
+            pt: [
+              "Conduzi o discovery de ponta a ponta e desenhei a nova experiência do Portal.",
+            ],
+            en: [
+              "I led the discovery end to end and designed the new Portal experience.",
+            ],
           },
           items: [
-            { title: { pt: "Liderança do discovery", en: "Discovery leadership" }, desc: { pt: "Liderei todo o processo de discovery, do planejamento da pesquisa à síntese.", en: "Led the entire discovery process, from research planning to synthesis." } },
-            { title: { pt: "Pesquisa", en: "Research" }, desc: { pt: "Conduzi a análise de dados, entrevistas com stakeholders, pesquisas e mapeamento de jornada.", en: "Conducted analytics review, stakeholder interviews, surveys, and journey mapping." } },
-            { title: { pt: "Oportunidades e requisitos", en: "Opportunities & requirements" }, desc: { pt: "Defini as oportunidades e os requisitos para a nova experiência do Portal.", en: "Defined opportunities and requirements for the new Portal experience." } },
-            { title: { pt: "Fluxos e arquitetura", en: "Flows & architecture" }, desc: { pt: "Desenhei os fluxos, modelos de interação e a arquitetura da informação.", en: "Designed improved flows, interaction models, and the information architecture." } },
-            { title: { pt: "Colaboração multidisciplinar", en: "Cross-team collaboration" }, desc: { pt: "Colaborei com os times de Produto, Vendas, Performance e Gestão de Parceiros.", en: "Collaborated with Product, Sales, Performance, and Partner Management teams." } },
-            { title: { pt: "Priorização", en: "Prioritization" }, desc: { pt: "Priorizei funcionalidades para desenvolvimento com base no impacto no negócio e nas necessidades do parceiro.", en: "Prioritized features for development based on business impact and partner needs." } },
+            { title: { pt: "Discovery", en: "Discovery" }, desc: { pt: "Planejei a pesquisa, conduzi o processo e fiz a síntese.", en: "I planned the research, ran the process, and did the synthesis." } },
+            { title: { pt: "Pesquisa", en: "Research" }, desc: { pt: "Análise de dados, entrevistas com stakeholders, pesquisa com parceiros e mapeamento da jornada.", en: "Data analysis, stakeholder interviews, a partner survey, and journey mapping." } },
+            { title: { pt: "Oportunidades e requisitos", en: "Opportunities and requirements" }, desc: { pt: "Defini o que a nova experiência do Portal precisava resolver.", en: "I defined what the new Portal experience needed to solve." } },
+            { title: { pt: "Fluxos e arquitetura", en: "Flows and architecture" }, desc: { pt: "Desenhei os fluxos, os modelos de interação e a arquitetura da informação.", en: "I designed the flows, interaction models, and information architecture." } },
+            { title: { pt: "Trabalho com outros times", en: "Working with other teams" }, desc: { pt: "Trabalhei com Produto, Vendas, Performance e Gestão de Parceiros.", en: "I worked with Product, Sales, Performance, and Partner Management." } },
+            { title: { pt: "Priorização", en: "Prioritization" }, desc: { pt: "Priorizei o que ia primeiro para desenvolvimento, pelo impacto no negócio e pela necessidade do parceiro.", en: "I prioritized what went to development first, based on business impact and partner needs." } },
           ],
-          case: { pt: "Do discovery ao roadmap, conduzi o processo de ponta a ponta — da escuta à priorização.", en: "From discovery to roadmap, I led the process end to end — from listening to prioritization." },
         },
       ],
     },
@@ -1709,7 +1721,7 @@ function csSection(s) {
           )
           .join("")}
       </div>
-      <p class="text-[16px] text-[var(--muted)] italic">${s.signal[lang]}</p>`;
+      ${s.signal ? `<p class="text-[16px] text-[var(--muted)] italic">${s.signal[lang]}</p>` : ""}`;
   }
 
   if (s.stats) {
@@ -1740,7 +1752,7 @@ function csSection(s) {
           )
           .join("")}
       </div>
-      <p class="font-mono text-[16px] bg-[var(--tint)] rounded-lg p-3">${s.case[lang]}</p>`;
+      ${s.case ? `<p class="font-mono text-[16px] bg-[var(--tint)] rounded-lg p-3">${s.case[lang]}</p>` : ""}`;
   }
 
   if (s.table) {
