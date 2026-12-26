@@ -205,19 +205,19 @@
 
 <!-- ZOOM LIGHTBOX — fullscreen pan/zoom viewer for high-definition images -->
 <div id="zoomLightbox" class="fixed inset-0 z-[300] hidden bg-black/95 items-center justify-center">
-  <button id="zoomLightboxClose" class="fixed top-5 right-5 md:top-6 md:right-6 z-20 inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors">
+  <button id="zoomLightboxClose" class="fixed top-5 right-5 md:top-6 md:right-6 z-20 inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/70 hover:bg-black border border-white/30 text-white transition-colors">
     <i data-lucide="x" class="w-5 h-5"></i>
   </button>
   <div class="relative w-full h-full" data-canvas-viewer>
     <div class="absolute inset-0 cursor-grab" data-canvas-stage style="touch-action:none;">
-      <img id="zoomLightboxImg" src="" alt="" class="absolute top-0 left-0 select-none pointer-events-none" draggable="false" data-canvas-img style="transform-origin:0 0;" />
+      <img id="zoomLightboxImg" src="" alt="" class="absolute top-0 left-0 select-none pointer-events-none" draggable="false" data-canvas-img style="max-width:none;height:auto;transform-origin:0 0;" />
     </div>
     <div class="absolute bottom-5 right-5 md:bottom-6 md:right-6 flex gap-2 z-20">
-      <button type="button" data-canvas-zoom-out class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-[18px] leading-none">−</button>
-      <button type="button" data-canvas-zoom-reset class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+      <button type="button" data-canvas-zoom-out class="w-9 h-9 rounded-full bg-black/70 hover:bg-black border border-white/30 text-white flex items-center justify-center text-[18px] leading-none">−</button>
+      <button type="button" data-canvas-zoom-reset class="w-9 h-9 rounded-full bg-black/70 hover:bg-black border border-white/30 text-white flex items-center justify-center">
         <i data-lucide="maximize" class="w-4 h-4"></i>
       </button>
-      <button type="button" data-canvas-zoom-in class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-[18px] leading-none">+</button>
+      <button type="button" data-canvas-zoom-in class="w-9 h-9 rounded-full bg-black/70 hover:bg-black border border-white/30 text-white flex items-center justify-center text-[18px] leading-none">+</button>
     </div>
   </div>
 </div>

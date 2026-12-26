@@ -167,7 +167,9 @@ const HOMEPAGE_DEMO_VIDEO = "homepage-demo.mp4";
 const PARTNER_JOURNEY_IMG = "img-14.jpg";
 CASE_IMAGES.push(PARTNER_JOURNEY_IMG);
 const PORTAL_DEMO_VIDEO = "portal-demo.mp4";
-const SCREENS_IMG = "img-15.webp";
+const PORTAL_SCREENS = {
+  criacao: "portal-criacao.jpg", acompanhamento: "portal-acompanhamento.jpg", documentos: "portal-documentos.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
+};
 const NAVSAUDE_COVER_IMAGE = "img-16.jpg";
 const NAVSAUDE_THUMB = "img-17.jpg";
 const NAVSAUDE_VACCOV_IMG = "img-18.jpg";
@@ -176,13 +178,13 @@ const NAVSAUDE_BENCHMATRIX_IMG = "img-19.jpg";
 CASE_IMAGES.push(NAVSAUDE_BENCHMATRIX_IMG);
 const NAVSAUDE_MVP_SCREENS_IMG = "img-20.webp";
 CASE_IMAGES.push(NAVSAUDE_MVP_SCREENS_IMG);
-CASE_IMAGES.push(SCREENS_IMG);
+CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
 const PARTNER2_COVER_IMAGE = "img-21.jpg";
 const PARTNER2_THUMB = "img-22.jpg";
 const PARTNER_DASHBOARD_IMG = "img-23.webp";
 CASE_IMAGES.push(PARTNER_DASHBOARD_IMG);
-const UI_KIT_IMG = "img-24.webp";
-CASE_IMAGES.push(UI_KIT_IMG);
+const UI_KIT_IMGS = { fundamentos: "portal-ds-fundamentos.jpg", componentes: "portal-ds-componentes.jpg", padroes: "portal-ds-padroes.jpg" };
+CASE_IMAGES.push(...Object.values(UI_KIT_IMGS));
 const AURELIA_IMGS = ["img-34.jpg", "img-35.jpg", "img-36.jpg", "img-37.jpg", "img-38.jpg", "img-39.jpg", "img-40.jpg"];
 const AURELIA_PROTOS = [
   "https://claude.ai/artifact/Rx9vG6ALmkCjXjfSBjMypv",
@@ -932,9 +934,15 @@ const projects = [
           ],
           case: { pt: "O UI kit deu ao Portal uma linguagem visual própria e escalável — a base para que cada novo produto do parceiro nascesse consistente.", en: "The UI kit gave the Portal its own scalable visual language — the foundation for every new partner product to launch consistent." },
         },
-        { isImage: true, src: UI_KIT_IMG, centered: true, width: 1920, caption: { pt: "Componentes do UI kit: níveis de permissão e navegação, notificações e painéis de visualização de dados.", en: "UI kit components: permission and navigation levels, notifications, and data-visualization panels." } },
+        { isImage: true, src: UI_KIT_IMGS.fundamentos, zoomable: true, caption: { pt: "Fundamentos do UI kit: cores por função, tipografia e ícones.", en: "UI kit foundations: colors by role, typography, and icons." } },
+        { isImage: true, src: UI_KIT_IMGS.componentes, zoomable: true, caption: { pt: "Componentes e estados: campos, seleção, botões, envio de arquivo, tags de status, avisos, notificações e tabela.", en: "Components and states: fields, selection, buttons, file upload, status tags, toasts, notifications, and table." } },
+        { isImage: true, src: UI_KIT_IMGS.padroes, zoomable: true, caption: { pt: "Padrões do Portal: navegação por papel, andamento da proposta, card de proposta e painéis de dados.", en: "Portal patterns: navigation by role, proposal progress, proposal card, and data panels." } },
         { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal do Parceiro em funcionamento.", en: "Prototype of the Partner Portal in action." } },
-        { isImage: true, src: SCREENS_IMG, zoomable: true, caption: { pt: "Telas do fluxo de propostas — do envio de documentos à listagem e ao detalhamento. Clique para dar zoom em alta definição.", en: "Proposal flow screens — from document submission to the listing and detail views. Click to zoom in high definition." } },
+        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
+        { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
+        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, com confirmação do tipo de cada um.", en: "Document submission: all files at once, with confirmation of each document type." } },
+        { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
+        { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
         {
           num: "08",
           title: { pt: "Próximos passos", en: "Next Steps" },
@@ -2025,11 +2033,12 @@ function fitCanvasViewer(viewer) {
   const img = viewer.querySelector("[data-canvas-img]");
   if (!img || !img.naturalWidth || !img.naturalHeight) return;
   const rect = viewer.getBoundingClientRect();
+  // opens with the whole image visible; zoom goes in from there
   const coverScale = Math.max(rect.width / img.naturalWidth, rect.height / img.naturalHeight);
-  const scale = coverScale * 1.5;
+  const scale = Math.min(rect.width / img.naturalWidth, rect.height / img.naturalHeight);
   const x = (rect.width - img.naturalWidth * scale) / 2;
   const y = (rect.height - img.naturalHeight * scale) / 2;
-  viewer._canvasState = { scale, x, y, minScale: coverScale, maxScale: coverScale * 6 };
+  viewer._canvasState = { scale, x, y, minScale: scale, maxScale: coverScale * 6 };
   applyCanvasTransform(viewer);
 }
 
