@@ -129,7 +129,7 @@ const dict = {
   },
 };
 
-const TUTOR_COVER_IMAGE = "tutor-capa.jpg";
+const TUTOR_COVER_IMAGE = "tutor-capa-3d.jpg";
 
 const IMG1 = "tutor-antes.jpg";
 const IMG2 = "tutor-onboarding.jpg";
@@ -177,7 +177,7 @@ const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
+  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-3d-mobile.jpg", coverPos: "50% 12%", thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
     cs: {
@@ -1861,7 +1861,10 @@ function renderProjectCover(p, index) {
   if (p.coverImage) {
     return `
       <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
-        <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" />
+        <picture>
+          ${p.coverImageMobile ? `<source media="(max-aspect-ratio: 1/1)" srcset="${p.coverImageMobile}" />` : ""}
+          <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" ${p.coverPos ? `style="object-position:${p.coverPos}"` : ""} />
+        </picture>
       </div>
     `;
   }
