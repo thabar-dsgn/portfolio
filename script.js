@@ -147,18 +147,18 @@ const dict = {
   },
 };
 
-const TUTOR_COVER_IMAGE = "img-01.jpg";
+const TUTOR_COVER_IMAGE = "tutor-capa.jpg";
 
 const IMG1 = "tutor-antes.jpg";
-const IMG2 = "img-03.webp";
+const IMG2 = "tutor-onboarding.jpg";
 const IMG3 = "img-04.webp";
-const IMG4 = "img-05.jpg";
+const IMG4 = "tutor-proativo.jpg";
 const IMG5 = "img-06.jpg";
-const IMG6 = "img-07.jpg";
-const IMG7 = "img-08.jpg";
+const IMG6 = "tutor-config-antiga.jpg";
+const IMG7 = "tutor-comportamento.jpg";
 const IMG8 = "img-09.jpg";
 const CASE_IMAGES = [IMG1, IMG2, IMG3, IMG4, IMG5, IMG6, IMG7, IMG8];
-const TUTOR_THUMB = "img-10.jpg";
+const TUTOR_THUMB = "tutor-thumb.jpg";
 const HOMEPAGE_COVER_IMAGE = "img-11.jpg";
 const HOMEPAGE_THUMB = "img-12.jpg";
 const HOMEPAGE_HEATMAP_IMG = "img-13.png";
@@ -179,8 +179,8 @@ CASE_IMAGES.push(NAVSAUDE_BENCHMATRIX_IMG);
 const NAVSAUDE_SCREENS = { vacinas: "nav-tela-vacinas.jpg", unidade: "nav-tela-unidade.jpg", confirmacao: "nav-tela-confirmacao.jpg" };
 CASE_IMAGES.push(...Object.values(NAVSAUDE_SCREENS));
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
-const PARTNER2_COVER_IMAGE = "img-21.jpg";
-const PARTNER2_THUMB = "img-22.jpg";
+const PARTNER2_COVER_IMAGE = "portal-miniatura.jpg";
+const PARTNER2_THUMB = "portal-miniatura.jpg";
 const PORTAL_DASHBOARD_VIDEO = "portal-capa.mp4";
 const PORTAL_DASHBOARD_POSTER = "portal-capa.jpg";
 const UI_KIT_IMGS = { fundamentos: "portal-ds-fundamentos.jpg", componentes: "portal-ds-componentes.jpg", padroes: "portal-ds-padroes.jpg" };
@@ -203,112 +203,121 @@ const projects = [
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
     cs: {
-      eyebrow: { pt: "Case de Product Design · Hotmart Club · Q2 2026", en: "Product Design Case · Hotmart Club · Q2 2026" },
+      eyebrow: { pt: "Case de Product Design · Hotmart Club · 2026", en: "Product Design Case · Hotmart Club · 2026" },
       title: { pt: "Tutor IA", en: "Tutor AI" },
       subtitle: { pt: "De chatbot de dúvidas a concierge do aluno.", en: "From a Q&A chatbot to the student's concierge." },
       meta: [
         { l: { pt: "Papel", en: "Role" }, v: { pt: "Staff Product Designer", en: "Staff Product Designer" } },
-        { l: { pt: "Duração", en: "Timeline" }, v: { pt: "Janeiro → Junho 2026 (Q2)", en: "January → June 2026 (Q2)" } },
+        { l: { pt: "Duração", en: "Timeline" }, v: { pt: "Janeiro a junho de 2026", en: "January to June 2026" } },
         { l: { pt: "Escopo", en: "Scope" }, v: { pt: "Experiência do aluno (buyer) e experiência de configuração do creator", en: "Student (buyer) experience and creator configuration experience" } },
-        { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "Web — experiência de curso do Hotmart Club", en: "Web — Hotmart Club's course experience" } },
+        { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "Web, na experiência de curso do Hotmart Club", en: "Web, in Hotmart Club's course experience" } },
       ],
       sections: [
         {
           num: "01",
-          title: { pt: "O que é o Tutor, e onde eu entro", en: "What the Tutor is, and where I came in" },
+          title: { pt: "O que é o Tutor e onde eu entro", en: "What the Tutor is and where I came in" },
           body: {
             pt: [
-              "O Tutor é o guia com IA do Hotmart Club — acompanha o aluno 24h por dia e adapta as trilhas de conhecimento ao objetivo de cada pessoa, dentro da experiência de curso.",
-              "Entrei no time no início do trimestre (Q2 2026) para diagnosticar o motivo real por trás de um número de engajamento baixo. Esse diagnóstico acabou guiando o resto do trimestre, com uma virada de tese pelo caminho.",
-              "Meu escopo cobriu os dois lados do mesmo produto: a experiência do aluno durante o uso e a experiência de configuração do creator. Conduzi a pesquisa (sessões moderated e unmoderated via Maze), defini a tese de design, desenhei as intervenções e acompanhei os resultados junto a dados e produto.",
+              "O Tutor é o guia com IA do Hotmart Club. Fica disponível 24 horas dentro da experiência de curso e adapta as trilhas de conhecimento ao objetivo de cada aluno.",
+              "Entrei no time para descobrir o motivo de um engajamento baixo. A primeira leitura era que a feature não engajava. Na pesquisa, vi que os alunos se perdiam na jornada antes de perceber o valor do produto, e esse diagnóstico guiou o resto do trabalho.",
+              "Cuidei dos dois lados do produto: a experiência do aluno durante o uso e a de configuração, feita pelo creator. Conduzi a pesquisa (sessões moderadas e não moderadas no Maze), defini a tese de design, desenhei as intervenções e acompanhei os resultados com dados e produto.",
             ],
             en: [
-              "The Tutor is Hotmart Club's AI guide — it follows the student around the clock and adapts learning tracks to each person's goal, inside the course experience.",
-              "I joined the team at the start of the quarter (Q2 2026) to diagnose the real reason behind a low engagement number. That diagnosis ended up guiding the rest of the quarter, with a shift in thesis along the way.",
-              "My scope covered both sides of the same product: the student's experience while using it, and the creator's setup experience. I ran the research (moderated and unmoderated sessions via Maze), defined the design thesis, designed the interventions, and tracked results together with data and product.",
+              "The Tutor is Hotmart Club's AI guide. It is available 24 hours a day inside the course experience and adapts learning tracks to each student's goal.",
+              "I joined the team to find out why engagement was low. The first read was that the feature wasn't engaging. In the research, I saw that students were getting lost in the journey before they noticed the product's value, and that diagnosis guided the rest of the work.",
+              "I took care of both sides of the product: the student's experience while using it and the setup experience for creators. I ran the research (moderated and unmoderated sessions on Maze), defined the design thesis, designed the interventions, and tracked results with data and product.",
             ],
           },
-          quote: {
-            pt: "\"A primeira leitura seria 'a feature não engaja'. A pesquisa mostrou outra coisa: o baixo engajamento era sintoma de desorientação na jornada do aluno — não de falta de valor do produto.\"",
-            en: "\"The first read would be 'the feature isn't engaging.' Research showed something else: low engagement was a symptom of disorientation in the student journey — not a lack of product value.\"",
-          },
-          cite: { pt: "— Diagnóstico da pesquisa, Q2 2026", en: "— Research diagnosis, Q2 2026" },
         },
-        { isImage: true, src: IMG1, caption: { pt: "Fluxo do tutor IA como era: Ferramenta reativa que responde dúvidas sobre um curso específico.", en: "How the Tutor AI flow used to be: a reactive tool that answers questions about a specific course." } },
+        { isImage: true, src: IMG1, caption: { pt: "Como era o fluxo do Tutor: uma ferramenta reativa, que respondia dúvidas sobre um curso específico.", en: "How the Tutor flow used to be: a reactive tool that answered questions about a specific course." } },
         {
           num: "02",
-          title: { pt: "O experimento que redefiniu a agenda", en: "The experiment that redefined the agenda" },
+          title: { pt: "O experimento que mudou as prioridades", en: "The experiment that changed our priorities" },
           body: {
-            pt: ["Em março de 2026, testamos se uma jornada guiada — onboarding, anamnese e recomendação — aumentaria a recorrência e o engajamento com o Tutor. ~517 mil usuários por grupo, 5 dias, análise ITT."],
-            en: ["In March 2026, we tested whether a guided journey — onboarding, intake and recommendation — would increase recurrence and engagement with the Tutor. ~517k users per group, 5 days, ITT analysis."],
+            pt: [
+              "Em março de 2026, testamos se uma jornada guiada, com onboarding, anamnese e recomendação, aumentaria a recorrência e o engajamento com o Tutor. Foram cerca de 517 mil usuários por grupo durante 5 dias, com análise ITT.",
+            ],
+            en: [
+              "In March 2026, we tested whether a guided journey, with onboarding, intake, and recommendation, would increase recurrence and engagement with the Tutor. The test had about 517k users per group over 5 days, with ITT analysis.",
+            ],
           },
           findings: [
-            { title: { pt: "A jornada ativa, mas não retém", en: "The journey activates, but doesn't retain" }, desc: { pt: "Engajamento orgânico subiu 4,6 p.p. entre novos usuários, mas a recorrência em D1/D3/D7 ficou perto de ~0 p.p.", en: "Organic engagement rose 4.6 p.p. among new users, but D1/D3/D7 recurrence stayed near ~0 p.p." }, verdict: { pt: "Ativação ≠ retenção", en: "Activation ≠ retention" } },
-            { title: { pt: "O gargalo está antes da experiência", en: "The bottleneck sits before the experience" }, desc: { pt: "87,3% dos alunos aptos nunca clicaram na jornada — a maior perda acontece antes de qualquer tela ser vista.", en: "87.3% of eligible students never clicked into the journey — the biggest loss happens before any screen is seen." }, verdict: { pt: "87,3% nunca clicam", en: "87.3% never click" } },
-            { title: { pt: "O sinal mais forte foi o efeito creator", en: "The strongest signal was the creator effect" }, desc: { pt: "Quando o creator divulgava o Tutor, o engajamento chegava a 4x — o problema é distribuição, não qualidade.", en: "When the creator promoted the Tutor, engagement reached 4x — the problem is distribution, not quality." }, verdict: { pt: "4x com o creator", en: "4x with the creator" } },
+            { title: { pt: "A jornada ativa, mas não retém", en: "The journey activates but doesn't retain" }, desc: { pt: "O engajamento orgânico subiu 4,6 p.p. entre novos usuários, mas a recorrência em D1, D3 e D7 ficou perto de 0 p.p.", en: "Organic engagement rose 4.6 p.p. among new users, but D1, D3, and D7 recurrence stayed near 0 p.p." }, verdict: { pt: "+4,6 p.p. de engajamento", en: "+4.6 p.p. engagement" } },
+            { title: { pt: "O gargalo vem antes da experiência", en: "The bottleneck comes before the experience" }, desc: { pt: "A maior perda acontecia antes de o aluno ver qualquer tela: 87,3% dos alunos aptos nunca clicaram na jornada.", en: "The biggest loss happened before students saw any screen: 87.3% of eligible students never clicked into the journey." }, verdict: { pt: "87,3% nunca clicam", en: "87.3% never click" } },
+            { title: { pt: "O sinal mais forte veio do creator", en: "The strongest signal came from the creator" }, desc: { pt: "Quando o creator divulgava o Tutor, o engajamento chegava a 4x. Isso apontava para um problema de distribuição.", en: "When the creator promoted the Tutor, engagement reached 4x. That pointed to a distribution problem." }, verdict: { pt: "4x com o creator", en: "4x with the creator" } },
           ],
-          signal: { pt: "Essas três leituras redirecionaram o foco: de otimizar a experiência dentro do Tutor para resolver o convite até ela — e confirmaram que o creator é o canal mais forte que temos.", en: "These three readings redirected the focus: from optimizing the experience inside the Tutor to solving the invitation to it — and confirmed the creator is our strongest channel." },
+          signal: { pt: "Com esses resultados, paramos de otimizar a experiência dentro do Tutor e fomos resolver o convite até ela, com o creator como principal canal.", en: "With these results, we stopped optimizing the experience inside the Tutor and went to fix the invitation to it, with the creator as the main channel." },
         },
-        { isImage: true, src: IMG2, caption: { pt: "Tutor IA após a entrega de Onboarding e Anamnese", en: "Tutor AI after the Onboarding and Intake delivery" } },
+        { isImage: true, src: IMG2, caption: { pt: "O Tutor depois da entrega do onboarding e da anamnese.", en: "The Tutor after the onboarding and intake release." } },
         {
           num: "03",
-          title: { pt: "Uma decisão difícil: aceitar cair para crescer", en: "A hard call: accepting a drop to grow" },
+          title: { pt: "A decisão de deixar a abertura cair", en: "The decision to let the open rate drop" },
           body: {
-            pt: ["Entre janeiro e abril, apostamos em fricção intencional no onboarding e na anamnese do Tutor. Isso derrubou a taxa de abertura de propósito — a pergunta era se o time toparia ver esse número descer antes de ver o resultado real."],
-            en: ["Between January and April, we bet on intentional friction in onboarding and intake. That intentionally tanked the open rate — the question was whether the team would accept watching that number fall before seeing the real result."],
+            pt: [
+              "Entre janeiro e abril, colocamos fricção de propósito no onboarding e na anamnese do Tutor, sabendo que a taxa de abertura ia cair. O time precisou aceitar ver esse número descer antes de o resultado aparecer.",
+            ],
+            en: [
+              "Between January and April, we added friction on purpose to the Tutor's onboarding and intake, knowing the open rate would fall. The team had to accept watching that number go down before the result showed up.",
+            ],
           },
           stats: [
-            { v: "+118%", l: { pt: "de qualificação no engajamento (conversão sobre abertura)", en: "in engagement qualification (conversion over open rate)" } },
-            { v: "5,0 → 5,2", l: { pt: "perguntas por aluno — maior profundidade de uso", en: "questions per student — deeper usage" } },
-            { v: "69,5%", l: { pt: "dos usuários voltam a usar o Tutor após o primeiro contato", en: "of users come back to the Tutor after first contact" } },
-            { v: "28,2 → 15,6%", l: { pt: "taxa de abertura — queda intencional de curiosos", en: "open rate — an intentional drop in the curious" } },
+            { v: "+118%", l: { pt: "de qualificação no engajamento (conversão sobre abertura).", en: "in engagement qualification (conversion over open rate)." } },
+            { v: { pt: "5,0 → 5,2", en: "5.0 → 5.2" }, l: { pt: "perguntas por aluno.", en: "questions per student." } },
+            { v: { pt: "69,5%", en: "69.5%" }, l: { pt: "dos usuários voltam a usar o Tutor depois do primeiro contato.", en: "of users come back to the Tutor after first contact." } },
+            { v: { pt: "28,2 → 15,6%", en: "28.2 → 15.6%" }, l: { pt: "de taxa de abertura, a queda que já esperávamos.", en: "open rate, the drop we expected." } },
           ],
         },
         {
           num: "04",
-          title: { pt: "Três intervenções, uma lógica só", en: "Three interventions, one logic" },
+          title: { pt: "As intervenções para aluno e creator", en: "The interventions for students and creators" },
           body: {
-            pt: ["Do lado do aluno, cada intervenção resolve uma das três causas diagnosticadas. Do lado do creator, a entrega dá controle pedagógico e visibilidade — pré-requisito estrutural para o resultado do aluno acontecer."],
-            en: ["On the student side, each intervention solves one of the three diagnosed causes. On the creator side, the delivery gives pedagogical control and visibility — a structural prerequisite for any result on the student side."],
+            pt: [
+              "Para o aluno, cada uma das três intervenções responde a uma causa do diagnóstico. Para o creator, a entrega dá controle pedagógico e visibilidade, porque o resultado do aluno depende de ele confiar no Tutor.",
+            ],
+            en: [
+              "For students, each of the three interventions answers one cause from the diagnosis. For creators, the delivery gives pedagogical control and visibility, because student results depend on creators trusting the Tutor.",
+            ],
           },
           items: [
-            { title: { pt: "Tour guiado", en: "Guided tour" }, desc: { pt: "Substitui a tela de marketing estática por tooltips contextuais direto sobre o player.", en: "Replaces the static marketing screen with contextual tooltips right on the player." } },
-            { title: { pt: "FAB (botão flutuante)", en: "FAB (Floating Action Button)" }, desc: { pt: "Substitui o item estático da navbar por um elemento flutuante, mais difícil de ignorar.", en: "Replaces the static navbar item with a floating element, harder to ignore." } },
-            { title: { pt: "Nudges contextuais", en: "Contextual nudges" }, desc: { pt: "O Tutor se expande sozinho conforme o estado do aluno — ao pausar o vídeo, por exemplo.", en: "The Tutor expands on its own based on the student's state — e.g. when they pause the video." } },
-            { title: { pt: "Batizar o Tutor", en: "Naming the Tutor" }, desc: { pt: "O creator batiza a IA e define o seu papel dentro do curso.", en: "The creator names the AI and defines its role within the course." } },
-            { title: { pt: "Controle sobre o material", en: "Full control over the material" }, desc: { pt: "Regras que impedem o Tutor de antecipar conteúdo de módulos futuros.", en: "Rules that stop the Tutor from revealing content from future modules." } },
-            { title: { pt: "Dashboards de comportamento", en: "Behavior dashboards" }, desc: { pt: "Mostram ao creator onde os alunos travam, para agir sobre isso.", en: "Show creators exactly where students get stuck, so they can act on it." } },
+            { title: { pt: "Tour guiado", en: "Guided tour" }, desc: { pt: "Substitui a tela de marketing estática por tooltips contextuais sobre o player.", en: "Replaces the static marketing screen with contextual tooltips on the player." } },
+            { title: { pt: "FAB (botão flutuante)", en: "FAB (floating action button)" }, desc: { pt: "Substitui o item estático da navbar por um elemento flutuante, mais difícil de ignorar.", en: "Replaces the static navbar item with a floating element that is harder to ignore." } },
+            { title: { pt: "Nudges contextuais", en: "Contextual nudges" }, desc: { pt: "O Tutor se expande sozinho conforme o momento do aluno, por exemplo quando ele pausa o vídeo.", en: "The Tutor expands on its own based on what the student is doing, for example when they pause the video." } },
+            { title: { pt: "Nome para o Tutor", en: "A name for the Tutor" }, desc: { pt: "O creator batiza a IA e define o papel dela no curso.", en: "The creator names the AI and defines its role in the course." } },
+            { title: { pt: "Controle sobre o material", en: "Control over the material" }, desc: { pt: "Regras impedem o Tutor de antecipar conteúdo de módulos futuros.", en: "Rules stop the Tutor from revealing content from future modules." } },
+            { title: { pt: "Dashboards de comportamento", en: "Behavior dashboards" }, desc: { pt: "Mostram ao creator onde os alunos travam, para ele agir.", en: "Show creators where students get stuck, so they can act on it." } },
           ],
-          case: { pt: "Case real: a creator Dúnnia batizou sua IA de \"Tutor Lip\" e alcançou 54% de engajamento — mais de 6x a meta oficial do trimestre.", en: "Real case: creator Dúnnia named her AI \"Tutor Lip\" and hit 54% engagement — more than 6x the quarter's official target." },
+          case: { pt: "A creator Dúnnia batizou sua IA de \"Tutor Lip\" e chegou a 54% de engajamento, mais de 6x a meta oficial do trimestre.", en: "Creator Dúnnia named her AI \"Tutor Lip\" and reached 54% engagement, more than 6x the quarter's official target." },
         },
-        { isGallery: true, images: [IMG3, IMG4, IMG5], caption: { pt: "Tutor proativo: presente em todo o Hotmart Club (não somente dentro de um curso), guiando a experiência de acordo com o momento do aluno.", en: "Proactive Tutor: present across the entire Hotmart Club (not just inside a course), guiding the experience according to the student's moment." } },
+        { isGallery: true, images: [IMG3, IMG4, IMG5], caption: { pt: "Tutor proativo, presente em todo o Hotmart Club e não só dentro de um curso. Ele aparece de acordo com o momento do aluno.", en: "Proactive Tutor, present across all of Hotmart Club and not only inside a course. It shows up according to what the student is doing." } },
         {
           num: "05",
-          title: { pt: "Jan → Abr 2026: menos volume, mais valor", en: "Jan → Apr 2026: less volume, more value" },
+          title: { pt: "Resultados de janeiro a abril de 2026", en: "Results from January to April 2026" },
           body: {
-            pt: ["O ganho não foi só de número — foi de qualidade de sinal. Menos volume raso, mais uso que de fato ajuda o aluno."],
-            en: ["The gain wasn't just in the numbers — it was in signal quality. Less shallow volume, more use that genuinely helps students."],
+            pt: [
+              "Menos alunos abriram o Tutor, e uma parte maior de quem abriu usou de verdade: a conversão passou de 12,7% para 27,7%.",
+            ],
+            en: [
+              "Fewer students opened the Tutor, and a larger share of those who did put it to use: conversion went from 12.7% to 27.7%.",
+            ],
           },
           table: {
             head: { pt: ["Métrica", "Jan 2026", "Abr 2026"], en: ["Metric", "Jan 2026", "Apr 2026"] },
             rows: [
-              [{ pt: "Taxa de abertura", en: "Open rate" }, "28,2%", "15,6%"],
-              [{ pt: "Conversão (engaj. / abertura)", en: "Conversion (engagement / open)" }, "12,7%", "27,7%"],
-              [{ pt: "Perguntas por aluno", en: "Questions per student" }, "5,0", "5,2"],
-              [{ pt: "Usuários recorrentes (LTV)", en: "Returning users (LTV)" }, "—", "69,5%"],
+              [{ pt: "Taxa de abertura", en: "Open rate" }, { pt: "28,2%", en: "28.2%" }, { pt: "15,6%", en: "15.6%" }],
+              [{ pt: "Conversão (engajamento / abertura)", en: "Conversion (engagement / open)" }, { pt: "12,7%", en: "12.7%" }, { pt: "27,7%", en: "27.7%" }],
+              [{ pt: "Perguntas por aluno", en: "Questions per student" }, { pt: "5,0", en: "5.0" }, { pt: "5,2", en: "5.2" }],
+              [{ pt: "Usuários recorrentes (LTV)", en: "Returning users (LTV)" }, { pt: "n/d", en: "n/a" }, { pt: "69,5%", en: "69.5%" }],
             ],
           },
           learnings: [
-            { title: { pt: "Volume e qualidade contam histórias diferentes", en: "Volume and quality tell different stories" }, desc: { pt: "É preciso escolher qual métrica guia a decisão antes de agir.", en: "You need to choose which metric guides the decision before acting." } },
-            { title: { pt: "A voz de quem convida pesa mais que a interface", en: "The voice of whoever invites matters more than the interface" }, desc: { pt: "Endosso do creator não é bônus, é pré-requisito estrutural.", en: "Creator endorsement isn't a bonus, it's a structural prerequisite." } },
-            { title: { pt: "O problema estava no convite, não na experiência", en: "The problem was the invitation, not the experience" }, desc: { pt: "87,3% dos alunos aptos nunca clicaram na jornada guiada.", en: "87.3% of eligible students never clicked into the guided journey." } },
-            { title: { pt: "Ativação não é retenção", en: "Activation isn't retention" }, desc: { pt: "Dá pra fazer alguém experimentar o Tutor e mesmo assim não voltar.", en: "You can get someone to try the Tutor and still not have them come back." } },
-            { title: { pt: "Não bastava o aluno sentir valor — o creator precisava ver valor", en: "It wasn't enough for the student to feel value — the creator needed to see it" }, desc: { pt: "O endosso não se compra com resultado: o creator só recomenda o que confia. Por isso redesenhamos toda a experiência de configuração do Tutor, dando ao creator controle total sobre a ferramenta — da identidade da IA às regras do que ela pode e não pode dizer.", en: "Endorsement isn't bought with results: creators only recommend what they trust. So we redesigned the entire Tutor setup experience, giving creators full control over the tool — from the AI's identity to the rules of what it can and can't say." } },
+            { title: { pt: "Volume e qualidade contam histórias diferentes", en: "Volume and quality tell different stories" }, desc: { pt: "Aprendi a combinar com o time qual métrica guia a decisão antes de agir.", en: "I learned to agree with the team on which metric guides the decision before acting." } },
+            { title: { pt: "Quem convida pesa mais que a interface", en: "Who invites matters more than the interface" }, desc: { pt: "Sem o endosso do creator, pouca gente chega ao Tutor.", en: "Without the creator's endorsement, few people reach the Tutor." } },
+            { title: { pt: "Experimentar não garante que a pessoa volte", en: "Trying it doesn't mean coming back" }, desc: { pt: "A jornada guiada fez mais gente testar o Tutor, mas a recorrência quase não mudou.", en: "The guided journey got more people to try the Tutor, but recurrence barely changed." } },
+            { title: { pt: "O creator também precisava ver valor", en: "Creators needed to see value too" }, desc: { pt: "O creator só recomenda aquilo em que confia. Por isso redesenhamos toda a configuração do Tutor, com controle sobre a ferramenta: da identidade da IA às regras do que ela pode ou não dizer.", en: "Creators only recommend what they trust. So we redesigned the whole Tutor setup, with control over the tool: from the AI's identity to the rules on what it can and can't say." } },
           ],
           closing: {
-            headline: { pt: "O produto funciona. Ninguém entra.", en: "The product works. Nobody comes in." },
-            quote: { pt: "\"O Tutor não é um simples campo de busca. Ele é o fim da solidão do aluno.\"", en: "\"The Tutor isn't just a search box. It's the end of the student's loneliness.\"" },
-            text: { pt: "Nosso design transformou o consumo passivo de vídeo em uma jornada de aprendizagem guiada e ativa — para quem aprende, e para quem ensina.", en: "Our design turned passive video consumption into a guided, active learning journey — for those who learn, and those who teach." },
+            headline: { pt: "O que mudou no produto", en: "What changed in the product" },
+            text: { pt: "O Tutor deixou de esperar a pergunta do aluno e passou a acompanhar a jornada dele no Hotmart Club. O creator ganhou controle sobre o que a IA diz no curso.", en: "The Tutor stopped waiting for the student's question and started following their journey across Hotmart Club. Creators gained control over what the AI says in their course." },
           },
         },
         { isSlider: true, images: [IMG6, IMG7, IMG8] },
@@ -664,32 +673,32 @@ const projects = [
   },
   { id: "homepage-creditas", file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
     title: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
-    desc: { pt: "Redesenho da homepage da Creditas para equilibrar conversão e construção de marca.", en: "Redesigning the Creditas homepage to balance conversion and brand-building." },
+    desc: { pt: "Redesign da homepage da Creditas para converter mais e construir marca na mesma página.", en: "Redesign of the Creditas homepage to convert more and build the brand on the same page." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
     service: { pt: "Design de produto", en: "Product design" },
     solution: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
     cs: {
       eyebrow: { pt: "Case de Product Design · Creditas · 2024", en: "Product Design Case · Creditas · 2024" },
       title: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
-      subtitle: { pt: "Redesenhando a homepage da Creditas para equilibrar conversão e construção de marca.", en: "Redesigning the Creditas homepage to balance conversion and brand-building." },
+      subtitle: { pt: "Uma homepage que converte e constrói marca ao mesmo tempo.", en: "A homepage that converts and builds the brand at the same time." },
       meta: [
         { l: { pt: "Papel", en: "Role" }, v: { pt: "Staff Product Designer", en: "Staff Product Designer" } },
-        { l: { pt: "Duração", en: "Timeline" }, v: { pt: "Abril → Dezembro 2024", en: "April → December 2024" } },
+        { l: { pt: "Duração", en: "Timeline" }, v: { pt: "Abril a dezembro de 2024", en: "April to December 2024" } },
         { l: { pt: "Escopo", en: "Scope" }, v: { pt: "Redesign da homepage, do discovery à entrega", en: "Homepage redesign, from discovery to delivery" } },
         { l: { pt: "Colaboração", en: "Collaboration" }, v: { pt: "Marketing, engenharia e unidades de negócio", en: "Marketing, engineering, and business units" } },
       ],
       sections: [
         {
           num: "01",
-          title: { pt: "O problema", en: "Problem statement" },
+          title: { pt: "O problema", en: "The problem" },
           body: {
             pt: [
-              "A homepage da Creditas é a principal vitrine da empresa para o mercado — o primeiro ponto de contato em que os usuários descobrem nossa proposta de valor.",
-              "Entre 2023 e 2024, a Creditas fez parceria com a agência criativa Rebu em uma iniciativa de rebranding que foi além de atualizações visuais. Esse redesign foi uma oportunidade de repensar como a homepage contribui para a percepção de marca, a confiança dos clientes e a performance do negócio.",
+              "A homepage é a principal vitrine da Creditas e o primeiro lugar onde as pessoas descobrem o que a empresa oferece.",
+              "Entre 2023 e 2024, a Creditas fez um rebranding com a agência Rebu. Aproveitamos o projeto para repensar como a homepage contribui para a percepção da marca, a confiança dos clientes e o resultado do negócio.",
             ],
             en: [
-              "The Creditas homepage is the company's main showcase to the market — the first touchpoint where users discover our value proposition.",
-              "Between 2023 and 2024, Creditas partnered with the creative agency Rebu in a rebranding initiative that went beyond visual updates. This redesign was an opportunity to rethink how the homepage contributes to brand perception, customer trust, and business performance.",
+              "The homepage is Creditas' main showcase and the first place where people find out what the company offers.",
+              "Between 2023 and 2024, Creditas went through a rebranding with the agency Rebu. We used the project to rethink how the homepage contributes to brand perception, customer trust, and business results.",
             ],
           },
         },
@@ -697,41 +706,48 @@ const projects = [
           num: "02",
           title: { pt: "Meu papel e processo", en: "My role and process" },
           body: {
-            pt: ["Como Staff Product Designer, liderei o redesign do discovery à entrega, em colaboração com times de marketing, engenharia e unidades de negócio."],
-            en: ["As Staff Product Designer, I led the redesign from discovery to delivery, collaborating with marketing, engineering, and business unit teams."],
+            pt: [
+              "Como Staff Product Designer, liderei o redesign do discovery à entrega. Trabalhei com marketing, engenharia e unidades de negócio em todas as etapas.",
+            ],
+            en: [
+              "As Staff Product Designer, I led the redesign from discovery to delivery. I worked with marketing, engineering, and business units at every stage.",
+            ],
           },
           items: [
-            { title: { pt: "Discovery & Research", en: "Discovery & Research" }, desc: { pt: "Análise de dados, entrevistas com usuários e benchmarking.", en: "Data analysis, user interviews, and benchmarking." } },
-            { title: { pt: "Definição", en: "Definition" }, desc: { pt: "Identificação de pontos de dor e redefinição da arquitetura.", en: "Identifying pain points and redefining architecture." } },
+            { title: { pt: "Discovery e pesquisa", en: "Discovery and research" }, desc: { pt: "Análise de dados, entrevistas com usuários e benchmarking.", en: "Data analysis, user interviews, and benchmarking." } },
+            { title: { pt: "Definição", en: "Definition" }, desc: { pt: "Identifiquei os pontos de dor e redefini a arquitetura.", en: "I identified pain points and redefined the architecture." } },
             { title: { pt: "Design", en: "Design" }, desc: { pt: "Prototipação, validação e testes A/B.", en: "Prototyping, validation, and A/B testing." } },
-            { title: { pt: "Entrega", en: "Delivery" }, desc: { pt: "Lançamento e comparação das métricas antes e depois.", en: "Launch and before-and-after metrics comparison." } },
+            { title: { pt: "Entrega", en: "Delivery" }, desc: { pt: "Lançamento e comparação das métricas de antes e depois.", en: "Launch and comparison of before and after metrics." } },
           ],
-          case: { pt: "Colaboração constante com marketing, engenharia e áreas de negócio foi a base de cada etapa do processo.", en: "Ongoing collaboration with marketing, engineering, and business teams underpinned every stage of the process." },
         },
         {
           num: "03",
-          title: { pt: "Descoberta e insights — pesquisa quantitativa", en: "Discovery & Insights — Quantitative Research" },
-          body: {
-            pt: ["Analisamos dados de heatmaps de abril de 2024 e do Google Analytics para entender os padrões de interação. Principal descoberta: os usuários gastavam mais tempo tentando localizar informações relevantes do que explorando o conteúdo de marca."],
-            en: ["We analyzed data from April 2024 heatmaps and Google Analytics to understand interaction patterns. Key finding: users were spending more time trying to locate relevant information than exploring brand content."],
-          },
-          stats: [
-            { v: "9.1K", l: { pt: "sessões desktop concentradas em \"Login\" e simulações de empréstimo.", en: "desktop sessions focused mainly on \"Log in\" and loan simulations." } },
-            { v: "13.2K", l: { pt: "sessões mobile concentradas no menu de navegação.", en: "mobile sessions concentrated around the navigation menu." } },
-          ],
-        },
-        { isImage: true, src: HOMEPAGE_HEATMAP_IMG, centered: true, width: 768, caption: { pt: "Heatmap da homepage da Creditas antes do redesign — abril de 2024.", en: "Creditas homepage heatmap before the redesign — April 2024." } },
-        {
-          num: "04",
-          title: { pt: "Benchmarking e arquitetura de conteúdo", en: "Competitive Benchmarking & Content Architecture" },
+          title: { pt: "O que os dados mostraram", en: "What the data showed" },
           body: {
             pt: [
-              "Mapeamos concorrentes diretos e indiretos dos setores financeiro e fintech. A maioria já havia evoluído para páginas orientadas a storytelling, combinando clareza de produto com engajamento emocional.",
-              "Essa análise, somada a uma revisão do conteúdo e da arquitetura da homepage, evidenciou nossa oportunidade: reposicionar a homepage como canal de conversão e, ao mesmo tempo, ponto de construção de marca.",
+              "Analisamos heatmaps de abril de 2024 e dados do Google Analytics para entender como as pessoas usavam a página. Elas gastavam mais tempo tentando achar informação relevante do que explorando o conteúdo da marca.",
             ],
             en: [
-              "We mapped direct and indirect competitors across the financial and fintech sectors. Most competitors had already evolved toward storytelling-driven pages, combining product clarity with emotional engagement.",
-              "This analysis, combined with a review of the homepage's content and architecture, highlighted our opportunity: to reposition the homepage as both a conversion channel and a brand-building touchpoint.",
+              "We analyzed heatmaps from April 2024 and Google Analytics data to understand how people used the page. They spent more time trying to find relevant information than exploring brand content.",
+            ],
+          },
+          stats: [
+            { v: { pt: "9,1 mil", en: "9.1K" }, l: { pt: "sessões no desktop, concentradas em \"Login\" e simulações de empréstimo.", en: "desktop sessions, concentrated on \"Log in\" and loan simulations." } },
+            { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "sessões no mobile, concentradas no menu de navegação.", en: "mobile sessions, concentrated on the navigation menu." } },
+          ],
+        },
+        { isImage: true, src: HOMEPAGE_HEATMAP_IMG, centered: true, width: 768, caption: { pt: "Heatmap da homepage da Creditas antes do redesign, em abril de 2024.", en: "Creditas homepage heatmap before the redesign, April 2024." } },
+        {
+          num: "04",
+          title: { pt: "Benchmarking e arquitetura de conteúdo", en: "Benchmarking and content architecture" },
+          body: {
+            pt: [
+              "Mapeamos concorrentes diretos e indiretos do setor financeiro e de fintechs. A maioria já usava páginas com storytelling, que explicavam o produto com clareza e criavam conexão emocional.",
+              "Cruzamos isso com uma revisão do conteúdo e da arquitetura da nossa homepage. A oportunidade era fazer a página converter e construir marca ao mesmo tempo.",
+            ],
+            en: [
+              "We mapped direct and indirect competitors in finance and fintech. Most of them already used storytelling pages that explained the product clearly and created an emotional connection.",
+              "We cross-checked this with a review of our homepage's content and architecture. The opportunity was to make the page convert and build the brand at the same time.",
             ],
           },
         },
@@ -739,57 +755,69 @@ const projects = [
           num: "05",
           title: { pt: "Design", en: "Design" },
           body: {
-            pt: ["A nova homepage dá vida à identidade rebrandizada da Creditas por meio de:"],
-            en: ["The new homepage brings Creditas' rebranded identity to life through:"],
+            pt: [
+              "A nova homepage leva a identidade do rebranding para a página em quatro frentes.",
+            ],
+            en: [
+              "The new homepage brings the rebranded identity to the page in four areas.",
+            ],
           },
           items: [
-            { title: { pt: "Hero dinâmico", en: "Dynamic hero visuals" }, desc: { pt: "Visuais de hero dinâmicos que refletem histórias reais de clientes.", en: "Reflecting real customer stories." } },
-            { title: { pt: "Micro-interações", en: "Micro-animations" }, desc: { pt: "Micro-animações e transições suaves que reforçam a personalidade da marca.", en: "Smooth transitions that reinforce brand personality." } },
-            { title: { pt: "Cards de produto", en: "Curated product cards" }, desc: { pt: "Integrados a conteúdo educativo e histórias de parceiros.", en: "Integrated with educational content and partner stories." } },
-            { title: { pt: "Layouts responsivos", en: "Responsive layouts" }, desc: { pt: "Garantindo consistência entre dispositivos.", en: "Ensuring consistency across devices." } },
+            { title: { pt: "Hero dinâmico", en: "Dynamic hero" }, desc: { pt: "Imagens que mudam e mostram histórias reais de clientes.", en: "Changing visuals that show real customer stories." } },
+            { title: { pt: "Microinterações", en: "Microinteractions" }, desc: { pt: "Animações curtas e transições suaves, com a personalidade da marca.", en: "Short animations and smooth transitions, with the brand's personality." } },
+            { title: { pt: "Cards de produto", en: "Product cards" }, desc: { pt: "Aparecem junto de conteúdo educativo e histórias de parceiros.", en: "They appear next to educational content and partner stories." } },
+            { title: { pt: "Layout responsivo", en: "Responsive layout" }, desc: { pt: "A experiência é consistente entre dispositivos.", en: "The experience is consistent across devices." } },
           ],
-          case: { pt: "Visualmente, o design consolida a Creditas como uma marca moderna, humana e inovadora — equilibrando performance e conexão emocional.", en: "Visually, the design consolidates Creditas as a modern, human, and innovative brand — balancing performance and emotional connection." },
         },
-        { isVideo: true, src: HOMEPAGE_DEMO_VIDEO, caption: { pt: "Demonstração da nova homepage em funcionamento.", en: "Walkthrough of the new homepage in action." } },
+        { isVideo: true, src: HOMEPAGE_DEMO_VIDEO, caption: { pt: "A nova homepage em funcionamento.", en: "The new homepage in action." } },
         {
           num: "06",
-          title: { pt: "Resultados-chave", en: "Key results" },
+          title: { pt: "Resultados", en: "Results" },
           body: {
-            pt: ["Embora o tempo na página tenha diminuído, os usuários localizaram o conteúdo-chave de forma mais eficiente — um sinal de melhoria na navegação e na relevância do conteúdo."],
-            en: ["Although time on page decreased, users located key content more efficiently — a sign of improved navigation and content relevance."],
+            pt: [
+              "As páginas de produto que recebem visitas da homepage ganharam engajamento, e as conversões que começam nela cresceram.",
+            ],
+            en: [
+              "The product pages that get visits from the homepage gained engagement, and conversions that start there grew.",
+            ],
           },
           stats: [
-            { v: "+45%", l: { pt: "aumento no engajamento com a LP de Auto.", en: "increase in engagement with the Auto LP." } },
-            { v: "+111%", l: { pt: "aumento no engajamento com a LP de Home Equity.", en: "increase in engagement with the Home Equity LP." } },
-            { v: "+14.5%", l: { pt: "crescimento nas conversões originadas pela homepage.", en: "growth in homepage-driven conversions." } },
+            { v: "+45%", l: { pt: "de engajamento com a landing page de Auto.", en: "engagement with the Auto landing page." } },
+            { v: "+111%", l: { pt: "de engajamento com a landing page de Home Equity.", en: "engagement with the Home Equity landing page." } },
+            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "de conversões originadas pela homepage.", en: "homepage-driven conversions." } },
           ],
         },
         {
           num: "07",
-          title: { pt: "Métricas antes e depois", en: "Before & after metrics" },
+          title: { pt: "Métricas de antes e depois", en: "Before and after metrics" },
           body: {
-            pt: ["Acompanhamos a performance da homepage em dois períodos comparáveis — antes e depois do lançamento — combinando analytics quantitativo com a pesquisa qualitativa do discovery."],
-            en: ["We tracked homepage performance across two comparable periods — before and after launch — combining quantitative analytics with the qualitative research from discovery."],
+            pt: [
+              "Comparamos dois períodos equivalentes, antes e depois do lançamento, e cruzamos os números com a pesquisa qualitativa do discovery.",
+              "Os cliques subiram 37%, enquanto o tempo na página caiu um pouco e a taxa de rejeição aumentou 3,8 p.p. Nossa leitura foi que as pessoas passaram a achar o que procuravam mais rápido.",
+            ],
+            en: [
+              "We compared two equivalent periods, before and after launch, and cross-checked the numbers with the qualitative research from discovery.",
+              "Click-throughs rose 37%, while time on page fell slightly and the bounce rate went up 3.8 p.p. Our reading was that people started finding what they needed faster.",
+            ],
           },
           table: {
             head: { pt: ["Métrica", "Antes", "Depois"], en: ["Metric", "Before", "After"] },
             rows: [
-              [{ pt: "Sessões totais", en: "Total sessions" }, "4.8K", "5.2K (+8%)"],
+              [{ pt: "Sessões totais", en: "Total sessions" }, { pt: "4,8 mil", en: "4.8K" }, { pt: "5,2 mil (+8%)", en: "5.2K (+8%)" }],
               [{ pt: "Cliques (click-throughs)", en: "Click-throughs" }, "453", "623 (+37%)"],
               [{ pt: "Tempo médio na página", en: "Avg. time on page" }, "1:00", "0:57 (-5%)"],
-              [{ pt: "Taxa de rejeição", en: "Bounce rate" }, "58,5%", "62,3% (↑ usuários encontram info. mais rápido)"],
-              [{ pt: "Usuários recorrentes", en: "Returning users" }, "33,9%", "40,5% (+6,6 p.p.)"],
+              [{ pt: "Taxa de rejeição", en: "Bounce rate" }, { pt: "58,5%", en: "58.5%" }, { pt: "62,3% (+3,8 p.p.)", en: "62.3% (+3.8 p.p.)" }],
+              [{ pt: "Usuários recorrentes", en: "Returning users" }, { pt: "33,9%", en: "33.9%" }, { pt: "40,5% (+6,6 p.p.)", en: "40.5% (+6.6 p.p.)" }],
             ],
           },
           learnings: [
-            { title: { pt: "Design é a ponte entre negócio e experiência.", en: "Design is the bridge between business and experience." }, desc: { pt: "Alinhar necessidades de negócio com a experiência do usuário foi a base de todas as decisões do projeto.", en: "Aligning business needs with user experience was the foundation of every decision in the project." } },
-            { title: { pt: "Marca não é só visual — é sobre como o usuário percebe valor.", en: "Brand isn't just visual — it's about how users perceive value." }, desc: { pt: "Repensar a marca significou repensar como o valor é comunicado, não apenas a estética.", en: "Rethinking the brand meant rethinking how value is communicated, not just the aesthetics." } },
-            { title: { pt: "Alinhamento entre áreas é essencial para decisões estratégicas.", en: "Cross-team alignment is essential for strategic decisions." }, desc: { pt: "O maior desafio foi alinhar as expectativas de múltiplas unidades de negócio e stakeholders de marketing.", en: "The greatest challenge was aligning the expectations of multiple business units and marketing stakeholders." } },
+            { title: { pt: "Negócio e experiência na mesma decisão", en: "Business and experience in the same decision" }, desc: { pt: "Em cada decisão do projeto, coloquei lado a lado a necessidade do negócio e a experiência de quem usa.", en: "In every project decision, I weighed the business need and the user's experience side by side." } },
+            { title: { pt: "Marca também é como a pessoa percebe valor", en: "Brand is also how people perceive value" }, desc: { pt: "Repensar a marca nos fez rever como a página comunica valor, além do visual.", en: "Rethinking the brand made us review how the page communicates value, beyond the visuals." } },
+            { title: { pt: "Alinhar as áreas foi o maior desafio", en: "Aligning teams was the biggest challenge" }, desc: { pt: "Várias unidades de negócio e o marketing tinham expectativas diferentes para a mesma página.", en: "Several business units and marketing had different expectations for the same page." } },
           ],
           closing: {
-            headline: { pt: "Uma presença digital redefinida", en: "A redefined digital presence" },
-            quote: { pt: "Apesar das restrições de tempo, o redesign foi entregue no prazo e reforçou o posicionamento da Creditas como uma fintech humana e orientada a dados.", en: "Despite time constraints, the redesign was delivered on schedule and reinforced Creditas' positioning as a human-centered, data-driven fintech brand." },
-            text: { pt: "A homepage redesenhada redefiniu com sucesso a presença digital da Creditas — melhorando usabilidade, engajamento e a percepção de inovação, mantendo-se fiel ao propósito da marca: empoderar pessoas a alcançar seus objetivos por meio de soluções de crédito mais inteligentes.", en: "The redesigned homepage successfully redefined Creditas' digital presence — improving usability, engagement, and perception of innovation, while staying true to the brand's purpose: empowering people to achieve their goals through smarter credit solutions." },
+            headline: { pt: "Entrega no prazo", en: "Delivered on schedule" },
+            text: { pt: "Mesmo com pouco tempo, entregamos o redesign no prazo. A homepage passou a mostrar a nova identidade da Creditas, e as conversões que começam nela cresceram 14,5%.", en: "Even with little time, we delivered the redesign on schedule. The homepage now shows Creditas' new identity, and conversions that start there grew 14.5%." },
           },
         },
       ],
@@ -1818,8 +1846,8 @@ function csSection(s) {
             (r) => `
           <div class="grid grid-cols-3 border-t border-[var(--hairline)]">
             <div class="p-2">${r[0][lang]}</div>
-            <div class="p-2 font-mono">${r[1]}</div>
-            <div class="p-2 font-mono text-[var(--accent)]">${r[2]}</div>
+            <div class="p-2 font-mono">${typeof r[1] === "object" ? r[1][lang] : r[1]}</div>
+            <div class="p-2 font-mono text-[var(--accent)]">${typeof r[2] === "object" ? r[2][lang] : r[2]}</div>
           </div>`
           )
           .join("")}
@@ -1837,7 +1865,7 @@ function csSection(s) {
       </div>
       <div class="bg-[var(--ink)] text-white rounded-2xl p-8">
         <p class="font-mono text-[24px] font-semibold mb-2">${s.closing.headline[lang]}</p>
-        <p class="italic text-[16px] text-white/70 mb-2">${s.closing.quote[lang]}</p>
+        ${s.closing.quote ? `<p class="italic text-[16px] text-white/70 mb-2">${s.closing.quote[lang]}</p>` : ""}
         <p class="text-[16px] text-white/60">${s.closing.text[lang]}</p>
       </div>`;
   }
