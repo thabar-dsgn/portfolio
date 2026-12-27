@@ -852,19 +852,17 @@ const projects = [
           body: {
             pt: [
               "Fiz o mapeamento da jornada (journey mapping) em todo o ciclo de vida do parceiro, procurando onde faltava informação, onde a operação travava e quais dúvidas se repetiam. Ouvi três públicos, e todos apontaram a mesma causa: o suporte era fragmentado e dependia de pessoas.",
+              "No Amplitude, vi queda nas simulações e na criação de leads de Home Equity, dois passos críticos para a receita.",
             ],
             en: [
               "I mapped the journey across the full partner lifecycle, looking for missing information, operational bottlenecks, and recurring questions. I listened to three groups, and all of them pointed to the same cause: support was fragmented and depended on people.",
+              "In Amplitude, I saw a drop in Home Equity simulations and lead creation, two revenue-critical steps.",
             ],
           },
           findings: [
             { title: { pt: "Executivos", en: "Executives" }, desc: { pt: "Falaram de materiais desatualizados, regras de elegibilidade confusas e da dificuldade de saber se o parceiro tinha entendido.", en: "They mentioned outdated materials, confusing eligibility rules, and how hard it was to know whether partners had understood." }, verdict: { pt: "5 entrevistados", en: "5 interviewed" } },
             { title: { pt: "Hunters", en: "Hunters" }, desc: { pt: "Pediram apresentações atualizadas, materiais fáceis de usar e mais clareza sobre o status das propostas.", en: "They asked for updated presentations, easy-to-use materials, and more clarity on proposal status." }, verdict: { pt: "3 entrevistados", en: "3 interviewed" } },
             { title: { pt: "Pesquisa com parceiros", en: "Partner survey" }, desc: { pt: "Mediu o que os parceiros sabiam, a qualidade do onboarding e as dúvidas mais comuns sobre Auto e Home Equity.", en: "It measured what partners knew, the quality of onboarding, and the most common questions about Auto and Home Equity." }, verdict: { pt: "90 respondentes", en: "90 respondents" } },
-          ],
-          stats: [
-            { v: "-32%", l: { pt: "em simulações de Home Equity, um fluxo crítico para a receita.", en: "in Home Equity simulations, a revenue-critical flow." } },
-            { v: "-83%", l: { pt: "na criação de leads de Home Equity (dados do Amplitude).", en: "in Home Equity lead creation (Amplitude data)." } },
           ],
         },
         { isImage: true, src: PARTNER_JOURNEY_IMG, centered: true, width: 1920, caption: { pt: "Jornada do parceiro em Home Equity, do primeiro contato comercial ao atendimento recorrente.", en: "The partner journey in Home Equity, from first commercial contact to ongoing support." } },
@@ -923,7 +921,7 @@ const projects = [
           items: [
             { title: { pt: "Formulário em uma página", en: "One-page form" }, desc: { pt: "O fluxo passou a caber em uma única página, com 19 campos em vez de 31. A conversão foi de 60,8% para 83,8%.", en: "The flow now fits on a single page, with 19 fields instead of 31. Conversion went from 60.8% to 83.8%." } },
             { title: { pt: "Dados do cônjuge", en: "Spouse data" }, desc: { pt: "Em Home Equity, coletar esses dados melhora a qualidade do lead e evita retrabalho na análise de crédito.", en: "In Home Equity, collecting this data improves lead quality and avoids rework in credit analysis." } },
-            { title: { pt: "Envio de documentos", en: "Document submission" }, desc: { pt: "O parceiro anexa todos os documentos do cliente de uma vez, e o sistema identifica o tipo de cada um.", en: "Partners attach all of the client's documents at once, and the system identifies each type." } },
+            { title: { pt: "Envio de documentos", en: "Document submission" }, desc: { pt: "O parceiro anexa todos os documentos do cliente de uma vez e escolhe o tipo de cada um.", en: "Partners attach all of the client's documents at once and choose the type of each one." } },
             { title: { pt: "Listagem de propostas", en: "Proposal listing" }, desc: { pt: "O parceiro acompanha as propostas sozinho, o que reduz dúvidas repetidas e retrabalho dos executivos.", en: "Partners track proposals on their own, which cuts repeated questions and rework for executives." } },
             { title: { pt: "Detalhe da proposta", en: "Proposal detail" }, desc: { pt: "Mostra em que etapa a proposta está e o que falta para ela avançar.", en: "Shows which stage the proposal is in and what it still needs to move forward." } },
           ],
@@ -951,7 +949,7 @@ const projects = [
         { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal em funcionamento.", en: "The Portal prototype in action." } },
         { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
         { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
-        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, com confirmação do tipo de cada um.", en: "Document submission: all files at once, with confirmation of each document type." } },
+        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
         { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
         { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
         {
@@ -1200,10 +1198,10 @@ const projects = [
           title: { pt: "Meu papel", en: "My role" },
           body: {
             pt: [
-              "Fui Staff Product Designer do Nav Saúde desde a concepção do produto até o pós-lançamento. Atuei na pesquisa, na definição do MVP e no desenho do fluxo de agendamento.",
+              "Fui Staff Product Designer do Nav Saúde desde a concepção do produto até o pós-lançamento. Atuei na pesquisa, na definição do MVP e no desenho do fluxo de agendamento, ao lado de UX Research, PM e Tech Lead.",
             ],
             en: [
-              "I was the Staff Product Designer on Nav Saúde from the product's conception through post-launch. I worked on the research, the MVP definition, and the design of the scheduling flow.",
+              "I was the Staff Product Designer on Nav Saúde from the product's conception through post-launch. I worked on the research, the MVP definition, and the design of the scheduling flow, alongside UX Research, a PM, and a Tech Lead.",
             ],
           },
         },
