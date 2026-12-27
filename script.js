@@ -151,7 +151,7 @@ CASE_IMAGES.push(PARTNER_JOURNEY_IMG);
 const PORTAL_DEMO_VIDEO = "portal-demo.mp4";
 const PORTAL_SCREENS = {
   estados: "portal-estados.jpg",
-  criacao: "portal-criacao-v2.jpg", acompanhamento: "portal-acompanhamento-v2.jpg", documentos: "portal-documentos-v2.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
+  acompanhamento: "portal-acompanhamento-v2.jpg", documentos: "portal-documentos-v2.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
 };
 const NAVSAUDE_COVER_IMAGE = "nav-capa.jpg";
 const NAVSAUDE_THUMB = "nav-capa-thumb.jpg";
@@ -551,7 +551,7 @@ const projects = [
           body: { pt: [], en: [] },
           decisions: [
             { title: { pt: "Priorizar o formulário e o acompanhamento da proposta", en: "Prioritize the form and proposal tracking" }, why: { pt: "O discovery apontou quatro frentes: autoaprendizagem, permissões, transparência da proposta e relatórios. Priorizei pelo impacto no negócio e pela necessidade do parceiro.", en: "The discovery pointed to four areas: self-learning, permissions, proposal transparency, and reports. I prioritized by business impact and partner needs." }, cost: { pt: "A nova dashboard e a listagem ficaram como estudo, e o onboarding personalizado, para os próximos passos.", en: "The new dashboard and the listing stayed as a study, and personalized onboarding was left for the next steps." } },
-            { title: { pt: "Um formulário de uma página, com 19 campos em vez de 31", en: "A one-page form, with 19 fields instead of 31" }, why: { pt: "Criar um lead era um passo crítico, com abandono alto. Com os especialistas de produto e o back-end, identifiquei os campos que não eram necessários naquele momento para rodar a aprovação.", en: "Creating a lead was a critical step, with high drop-off. With the product specialists and back-end developers, I identified the fields that weren't needed at that point to run the approval." }, cost: { pt: "Em Home Equity, pedimos também os dados do cônjuge: eles melhoram o lead e evitam retrabalho na análise de crédito.", en: "In Home Equity, we also ask for spouse data: it improves the lead and avoids rework in credit analysis." } },
+            { title: { pt: "Um formulário de uma página, com 19 campos em vez de 31", en: "A one-page form, with 19 fields instead of 31" }, why: { pt: "Criar um lead era um passo crítico, com abandono alto. Com os especialistas de produto e o back-end, identifiquei os campos que não eram necessários naquele momento para rodar a aprovação.", en: "Creating a lead was a critical step, with high drop-off. With the product specialists and back-end developers, I identified the fields that weren't needed at that point to run the approval." }, cost: { pt: "Os dados do cônjuge, que antes o executivo tratava manualmente, entraram no formulário de Home Equity: eles melhoram o lead e evitam retrabalho na análise de crédito.", en: "Spouse data, which executives used to handle manually, became part of the Home Equity form: it improves the lead and avoids rework in credit analysis." } },
             { title: { pt: "Um UI kit modular para o Portal", en: "A modular UI kit for the Portal" }, why: { pt: "Para que outros designers pudessem integrar seus produtos ao Portal com as mesmas peças e a mesma linguagem visual.", en: "So other designers could integrate their products into the Portal with the same parts and the same visual language." } },
           ],
         },
@@ -560,7 +560,7 @@ const projects = [
           title: { pt: "O que foi ao ar", en: "What shipped" },
           body: { pt: ["Lançamos a melhoria do formulário, com os dados do cônjuge em Home Equity, o envio de documentos e o acompanhamento da proposta."], en: ["We launched the improved form, with spouse data for Home Equity, document submission, and proposal tracking."] },
         },
-        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
+        { isImage: true, src: { pt: "portal-antes-depois-pt.jpg", en: "portal-antes-depois-en.jpg" }, zoomable: true, caption: { pt: "Criação de proposta em Home Equity. Antes, três etapas, e os dados do cônjuge passavam pelo executivo. Depois, uma página só, com o cônjuge incluído, e a escolha do tipo de análise de crédito.", en: "Creating a Home Equity proposal. Before: three steps, with spouse data handled by the executive. After: a single page that includes the spouse, plus the choice of credit analysis type." } },
         { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
         { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
         {
@@ -1124,6 +1124,7 @@ function csSection(s) {
   }
 
   if (s.isImage) {
+    if (s.src && typeof s.src === "object") s = { ...s, src: s.src[lang] }; // imagem com texto por idioma
     if (s.src) {
       const idx = CASE_IMAGES.indexOf(s.src);
       const zoomAttrs = s.zoomable ? `data-zoom-src="${s.src}"` : `data-lightbox-idx="${idx}"`;
