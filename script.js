@@ -129,7 +129,7 @@ const dict = {
   },
 };
 
-const TUTOR_COVER_IMAGE = "tutor-capa-3d.jpg";
+const TUTOR_COVER_IMAGE = "tutor-capa-mao.jpg";
 
 const IMG1 = "tutor-antes.jpg";
 const IMG2 = "tutor-onboarding.jpg";
@@ -177,7 +177,7 @@ const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-3d-mobile.jpg", coverPos: "50% 12%", thumb: TUTOR_THUMB,
+  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mao-mobile.jpg", homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
     cs: {
@@ -1276,7 +1276,7 @@ function renderProjectsGrid() {
       const c = foldPalette[i % foldPalette.length];
       const n = String(i + 1).padStart(2, "0");
       const img1 = p.thumb || p.coverImage;
-      const img2 = p.coverImage || p.thumb;
+      const img2 = p.homeImage || p.coverImage || p.thumb;
       return `
       <li data-reveal style="--rd:${((i % 2) * 0.08).toFixed(2)}s">
         <button class="fold" data-project-tile="${p.id}" aria-label="${p.title[lang]} — ${co(p)}, ${p.year}" style="--fback:${c.back}; --ffront:${c.front}; --fink:${c.ink}">
