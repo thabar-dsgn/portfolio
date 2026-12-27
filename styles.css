@@ -252,3 +252,4 @@ html::-webkit-scrollbar-thumb, html *::-webkit-scrollbar-thumb { background-colo
 .decisions p { margin: 0 0 6px; font-size: 16px; line-height: 1.55; color: var(--muted); }
 .decisions p b { font-weight: 600; color: var(--ink); }
 @media (max-width: 640px) { .role { grid-template-columns: 1fr; gap: 24px; padding: 20px; } .decisions li { grid-template-columns: 32px 1fr; } }
+@media (max-width: 640px) { video[src^="tutor-pausa"] { width: 100% !important; aspect-ratio: 3/4; object-fit: cover; } }

@@ -231,6 +231,7 @@ const projects = [
           ],
           case: { pt: "A creator Dúnnia batizou sua IA de \"Tutor Lip\" e chegou a 54% de engajamento, mais de 6x a meta oficial do trimestre.", en: "Creator Dúnnia named her AI \"Tutor Lip\" and reached 54% engagement, more than 6x the quarter's official target." },
         },
+        { isVideo: true, src: "tutor-pausa.mp4", poster: "tutor-pausa-capa.jpg", centered: true, width: 1280, loop: true, caption: { pt: "Nudge contextual: o aluno pausa o vídeo e o Tutor aparece. Animação feita a partir das telas do produto.", en: "Contextual nudge: the student pauses the video and the Tutor shows up. Animation made from the product screens." } },
         { isGallery: true, images: [IMG3, IMG4, IMG5], caption: { pt: "Tutor proativo, presente em todo o Hotmart Club e não só dentro de um curso. Ele aparece de acordo com o momento do aluno.", en: "Proactive Tutor, present across all of Hotmart Club and not only inside a course. It shows up according to what the student is doing." } },
         { isSlider: true, images: [IMG6, IMG7, IMG8] },
         {
