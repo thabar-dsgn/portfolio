@@ -22,7 +22,7 @@ const dict = {
     about_stat4_n: "03",
     about_stat4_l: "setores: fintech, saúde e educação",
     about_side_title: "Fora das telas",
-    about_side_text: "Também sou professora de yoga e já fui mentora de design na ADPList. As fotos ao lado são de palestras, meetups, times com quem trabalhei e aulas ao ar livre.",
+    about_side_text: "Também sou professora de yoga e já fui mentora de design na ADPList. As fotos são de palestras, meetups, times com quem trabalhei e aulas ao ar livre.",
     logos_label: "Já passei por",
     projects_title: "Projetos",
     projects_sub: "Uma seleção de trabalhos end-to-end em fintech, saúde e educação.",
@@ -178,7 +178,7 @@ const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mockup-mobile-v2.jpg", homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
+  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mockup-mobile-v2.jpg", coverMobileTall: true, homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "O engajamento era baixo. Descobri que o aluno se perdia antes de chegar ao Tutor, e mudamos o convite.", en: "Engagement was low. I found that students got lost before reaching the Tutor, and we changed the invitation." },
     cs: {
@@ -365,7 +365,7 @@ const projects = [
       ],
     },
   },
-  { id: "home-app-hotmart", file: "home-app.app", company: { pt: "Hotmart · estudo independente", en: "Hotmart · independent study" }, year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, thumb: HOMEAPP_IMGS.thumb,
+  { id: "home-app-hotmart", file: "home-app.app", company: { pt: "Hotmart · estudo independente", en: "Hotmart · independent study" }, year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, coverImageMobile: HOMEAPP_IMGS.thumb, thumb: HOMEAPP_IMGS.thumb,
     title: { pt: "Home do app Hotmart", en: "Hotmart app home" },
     desc: { pt: "Uma home igual para todos. Neste estudo, ela muda conforme o que a pessoa já comprou.", en: "One home for everyone. In this study, it changes based on what the person already bought." },
     cs: {
@@ -949,7 +949,7 @@ function renderRelatedProjects(p) {
               (o, i) => `
             <div data-related-project="${o.id}" data-reveal class="group relative aspect-[16/10] rounded-2xl overflow-hidden cursor-pointer"
                  style="${o.thumb ? "" : `background:${tileGradients[(projects.findIndex((x) => x.id === o.id)) % tileGradients.length]}`}">
-              ${o.thumb ? `<img src="${o.thumb}" alt="${o.title[lang]}" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />` : ""}
+              ${o.thumb ? `<img src="${o.homeImage || o.thumb}" alt="${o.title[lang]}" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />` : ""}
               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/0"></div>
               <div class="absolute bottom-0 left-0 right-0 p-5 md:p-6">
                 <p class="font-mono text-white text-lg md:text-xl font-medium">${o.title[lang]}</p>
@@ -1026,10 +1026,10 @@ function csSection(s) {
         <p data-reveal class="lbl mb-4">(${s.num})</p>
         <h3 data-reveal class="h3 mb-8" style="font-size:clamp(28px,3vw,40px)">${s.title[lang]}</h3>
         <div data-reveal ${WIDE}>
-          <div style="overflow-x:auto; border-radius:16px; background:#fff">
-            <table style="width:100%; min-width:760px; border-collapse:collapse; font:400 15px/1.4 'Inter',sans-serif; letter-spacing:-.02em">
+          <div class="cmp" style="overflow-x:auto; border-radius:16px; background:#fff">
+            <table style="width:100%; border-collapse:collapse; font:400 15px/1.4 'Inter',sans-serif; letter-spacing:-.02em">
               <thead><tr><th style="padding:18px"></th>${s.heads.map((h, i) => `<th scope="col" style="padding:18px; text-align:left; font-weight:600; font-size:16px; ${i === s.chosenCol ? "background:var(--pop);" : ""}">${h[lang]}${i === s.chosenCol ? ` <span style="font-size:12px; font-weight:600; opacity:.7">· ${dict[lang].d_recommended}</span>` : ""}</th>`).join("")}</tr></thead>
-              <tbody>${s.rows.map((r) => `<tr style="border-top:1px solid rgba(10,10,10,.08)"><th scope="row" style="padding:16px 18px; text-align:left; font-weight:600; color:rgba(10,10,10,.55); font-size:14px; white-space:nowrap">${r[0][lang]}</th>${r.slice(1).map((c, i) => `<td style="padding:16px 18px; ${i === s.chosenCol ? "background:rgba(212,255,92,.18); font-weight:500;" : "color:rgba(10,10,10,.72);"}">${c[lang]}</td>`).join("")}</tr>`).join("")}</tbody>
+              <tbody>${s.rows.map((r) => `<tr style="border-top:1px solid rgba(10,10,10,.08)"><th scope="row" style="padding:16px 18px; text-align:left; font-weight:600; color:rgba(10,10,10,.55); font-size:14px; white-space:nowrap">${r[0][lang]}</th>${r.slice(1).map((c, i) => `<td data-h="${s.heads[i][lang]}" style="padding:16px 18px; ${i === s.chosenCol ? "background:rgba(212,255,92,.18); font-weight:500;" : "color:rgba(10,10,10,.72);"}">${c[lang]}</td>`).join("")}</tr>`).join("")}</tbody>
             </table>
           </div>
           <p class="txt mute" style="font-size:14px; margin-top:14px">${s.note[lang]}</p>
@@ -1049,6 +1049,7 @@ function csSection(s) {
       <div data-reveal class="mb-20">
         <div ${WIDE}>
           <p class="text-[16px] font-medium mb-3">${s.title[lang]}</p>
+          <p class="swipe" aria-hidden="true">${lang === "pt" ? "Deslize a tabela para o lado" : "Swipe the table sideways"} <span>→</span></p>
           <div class="dtable" tabindex="0" role="region" aria-label="${s.title[lang]}">
             <table>
               <thead><tr><th scope="col">Capital</th>${s.years.map((y) => `<th scope="col">${y}</th>`).join("")}<th scope="col">2020 x 2019</th></tr></thead>
@@ -1079,6 +1080,7 @@ function csSection(s) {
             <p class="text-[16px] font-medium">${s.title[lang]}</p>
             <p style="display:flex; gap:16px; font-size:14px">${["yes", "part", "no"].map((k) => `<span style="display:inline-flex; align-items:center; gap:6px">${icon[k]}${names[k]}</span>`).join("")}</p>
           </div>
+          <p class="swipe" aria-hidden="true">${lang === "pt" ? "Deslize a tabela para o lado" : "Swipe the table sideways"} <span>→</span></p>
           <div class="dtable matrix" tabindex="0" role="region" aria-label="${s.title[lang]}">
             <table>
               <thead><tr><th scope="col"><span class="sr-only">${lang === "pt" ? "Funcionalidade" : "Feature"}</span></th>${s.heads.map((h) => `<th scope="col">${T(h)}</th>`).join("")}</tr></thead>
@@ -1413,7 +1415,7 @@ function renderProjectCover(p, index) {
   if (p.coverImage && p.coverContained) {
     return `
       <div class="px-6 md:px-10 mb-10 md:mb-16">
-        <div style="max-width:1120px; margin:0 auto; border-radius:20px; overflow:hidden; aspect-ratio:16/9">
+        <div class="cover-contained" style="max-width:1120px; margin:0 auto; border-radius:20px; overflow:hidden">
           <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" style="object-position:top left" />
         </div>
       </div>
@@ -1421,7 +1423,7 @@ function renderProjectCover(p, index) {
   }
   if (p.coverImage) {
     return `
-      <div class="overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px; height:min(86vh, 900px)">
+      <div class="cover-box${p.coverMobileTall ? "" : " fit"} overflow-hidden mb-10 md:mb-16" style="margin-left:12px; margin-right:12px; border-radius:20px">
         <picture>
           ${p.coverImageMobile ? `<source media="(max-aspect-ratio: 1/1)" srcset="${p.coverImageMobile}" />` : ""}
           <img class="w-full h-full object-cover" src="${p.coverImage}" alt="${p.title[lang]}" ${p.coverPos ? `style="object-position:${p.coverPos}"` : ""} />
