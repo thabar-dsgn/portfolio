@@ -247,6 +247,7 @@ const projects = [
           ],
           items: [
             { title: { pt: "Aprendizado", en: "What I learned" }, desc: { pt: "Volume e qualidade contam histórias diferentes. Hoje combino com o time qual métrica guia a decisão antes de agir.", en: "Volume and quality tell different stories. I now agree with the team on which metric guides the decision before acting." } },
+            { title: { pt: "O que ficou desenhado", en: "Designed, not shipped" }, desc: { pt: "Também desenhamos uma régua de comunicação para chamar o aluno ao Tutor, mas não chegamos a colocá-la em prática.", en: "We also designed a messaging plan to bring students to the Tutor, but didn't get to put it into practice." } },
             { title: { pt: "Limite", en: "Limit" }, desc: { pt: "A comparação de janeiro a abril é de antes e depois, sem grupo de controle. Outros fatores podem ter influenciado.", en: "The January to April comparison is before and after, without a control group. Other factors may have played a part." } },
           ],
         },
