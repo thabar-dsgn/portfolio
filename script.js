@@ -732,8 +732,8 @@ const projects = [
             ],
           },
           stats: [
-            { v: { pt: "9,1 mil", en: "9.1K" }, l: { pt: "sessões no desktop, concentradas em \"Login\" e simulações de empréstimo.", en: "desktop sessions, concentrated on \"Log in\" and loan simulations." } },
-            { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "sessões no mobile, concentradas no menu de navegação.", en: "mobile sessions, concentrated on the navigation menu." } },
+            { v: { pt: "9,2 mil", en: "9.2K" }, l: { pt: "cliques em \"Entrar\" no desktop, bem mais do que nas simulações de empréstimo.", en: "desktop clicks on \"Log in\", far more than on the loan simulations." } },
+            { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "cliques no menu no mobile, que não resolvia a busca por informação.", en: "mobile clicks on the menu, which didn't help people find information." } },
           ],
         },
         { isImage: true, src: HOMEPAGE_HEATMAP_IMG, centered: true, width: 768, caption: { pt: "Heatmap da homepage da Creditas antes do redesign, em abril de 2024.", en: "Creditas homepage heatmap before the redesign, April 2024." } },
@@ -775,16 +775,16 @@ const projects = [
           title: { pt: "Resultados", en: "Results" },
           body: {
             pt: [
-              "As páginas de produto que recebem visitas da homepage ganharam engajamento, e as conversões que começam nela cresceram.",
+              "As páginas de produto que recebem visitas da homepage ganharam engajamento, e a conversão da homepage para Auto cresceu.",
             ],
             en: [
-              "The product pages that get visits from the homepage gained engagement, and conversions that start there grew.",
+              "The product pages that get visits from the homepage gained engagement, and conversion from the homepage to Auto grew.",
             ],
           },
           stats: [
             { v: "+45%", l: { pt: "de engajamento com a landing page de Auto.", en: "engagement with the Auto landing page." } },
             { v: "+111%", l: { pt: "de engajamento com a landing page de Home Equity.", en: "engagement with the Home Equity landing page." } },
-            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "de conversões originadas pela homepage.", en: "homepage-driven conversions." } },
+            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "na conversão que vem da homepage para Auto, de novembro de 2024 a abril de 2025.", en: "conversion from the homepage to Auto, from November 2024 to April 2025." } },
           ],
         },
         {
@@ -817,7 +817,7 @@ const projects = [
           ],
           closing: {
             headline: { pt: "Entrega no prazo", en: "Delivered on schedule" },
-            text: { pt: "Mesmo com pouco tempo, entregamos o redesign no prazo. A homepage passou a mostrar a nova identidade da Creditas, e as conversões que começam nela cresceram 14,5%.", en: "Even with little time, we delivered the redesign on schedule. The homepage now shows Creditas' new identity, and conversions that start there grew 14.5%." },
+            text: { pt: "Mesmo com pouco tempo, entregamos o redesign no prazo. A homepage passou a mostrar a nova identidade da Creditas, e a conversão que vem dela para Auto cresceu 14,5%.", en: "Even with little time, we delivered the redesign on schedule. The homepage now shows Creditas' new identity, and conversion from it to Auto grew 14.5%." },
           },
         },
       ],
