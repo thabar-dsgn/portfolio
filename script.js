@@ -7,7 +7,7 @@ const dict = {
     nav_about: "Sobre",
     nav_projects: "Projetos",
     nav_contact: "Contato",
-    hero_tagline: "Especialista em criar produtos digitais com visão estratégica e foco na experiência.",
+    hero_tagline: "Descubro o que está travando e desenho a solução até o último detalhe.",
     hero_scroll: "role para ver o trabalho",
     hero_pill: "Fintech · Saúde · Educação · IA",
     hero_cycle_prefix: "Produtos pra",
@@ -52,16 +52,7 @@ const dict = {
     back_label: "Voltar",
     proto_open: "Navegar no protótipo",
     d_best: "Feita para",
-    d_why: "Por que vence",
-    d_asks: "O que pede de você",
-    d_ns: "Métrica norte",
-    d_metrics: "Estudo de métricas",
-    d_col_metric: "Métrica",
-    d_col_how: "Como medir",
-    d_col_target: "Meta do piloto",
-    d_guards: "Métricas de proteção",
-    d_measure: "Como medimos",
-    d_profit: "Oportunidade de lucro",
+    d_asks: "Em troca, pede",
     d_recommended: "Recomendada",
     proto_all: "Ver os protótipos",
     proto_recommended: "Recomendada",
@@ -78,7 +69,7 @@ const dict = {
     nav_about: "About",
     nav_projects: "Projects",
     nav_contact: "Contact",
-    hero_tagline: "A product designer building digital products with strategic vision and a focus on experience.",
+    hero_tagline: "I find out what's getting in the way and design the solution down to the last detail.",
     hero_scroll: "scroll to see the work",
     hero_pill: "Fintech · Health · Education · AI",
     hero_cycle_prefix: "Products for",
@@ -123,16 +114,7 @@ const dict = {
     back_label: "Back",
     proto_open: "Open the prototype",
     d_best: "Built for",
-    d_why: "Why it wins",
-    d_asks: "What it asks of you",
-    d_ns: "North-star metric",
-    d_metrics: "Metrics study",
-    d_col_metric: "Metric",
-    d_col_how: "How to measure",
-    d_col_target: "Pilot target",
-    d_guards: "Guardrail metrics",
-    d_measure: "How we measure",
-    d_profit: "Profit opportunity",
+    d_asks: "In return, it needs",
     d_recommended: "Recommended",
     proto_all: "See the prototypes",
     proto_recommended: "Recommended",
@@ -168,14 +150,10 @@ const PARTNER_JOURNEY_IMG = "img-14.jpg";
 CASE_IMAGES.push(PARTNER_JOURNEY_IMG);
 const PORTAL_DEMO_VIDEO = "portal-demo.mp4";
 const PORTAL_SCREENS = {
-  criacao: "portal-criacao.jpg", acompanhamento: "portal-acompanhamento.jpg", documentos: "portal-documentos.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
+  criacao: "portal-criacao-v2.jpg", acompanhamento: "portal-acompanhamento-v2.jpg", documentos: "portal-documentos-v2.jpg", lista: "portal-listagem.jpg", kanban: "portal-kanban.jpg",
 };
 const NAVSAUDE_COVER_IMAGE = "nav-capa.jpg";
 const NAVSAUDE_THUMB = "nav-capa-thumb.jpg";
-const NAVSAUDE_VACCOV_IMG = "img-18.jpg";
-CASE_IMAGES.push(NAVSAUDE_VACCOV_IMG);
-const NAVSAUDE_BENCHMATRIX_IMG = "img-19.jpg";
-CASE_IMAGES.push(NAVSAUDE_BENCHMATRIX_IMG);
 const NAVSAUDE_SCREENS = { vacinas: "nav-tela-vacinas.jpg", unidade: "nav-tela-unidade.jpg", confirmacao: "nav-tela-confirmacao.jpg" };
 CASE_IMAGES.push(...Object.values(NAVSAUDE_SCREENS));
 CASE_IMAGES.push(...Object.values(PORTAL_SCREENS));
@@ -199,7 +177,7 @@ const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
+  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
     cs: {
@@ -261,10 +239,10 @@ const projects = [
             ],
           },
           stats: [
-            { v: "+118%", l: { pt: "de qualificação no engajamento (conversão sobre abertura).", en: "in engagement qualification (conversion over open rate)." } },
-            { v: { pt: "5,0 → 5,2", en: "5.0 → 5.2" }, l: { pt: "perguntas por aluno.", en: "questions per student." } },
-            { v: { pt: "69,5%", en: "69.5%" }, l: { pt: "dos usuários voltam a usar o Tutor depois do primeiro contato.", en: "of users come back to the Tutor after first contact." } },
-            { v: { pt: "28,2 → 15,6%", en: "28.2 → 15.6%" }, l: { pt: "de taxa de abertura, a queda que já esperávamos.", en: "open rate, the drop we expected." } },
+            { v: "+118%", l: { pt: "de conversão entre quem abre o Tutor", en: "conversion among people who open the Tutor" }, d: { pt: "De 12,7% para 27,7%", en: "From 12.7% to 27.7%" } },
+            { v: { pt: "+0,2", en: "+0.2" }, l: { pt: "pergunta por aluno", en: "questions per student" }, d: { pt: "De 5,0 para 5,2", en: "From 5.0 to 5.2" } },
+            { v: { pt: "−12,6 p.p.", en: "−12.6 p.p." }, l: { pt: "na taxa de abertura, a queda que já esperávamos", en: "in open rate, the drop we expected" }, d: { pt: "De 28,2% para 15,6%", en: "From 28.2% to 15.6%" } },
+            { v: { pt: "69,5%", en: "69.5%" }, l: { pt: "dos usuários voltam depois do primeiro contato", en: "of users come back after first contact" }, d: { pt: "Medido em abril de 2026", en: "Measured in April 2026" } },
           ],
         },
         {
@@ -334,7 +312,7 @@ const projects = [
       meta: [
         { l: { pt: "Papel", en: "Role" }, v: { pt: "Product Designer (desafio individual)", en: "Product Designer (individual task)" } },
         { l: { pt: "Contexto", en: "Context" }, v: { pt: "Desafio de product design", en: "Product design home task" } },
-        { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 direções de produto, protótipos navegáveis e estudo de métricas", en: "3 product directions, clickable prototypes and a metrics study" } },
+        { l: { pt: "Entrega", en: "Deliverables" }, v: { pt: "3 direções de produto e protótipos navegáveis", en: "3 product directions and clickable prototypes" } },
         { l: { pt: "Plataforma", en: "Platform" }, v: { pt: "Web desktop, modos claro e escuro", en: "Desktop web, light and dark mode" } },
       ],
       sections: [
@@ -343,160 +321,69 @@ const projects = [
           title: { pt: "O desafio", en: "The brief" },
           body: {
             pt: [
-              "A Aurelia é uma plataforma de concierge com IA para hotéis exclusivos. Os agentes de IA entendem os pedidos dos hóspedes, falam com fornecedores, checam disponibilidade, fazem reservas e montam roteiros.",
-              "O briefing pedia uma experiência web desktop em que o concierge supervisiona esses agentes, entra quando é preciso julgamento humano e devolve o trabalho. Um concierge acompanha cerca de 40 hóspedes ao mesmo tempo.",
+              "A Aurelia é uma plataforma de concierge com IA para hotéis exclusivos. Os agentes de IA fazem reservas e falam com fornecedores. O concierge acompanha cerca de 40 hóspedes, entra quando é preciso julgamento humano e devolve o trabalho para a IA.",
+              "No cenário do briefing, um casal VIP pede um passeio privado de barco no domingo, de preferência abaixo de €1.000. O barco está indisponível, e a IA encontra duas alternativas. O que ela não sabe, e o concierge lembra, é que o casal faz 10 anos de casamento nesse dia.",
             ],
             en: [
-              "Aurelia is an AI-powered concierge platform for exclusive hotels. Its AI agents understand guest requests, coordinate with providers, check availability, make bookings and prepare itineraries.",
-              "The brief asked for a desktop web experience where the concierge oversees those agents, steps in when human judgment is needed and hands the work back. One concierge looks after around 40 guests at once.",
+              "Aurelia is an AI-powered concierge platform for exclusive hotels. Its AI agents make bookings and coordinate with providers. The concierge looks after around 40 guests, steps in when human judgment is needed and hands the work back to the AI.",
+              "In the brief's scenario, a VIP couple asks for a private boat trip on Sunday, ideally under €1,000. The boat is unavailable, and the AI finds two alternatives. What it doesn't know, and the concierge remembers, is that it's the couple's 10th wedding anniversary.",
             ],
           },
-          quote: {
-            pt: "\"O papel do concierge não é executar cada tarefa, e sim supervisionar o trabalho da IA, intervir quando necessário e garantir uma experiência excepcional a cada hóspede.\"",
-            en: "\"The concierge's role is not to execute every task, but to oversee the AI's work, intervene when necessary, and ensure every guest receives an exceptional experience.\"",
-          },
-          cite: { pt: "— Briefing do desafio", en: "— The brief" },
+          items: [
+            { title: { pt: "Opção A · passeio compartilhado · €700", en: "Option A · shared cruise · €700" }, desc: { pt: "Dentro do orçamento, mas não é privado.", en: "Within budget, but not private." } },
+            { title: { pt: "Opção B · iate privado · €1.400", en: "Option B · private yacht · €1,400" }, desc: { pt: "É o que o casal prefere, mas fica €400 acima do teto.", en: "It's what the couple prefers, but €400 over budget." } },
+          ],
         },
         {
           num: "02",
-          title: { pt: "O cenário: um casal VIP e um barco", en: "The scenario: a VIP couple and a boat" },
+          title: { pt: "Três direções, as mesmas regras", en: "Three directions, the same rules" },
           body: {
-            pt: [
-              "Terça de manhã. Um casal VIP chega na sexta para quatro noites e pede transfer, jantar no sábado, spa e um passeio privado de barco ao pôr do sol no domingo, de preferência abaixo de €1.000. Transfer e jantar já estão confirmados; o spa aguarda o parceiro; o barco privado pedido está indisponível.",
-              "A IA encontrou duas alternativas e recomenda apresentar as duas, começando pela B. O que ela não sabe: o concierge lembra que o casal faz 10 anos de casamento no domingo.",
-            ],
-            en: [
-              "Tuesday morning. A VIP couple arrives on Friday for four nights and asks for an airport transfer, Saturday dinner, a spa treatment and a private sunset boat trip on Sunday, ideally under €1,000. Transfer and dinner are confirmed; the spa is waiting on the provider; the private boat they asked for is unavailable.",
-              "The AI found two alternatives and recommends presenting both, leading with B. What it doesn't know: the concierge remembers the couple's 10th wedding anniversary is on Sunday.",
-            ],
+            pt: ["Desenhei três direções de produto. Cada uma ganha dinheiro de um jeito: produtividade, consistência ou reservas premium. Antes de começar, fixei as regras que valem para todas."],
+            en: ["I designed three product directions. Each one makes money in its own way: productivity, consistency or premium bookings. Before starting, I fixed the rules that hold for all of them."],
           },
           items: [
-            { title: { pt: "Opção A · passeio compartilhado · €700", en: "Option A · shared cruise · €700" }, desc: { pt: "Dentro do orçamento, mas não é privado. Exige confirmação do hóspede.", en: "Within budget, but not private. Needs guest confirmation." } },
-            { title: { pt: "Opção B · iate privado · €1.400", en: "Option B · private yacht · €1,400" }, desc: { pt: "Combina com o que o casal prefere, mas fica €400 acima do teto. Exige autorização explícita. Hold sem custo até quinta, 18:00.", en: "Fits what the couple prefers, but €400 over budget. Needs explicit authorisation. Free hold until Thursday, 18:00." } },
-          ],
-          case: { pt: "Regras: só o concierge envia mensagens ao hóspede, e a IA nunca usa verba do hotel.", en: "Rules: only the concierge sends guest messages, and the AI never uses hotel funds." },
-        },
-        {
-          num: "03",
-          title: { pt: "A oportunidade", en: "The opportunity" },
-          body: {
-            pt: [
-              "A Aurelia já resolve sozinha a maior parte dos pedidos. Ela para quando um casal VIP quer um iate privado acima do orçamento, para um aniversário que só o concierge conhece. Se o concierge acerta esse momento, o hotel vende o upgrade e o casal ganha um motivo para voltar.",
-              "Por isso desenhei três direções de produto. As três seguem o briefing e as regras do hotel; o que muda é de onde vem o dinheiro: produtividade, consistência ou reservas premium.",
-            ],
-            en: [
-              "Aurelia already handles most requests on her own. She stops when a VIP couple wants a private yacht over budget, for an anniversary only the concierge knows about. If the concierge handles that well, the hotel sells the upgrade and the couple has a reason to come back.",
-              "So I designed three product directions. All three follow the brief and the hotel's rules; they differ in where the money comes from: productivity, consistency or premium bookings.",
-            ],
-          },
-          stats: [
-            { v: "40", l: { pt: "hóspedes por concierge, com a IA fazendo a maior parte", en: "guests per concierge, with the AI doing most of the work" } },
-            { v: "€700", l: { pt: "de diferença entre o passeio compartilhado e o iate privado", en: "between the shared cruise and the private yacht" } },
-            { v: "1", l: { pt: "momento humano que a IA não resolve sozinha", en: "human moment the AI cannot handle alone" } },
-            { v: "3", l: { pt: "direções de produto, cada uma com seu caso de negócio", en: "product directions, each with its own business case" } },
+            { title: { pt: "Só o concierge envia", en: "Only the concierge sends" }, desc: { pt: "A Aurelia rascunha a mensagem, uma pessoa aprova e ainda tem 10 segundos para desfazer.", en: "Aurelia drafts the message, a person approves it and still has 10 seconds to undo." } },
+            { title: { pt: "O hóspede decide", en: "The guest decides" }, desc: { pt: "Acima do orçamento, só com autorização explícita. A IA nunca usa verba do hotel.", en: "Anything over budget needs explicit authorisation. The AI never uses hotel funds." } },
           ],
         },
         {
-          num: "04",
-          title: { pt: "O que toda direção garante", en: "What every direction guarantees" },
-          body: {
-            pt: ["Antes de divergir, fixei as regras que valem para as três propostas."],
-            en: ["Before diverging, I fixed the rules that hold for all three proposals."],
-          },
-          items: [
-            { title: { pt: "Só o concierge envia", en: "Only the concierge sends" }, desc: { pt: "A Aurelia rascunha toda mensagem; uma pessoa sempre aprova.", en: "Aurelia drafts every guest message; a person always approves it." } },
-            { title: { pt: "O hóspede decide", en: "The guest decides" }, desc: { pt: "Opções compartilhadas pedem confirmação; acima do orçamento pede autorização explícita.", en: "Shared options need confirmation; anything over budget needs explicit authorisation." } },
-            { title: { pt: "Sem verba do hotel", en: "No hotel funds" }, desc: { pt: "Extras são oferecidos pagos pelo hóspede, nunca por conta da casa.", en: "Extras are offered as guest-paid options, never comped." } },
-            { title: { pt: "Acessível desde o início", en: "Accessible by design" }, desc: { pt: "WCAG 2.2 AA em contraste, teclado e leitores de tela, respeitando a preferência por menos movimento.", en: "WCAG 2.2 AA for contrast, keyboard and screen readers, respecting reduced motion." } },
-          ],
-          case: { pt: "Toda mensagem ao hóspede tem 10 segundos para desfazer depois do envio.", en: "Every guest message can be undone for 10 seconds after sending." },
-        },
-        {
-          isDirection: true, anchor: "prototypes", num: "05", proto: 0, video: "aurelia-c1.mp4", poster: "aurelia-c1.jpg",
+          isDirection: true, anchor: "prototypes", num: "03", proto: 0, video: "aurelia-c1.mp4", poster: "aurelia-c1.jpg",
           title: { pt: "Direção 01 · Espaço de trabalho", en: "Direction 01 · Workspace" },
           line: { pt: "Veja todos os hóspedes e decida cada caso sem sair da tela.", en: "See every guest and decide each case without leaving the screen." },
           caption: { pt: "No vídeo: o concierge abre o barco, conta à Aurelia sobre o aniversário, revisa o rascunho e passa para o próximo hóspede.", en: "In the video: the concierge opens the boat, tells Aurelia about the anniversary, reviews the draft and moves to the next guest." },
           concept: {
-            pt: "Um dashboard clássico de operação vestido como um hotel cinco estrelas: serifa, creme, azul-marinho e dourado. A fila de triagem fica ao lado do caso completo do hóspede, então o concierge compara opções, orienta a IA e envia sem sair da tela.",
-            en: "A classic operations dashboard dressed like a five-star hotel: serif type, cream, navy and gold. The triage queue sits beside the guest's full case, so the concierge compares options, briefs the AI and sends without leaving the screen.",
+            pt: "A fila de triagem fica ao lado do caso completo do hóspede. O concierge compara as opções, orienta a IA e envia a mensagem na mesma tela.",
+            en: "The triage queue sits beside the guest's full case. The concierge compares options, briefs the AI and sends the message on the same screen.",
           },
           bestFor: { pt: "Equipes experientes de concierge, com alto volume, trabalhando numa mesa.", en: "Experienced, high-volume concierge teams working at a desk." },
-          strengths: {
-            pt: ["O caminho mais rápido para quem já conhece a operação.", "As duas opções de barco ficam lado a lado, então comparar €700 e €1.400 leva um olhar.", "Padrão de dashboard conhecido, então a implantação exige pouca mudança.", "Visual de luxo alinhado à marca que o hóspede vê."],
-            en: ["The fastest path for people who already know the operation.", "Both boat options sit side by side, so comparing €700 and €1,400 takes one look.", "Familiar dashboard pattern, so rollout needs little change management.", "Luxury look that matches the brand guests see."],
-          },
           asks: { pt: ["Tela grande e equipe experiente.", "Conforto com informação densa."], en: ["A large screen and a seasoned team.", "Comfort with dense information."] },
-          ns: { pt: "Exceções resolvidas dentro do prazo, por concierge, por turno.", en: "Exceptions resolved within SLA, per concierge, per shift." },
-          nsWhy: { pt: "Conta quantos hóspedes a mesma equipe atende bem, então a velocidade nunca custa qualidade.", en: "It counts how many guests the same team serves well, so speed never comes at the cost of quality." },
-          kpis: [
-            [{ pt: "Tempo até a decisão", en: "Time to decision" }, { pt: "Do caso sinalizado à opção escolhida", en: "From case flagged to option chosen" }, "−30%"],
-            [{ pt: "Casos por concierge por turno", en: "Cases per concierge per shift" }, { pt: "Exceções resolvidas ÷ turnos", en: "Resolved exceptions ÷ staffed shifts" }, "+20%"],
-            [{ pt: "Conversão de holds", en: "Hold conversion" }, { pt: "Holds que viram reserva antes de vencer", en: "Holds that become bookings before expiry" }, { pt: "+15 p.p.", en: "+15 pts" }],
-            [{ pt: "Aceite do premium", en: "Premium acceptance" }, { pt: "Hóspedes que aceitam a opção superior", en: "Guests who accept the higher-tier option" }, { pt: "+10 p.p.", en: "+10 pts" }],
-          ],
-          guards: { pt: ["Holds vencendo sem decisão (meta: zero).", "Mensagens corrigidas depois do envio.", "Carga de trabalho do concierge (NASA-TLX) não pode subir."], en: ["Holds expiring without a decision (target: zero).", "Messages corrected after sending.", "Concierge workload score (NASA-TLX) must not rise."] },
-          measure: { pt: "Registro de eventos por caso: sinalizado, aberto, opção escolhida, rascunho editado, enviado, desfazer usado, hold liberado ou vencido. Piloto de quatro semanas num hotel, comparado às ferramentas atuais, separado por senioridade.", en: "Event log per case: flagged, opened, option selected, draft edited, sent, undo used, hold released or expired. Four-week pilot in one property against current tools, split by concierge seniority." },
-          profit: { pt: "O lucro vem da produtividade: mais hóspedes bem atendidos por concierge.", en: "Profit comes from productivity: more guests served well per concierge." },
-          formula: { pt: "Ganho mensal = horas economizadas × custo-hora + holds recuperados × valor médio do premium", en: "Monthly gain = hours saved × hourly cost + holds recovered × average premium value" },
         },
         {
-          isDirection: true, num: "06", proto: 1, video: "aurelia-c2.mp4", poster: "aurelia-c2.jpg",
+          isDirection: true, num: "04", proto: 1, video: "aurelia-c2.mp4", poster: "aurelia-c2.jpg",
           title: { pt: "Direção 02 · Fluxo guiado", en: "Direction 02 · Guided flow" },
           line: { pt: "Concierges novos seguem os mesmos passos do seu melhor concierge, desde o primeiro dia.", en: "New concierges follow the same steps as your best one, from day one." },
           caption: { pt: "No vídeo: a fila do dia, a escolha do iate, a ocasião contada à Aurelia, o tom da mensagem e o envio com desfazer.", en: "In the video: the day's queue, choosing the yacht, telling Aurelia about the occasion, the message tone and sending with undo." },
           concept: {
-            pt: "O dia abre numa fila curta de decisões em ordem de prazo. Cada caso vira uma sequência calma: Entender, Decidir, Seu contexto, Mensagem, Continuar. Uma pergunta por tela faz com que nada seja pulado e toda regra do hotel seja aplicada do mesmo jeito, por qualquer pessoa.",
-            en: "The day opens as a short queue of decisions ordered by deadline. Each case becomes a calm sequence: Understand, Decide, Your context, Message, Continue. One question per screen means nothing is skipped and every hotel rule is applied the same way, by anyone.",
+            pt: "O dia abre numa fila curta de decisões, em ordem de prazo. Cada caso tem uma pergunta por tela, e as regras do hotel já estão nos passos.",
+            en: "The day opens as a short queue of decisions, ordered by deadline. Each case has one question per screen, and the hotel's rules are built into the steps.",
           },
           bestFor: { pt: "Hotéis integrando equipe nova, com alta rotatividade ou decisões de alto risco.", en: "Hotels onboarding new staff, with high turnover or high-stakes decisions." },
-          strengths: {
-            pt: ["Serviço consistente, não importa quem está no turno.", "As regras estão nos passos, então erros caros ficam difíceis.", "Rápido de ensinar, porque quem chega aprende fazendo.", "Explica cada recomendação, o que ajuda a equipe a confiar na IA."],
-            en: ["Consistent service no matter who is on shift.", "Rules are built into the steps, so costly mistakes are hard to make.", "Fast to teach, because new hires learn the job by doing it.", "It explains each recommendation, which helps the team trust the AI."],
-          },
           asks: { pt: ["Mais cliques para quem é experiente.", "Menos visão da carteira inteira durante um caso."], en: ["More clicks for experts.", "Less view of the wider workload during a case."] },
-          ns: { pt: "Casos resolvidos sem retrabalho: a parcela dos casos que a Aurelia passou ao concierge e que foram fechados na primeira tentativa.", en: "Cases resolved without rework: the share of cases Aurelia handed to the concierge that were closed on the first attempt." },
-          nsWhy: { pt: "Um caso só conta se ninguém precisou refazer a decisão, nenhuma regra do hotel foi quebrada e a mensagem ao hóspede não precisou ser corrigida depois do envio. Assim a qualidade não depende de quem está no turno.", en: "A case only counts if nobody had to redo the decision, no hotel rule was broken and the guest message didn't need correcting after sending. That way quality doesn't depend on who is on shift." },
-          kpis: [
-            [{ pt: "Tempo até a autonomia", en: "Time to proficiency" }, { pt: "Dias até um novato assumir turnos sozinho", en: "Days until a new hire runs shifts alone" }, "−40%"],
-            [{ pt: "Acerto de primeira", en: "First-pass accuracy" }, { pt: "Casos fechados sem retrabalho ou correção", en: "Cases closed without rework or override" }, "≥ 95%"],
-            [{ pt: "Alertas da conferência", en: "Draft check catches" }, { pt: "Edições de risco sinalizadas antes do envio", en: "Risky edits flagged before sending" }, { pt: "Acompanhar, sem meta", en: "Tracked, no target" }],
-            [{ pt: "“Por quê” aberto", en: "“Why” opened" }, { pt: "Decisões em que a explicação é lida", en: "Decisions where the explanation is read" }, { pt: "Sinal de confiança", en: "Trust signal" }],
-          ],
-          guards: { pt: ["Tempo por caso deve ficar até 15% acima da base.", "Abandono em qualquer passo.", "Taxa de correção por seniores."], en: ["Time per case must stay within baseline + 15%.", "Drop-off at any single step.", "Senior override rate."] },
-          measure: { pt: "Eventos por passo: visto, tempo no passo, voltar, pular, explicação aberta, alerta levantado e reconhecido. Coorte de novatos contra veteranos por quatro semanas.", en: "Step-level events: step viewed, time on step, back, skip, explanation opened, warning raised and acknowledged. Cohort of new hires against tenured staff for four weeks." },
-          profit: { pt: "O lucro vem da consistência: treinamento mais barato e menos erros caros.", en: "Profit comes from consistency: cheaper training and fewer costly mistakes." },
-          formula: { pt: "Ganho mensal = dias de treinamento economizados × custo diário + erros evitados × custo médio do erro", en: "Monthly gain = training days saved × daily cost + errors avoided × average cost of an error" },
         },
         {
-          isDirection: true, chosen: true, num: "07", proto: 2, video: "aurelia-c3.mp4", poster: "aurelia-c3.jpg",
+          isDirection: true, chosen: true, num: "05", proto: 2, video: "aurelia-c3.mp4", poster: "aurelia-c3.jpg",
           title: { pt: "Direção 03 · Conversas", en: "Direction 03 · Conversations" },
           line: { pt: "O conhecimento do seu concierge vira receita numa frase.", en: "Your concierge's knowledge becomes revenue in one sentence." },
           caption: { pt: "No vídeo: o concierge conta o aniversário numa frase, a Aurelia salva no perfil e escreve a mensagem; depois, a autonomia e o modo escuro.", en: "In the video: the concierge mentions the anniversary in one sentence, Aurelia saves it to the profile and writes the message; then autonomy settings and dark mode." },
           concept: {
-            pt: "Cada hóspede é uma conversa com a Aurelia, num formato de mensagens que a equipe já conhece. Ela conta o que fez e traz cada decisão como um cartão no chat. Quando o concierge diz “eles fazem 10 anos no domingo”, a recomendação, a mensagem e o perfil do hóspede se atualizam. Um painel ao vivo mantém à vista o próximo passo, o hold e os serviços.",
-            en: "Each guest is a conversation with Aurelia, in a messaging format the team already knows. She reports what she has done and brings each decision as a card in the chat. When the concierge says “it's their 10th anniversary on Sunday”, the recommendation, the message and the guest profile all update. A live panel keeps the next step, the hold and the services in view.",
+            pt: "Cada hóspede é uma conversa com a Aurelia. Quando o concierge diz “eles fazem 10 anos no domingo”, a recomendação, a mensagem e o perfil do hóspede se atualizam. Um painel ao lado mantém à vista o próximo passo e os serviços.",
+            en: "Each guest is a conversation with Aurelia. When the concierge says “it's their 10th anniversary on Sunday”, the recommendation, the message and the guest profile all update. A side panel keeps the next step and the services in view.",
           },
           bestFor: { pt: "Hotéis de luxo que competem por serviço pessoal e experiências premium.", en: "Luxury hotels competing on personal service and premium experiences." },
-          strengths: {
-            pt: ["Transforma o que o concierge sabe numa reserva premium enquanto a decisão ainda está aberta.", "Devolver o trabalho à IA parece natural, então a equipe confia mais nela.", "Cada ocasião salva no perfil rende de novo na próxima estadia.", "Escala: a autonomia cresce conforme a equipe aprova a mesma decisão."],
-            en: ["Turns what the concierge knows into a premium booking while the decision is still open.", "Handing work back to the AI feels natural, so the team trusts it with more.", "Every occasion saved to the profile pays off again on the next stay.", "Scales: autonomy grows as the team approves the same decision repeatedly."],
-          },
           asks: { pt: ["Um painel lateral para manter o estado à vista.", "Clareza nas respostas da IA, medida desde o primeiro dia."], en: ["A side panel to keep state visible.", "Clear AI wording, measured from day one."] },
-          ns: { pt: "Exceções personalizadas convertidas: casos em que o concierge mudou o plano e o hóspede aceitou.", en: "Personalised exceptions converted: cases where the concierge's input changed the plan and the guest accepted." },
-          nsWhy: { pt: "Liga o momento humano direto à receita e à fidelidade, que é o centro do briefing.", en: "Ties the human moment straight to revenue and loyalty, which is what the brief is about." },
-          kpis: [
-            [{ pt: "Aceite do premium", en: "Premium acceptance" }, { pt: "Hóspedes que autorizam a opção superior", en: "Guests who authorise the higher-tier option" }, { pt: "+15 p.p.", en: "+15 pts" }],
-            [{ pt: "Contexto adicionado", en: "Context added" }, { pt: "Casos em que o concierge traz o que a IA não sabia", en: "Cases where the concierge adds knowledge the AI lacked" }, { pt: "≥ 30% dos casos", en: "≥ 30% of cases" }],
-            [{ pt: "Do alerta ao envio", en: "Flag to send" }, { pt: "Tempo entre o alerta da IA e a mensagem enviada", en: "Time from AI flag to message sent" }, "−40%"],
-            [{ pt: "Trabalho devolvido", en: "Work handed back" }, { pt: "Ações que passam a “faz sozinha” após aprovação", en: "Actions moved to “does it alone” after approval" }, { pt: "Cresce mês a mês", en: "Grows monthly" }],
-          ],
-          guards: { pt: ["Mensagens bloqueadas pela conferência (devem cair com o tempo).", "Taxa de incompreensão da IA (respostas genéricas).", "Holds ou respostas perdidos no chat."], en: ["Messages blocked by the draft check (should fall over time).", "AI misunderstanding rate (fallback replies).", "Holds or replies missed while in chat."] },
-          measure: { pt: "Eventos da conversa: intenção da mensagem, ação no cartão, contexto adicionado, perfil salvo, rascunho editado e conferido, enviado, desfazer, autonomia alterada. Teste A/B num hotel: casos pelo chat contra a ferramenta atual por seis semanas.", en: "Conversation events: message intent, card action, context added, profile saved, draft edited and checked, sent, undo, autonomy changed. A/B within one property: chat-led cases against the current tool for six weeks." },
-          profit: { pt: "O lucro vem da personalização: mais reservas premium e mais estadias de volta.", en: "Profit comes from personalisation: more premium bookings and more repeat stays." },
-          formula: { pt: "Ganho mensal = casos personalizados × aceite do premium × valor médio do upgrade + estadias de volta × valor médio da reserva", en: "Monthly gain = personalised cases × premium acceptance × average upgrade value + repeat stays × average booking value" },
         },
         {
-          isCompare: true, num: "08",
+          isCompare: true, num: "06",
           title: { pt: "Lado a lado: como as três direções se comparam", en: "Side by side: how the three directions compare" },
           heads: [{ pt: "01 · Espaço de trabalho", en: "01 · Workspace" }, { pt: "02 · Fluxo guiado", en: "02 · Guided flow" }, { pt: "03 · Conversas", en: "03 · Conversations" }],
           chosenCol: 2,
@@ -504,28 +391,24 @@ const projects = [
             [{ pt: "Feita para", en: "Best for" }, { pt: "Equipes experientes e alto volume", en: "High-volume, seasoned teams" }, { pt: "Equipes novas ou rotativas", en: "New or rotating teams" }, { pt: "Serviço pessoal e premium", en: "Personal, premium service" }],
             [{ pt: "Velocidade do concierge", en: "Concierge speed" }, { pt: "A mais rápida para especialistas", en: "Fastest for experts" }, { pt: "Constante, mais lenta para experientes", en: "Steady, slower for experts" }, { pt: "Rápida, uma frase para intervir", en: "Fast, one sentence to intervene" }],
             [{ pt: "Potencial de upsell", en: "Upsell potential" }, { pt: "Médio: opções lado a lado", en: "Medium: options side by side" }, { pt: "Baixo a médio: seguro, pelo manual", en: "Low to medium: safe, by the book" }, { pt: "Alto: ocasiões viram upgrades", en: "High: occasions become upgrades" }],
-            [{ pt: "Curva de aprendizado", en: "Learning curve" }, { pt: "Média", en: "Medium" }, { pt: "A mais baixa", en: "Lowest" }, { pt: "Baixa: chat conhecido", en: "Low: familiar chat" }],
             [{ pt: "Principal alavanca de lucro", en: "Main profit lever" }, { pt: "Produtividade", en: "Productivity" }, { pt: "Menos erros, integração mais barata", en: "Fewer errors, cheaper onboarding" }, { pt: "Reservas premium e estadias de volta", en: "Premium bookings and repeat stays" }],
             [{ pt: "Métrica norte", en: "North-star metric" }, { pt: "Exceções no prazo por turno", en: "Exceptions in SLA per shift" }, { pt: "Casos resolvidos sem retrabalho", en: "Cases resolved without rework" }, { pt: "Exceções personalizadas convertidas", en: "Personalised exceptions converted" }],
-            [{ pt: "Métrica-chave do piloto", en: "Key pilot metric" }, { pt: "Tempo até a decisão −30%", en: "Time to decision −30%" }, { pt: "Tempo até a autonomia −40%", en: "Time to proficiency −40%" }, { pt: "Aceite do premium +15 p.p.", en: "Premium acceptance +15 pts" }],
-            [{ pt: "Desenho do teste", en: "Test design" }, { pt: "Piloto de 4 semanas, por senioridade", en: "4-week pilot, by seniority" }, { pt: "Coorte de novatos × veteranos, 4 semanas", en: "New hires × tenured cohort, 4 weeks" }, { pt: "A/B num hotel, 6 semanas", en: "A/B in one property, 6 weeks" }],
             [{ pt: "Principal risco", en: "Main risk" }, { pt: "Denso, a IA parece ferramenta", en: "Dense, AI feels like a tool" }, { pt: "Lento para veteranos", en: "Slow for veterans" }, { pt: "Estado escondido no chat (resolvido pelo painel)", en: "State hidden in chat (solved by the panel)" }],
           ],
-          note: { pt: "Avaliação qualitativa da designer, a confirmar num piloto. A base de cada métrica vem das duas primeiras semanas do hotel piloto; as metas são hipóteses a validar, não resultados.", en: "Qualitative assessment by the designer, to be confirmed in a pilot. Each metric's baseline comes from the pilot hotel's first two weeks; targets are hypotheses to validate, not results." },
+          note: { pt: "Avaliação minha, a confirmar num piloto.", en: "My own assessment, to be confirmed in a pilot." },
         },
         {
-          num: "09",
+          num: "07",
           title: { pt: "Minha recomendação: comece por Conversas", en: "My recommendation: start with Conversations" },
           body: {
-            pt: ["Ela transforma o que o concierge sabe em reservas premium. Num piloto, eu acompanharia aceite do premium, contexto adicionado pelo concierge, tempo do alerta ao envio e trabalho devolvido à IA."],
-            en: ["It turns what the concierge knows into premium bookings. In a pilot, I'd track premium acceptance, context added by the concierge, time from flag to send, and work handed back to the AI."],
+            pt: ["Ela transforma o que o concierge sabe em reservas premium. Num piloto, eu mediria primeiro quantos hóspedes aceitam a opção superior."],
+            en: ["It turns what the concierge knows into premium bookings. In a pilot, I'd first measure how many guests accept the higher-tier option."],
           },
           findings: [
             { title: { pt: "Por quê", en: "Why" }, desc: { pt: "O briefing gira em torno do momento em que a IA precisa de uma pessoa. Em Conversas o concierge resolve isso numa frase, e essa frase pode virar uma reserva premium e um perfil mais completo para a próxima estadia.", en: "The brief centres on the moment the AI needs a person. In Conversations the concierge handles it in one sentence, and that sentence can become a premium booking and a richer profile for the next stay." }, verdict: { pt: "Decisão", en: "Decision" } },
             { title: { pt: "O trade-off que aceitei", en: "The trade-off I accepted" }, desc: { pt: "Menos densidade que o espaço de trabalho. O painel ao vivo fixa serviços, hold e próximo passo, então o estado nunca fica só nas mensagens.", en: "Less density than the workspace. The live panel keeps services, hold and next step pinned, so state never lives only in messages." }, verdict: { pt: "Trade-off", en: "Trade-off" } },
             { title: { pt: "Quando escolher outra", en: "When to choose another" }, desc: { pt: "O espaço de trabalho se a maior parte do trabalho for triagem de rotina em alto volume; o fluxo guiado se a rotatividade for alta ou um erro tiver risco jurídico ou financeiro.", en: "The workspace if most work is routine triage at high volume; the guided flow if turnover is high or one mistake carries legal or financial risk." }, verdict: { pt: "Alternativas", en: "Alternatives" } },
           ],
-          signal: { pt: "As metas de cada direção são hipóteses a validar num piloto, não resultados.", en: "Each direction's targets are hypotheses to validate in a pilot, not results." },
         },
       ],
     },
@@ -636,10 +519,10 @@ const projects = [
           },
           cite: { pt: "— Hipótese do redesign", en: "— Redesign hypothesis" },
           stats: [
-            { v: "60–70%", l: { pt: "chance de vender para um cliente atual, contra 5% a 20% para alguém novo (Marketing Metrics)", en: "chance of selling to an existing customer, versus 5% to 20% for a new one (Marketing Metrics)" } },
-            { v: "10–15%", l: { pt: "conclusão média de cursos no próprio ritmo (Kajabi, 2026)", en: "average completion of self-paced courses (Kajabi, 2026)" } },
-            { v: "34%", l: { pt: "completaram o cartão de fidelidade com dois carimbos já marcados, contra 19% sem (Nunes e Drèze, 2006)", en: "completed the loyalty card with two stamps pre-filled, versus 19% without (Nunes & Drèze, 2006)" } },
-            { v: "81%", l: { pt: "dos brasileiros já compraram por indicação de influenciador (YOUPIX e Nielsen, 2026)", en: "of Brazilians have bought on an influencer's recommendation (YOUPIX & Nielsen, 2026)" } },
+            { v: { pt: "60% a 70%", en: "60% to 70%" }, l: { pt: "de chance de vender para quem já é cliente", en: "chance of selling to an existing customer" }, d: { pt: "Cliente novo: 5% a 20%. Marketing Metrics", en: "New customer: 5% to 20%. Marketing Metrics" } },
+            { v: { pt: "10% a 15%", en: "10% to 15%" }, l: { pt: "de conclusão média em cursos no próprio ritmo", en: "average completion of self-paced courses" }, d: { pt: "Kajabi, 2026", en: "Kajabi, 2026" } },
+            { v: "34%", l: { pt: "completaram o cartão de fidelidade que já vinha com dois carimbos", en: "completed the loyalty card that came with two stamps" }, d: { pt: "Sem os carimbos: 19%. Nunes e Drèze, 2006", en: "Without the stamps: 19%. Nunes & Drèze, 2006" } },
+            { v: "81%", l: { pt: "dos brasileiros já compraram por indicação de influenciador", en: "of Brazilians have bought on an influencer's recommendation" }, d: { pt: "YOUPIX e Nielsen, 2026", en: "YOUPIX & Nielsen, 2026" } },
           ],
         },
         {
@@ -671,7 +554,7 @@ const projects = [
       ],
     },
   },
-  { id: "homepage-creditas", file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
+  { id: "homepage-creditas", big: { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "de conversão para Auto", en: "conversion to Auto" } }, file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
     title: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
     desc: { pt: "Redesign da homepage da Creditas para converter mais e construir marca na mesma página.", en: "Redesign of the Creditas homepage to convert more and build the brand on the same page." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
@@ -732,8 +615,8 @@ const projects = [
             ],
           },
           stats: [
-            { v: { pt: "9,2 mil", en: "9.2K" }, l: { pt: "cliques em \"Entrar\" no desktop, bem mais do que nas simulações de empréstimo.", en: "desktop clicks on \"Log in\", far more than on the loan simulations." } },
-            { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "cliques no menu no mobile, que não resolvia a busca por informação.", en: "mobile clicks on the menu, which didn't help people find information." } },
+            { v: { pt: "9,2 mil", en: "9.2K" }, l: { pt: "cliques em \"Entrar\" no desktop", en: "desktop clicks on \"Log in\"" }, d: { pt: "Bem mais do que nas simulações de empréstimo", en: "Far more than on the loan simulations" } },
+            { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "cliques no menu no mobile", en: "mobile clicks on the menu" }, d: { pt: "O menu não resolvia a busca por informação", en: "The menu didn't help people find information" } },
           ],
         },
         { isImage: true, src: HOMEPAGE_HEATMAP_IMG, centered: true, width: 768, caption: { pt: "Heatmap da homepage da Creditas antes do redesign, em abril de 2024.", en: "Creditas homepage heatmap before the redesign, April 2024." } },
@@ -782,9 +665,9 @@ const projects = [
             ],
           },
           stats: [
-            { v: "+45%", l: { pt: "de engajamento com a landing page de Auto.", en: "engagement with the Auto landing page." } },
-            { v: "+111%", l: { pt: "de engajamento com a landing page de Home Equity.", en: "engagement with the Home Equity landing page." } },
-            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "na conversão que vem da homepage para Auto, de novembro de 2024 a abril de 2025.", en: "conversion from the homepage to Auto, from November 2024 to April 2025." } },
+            { v: "+45%", l: { pt: "de engajamento com a landing page de Auto", en: "engagement with the Auto landing page" } },
+            { v: "+111%", l: { pt: "de engajamento com a landing page de Home Equity", en: "engagement with the Home Equity landing page" } },
+            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "na conversão da homepage para Auto", en: "conversion from the homepage to Auto" }, d: { pt: "Novembro de 2024 a abril de 2025", en: "November 2024 to April 2025" } },
           ],
         },
         {
@@ -823,7 +706,7 @@ const projects = [
       ],
     },
   },
-  { id: "portal-parceiro", file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, coverVideo: PORTAL_DASHBOARD_VIDEO, coverVideoStart: "portal-capa-inicio.jpg", coverVideoStill: PORTAL_DASHBOARD_POSTER, thumb: PARTNER2_THUMB,
+  { id: "portal-parceiro", big: { v: "+23 p.p.", l: { pt: "de conversão de leads", en: "lead conversion" } }, file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, coverVideo: PORTAL_DASHBOARD_VIDEO, coverVideoStart: "portal-capa-inicio.jpg", coverVideoStill: PORTAL_DASHBOARD_POSTER, thumb: PARTNER2_THUMB,
     title: { pt: "Portal do Parceiro", en: "Partner Portal" },
     desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas, para o parceiro depender menos dos executivos e resolver mais coisas sozinho.", en: "Discovery and redesign of Creditas' Partner Portal, so partners rely less on account executives and get more done on their own." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
@@ -856,6 +739,8 @@ const projects = [
             ],
           },
         },
+        { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal em funcionamento.", en: "The Portal prototype in action." } },
+        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
         {
           num: "02",
           title: { pt: "Objetivos do discovery", en: "Discovery goals" },
@@ -943,8 +828,8 @@ const projects = [
             ],
           },
           stats: [
-            { v: "+23 p.p.", l: { pt: "de conversão no funil de lead (60,8% → 83,8%).", en: "in lead funnel conversion (60.8% → 83.8%)." } },
-            { v: "31 → 19", l: { pt: "campos no formulário.", en: "fields in the form." } },
+            { v: "+23 p.p.", l: { pt: "de conversão no funil de lead", en: "in lead funnel conversion" }, d: { pt: "De 60,8% para 83,8%", en: "From 60.8% to 83.8%" } },
+            { v: "−12", l: { pt: "campos no formulário", en: "fields in the form" }, d: { pt: "De 31 para 19", en: "From 31 to 19" } },
           ],
           items: [
             { title: { pt: "Formulário em uma página", en: "One-page form" }, desc: { pt: "O fluxo passou a caber em uma única página, com 19 campos em vez de 31. A conversão foi de 60,8% para 83,8%.", en: "The flow now fits on a single page, with 19 fields instead of 31. Conversion went from 60.8% to 83.8%." } },
@@ -954,6 +839,10 @@ const projects = [
             { title: { pt: "Detalhe da proposta", en: "Proposal detail" }, desc: { pt: "Mostra em que etapa a proposta está e o que falta para ela avançar.", en: "Shows which stage the proposal is in and what it still needs to move forward." } },
           ],
         },
+        { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
+        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
+        { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
+        { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
         {
           num: "07",
           title: { pt: "UI kit", en: "UI kit" },
@@ -974,12 +863,6 @@ const projects = [
         { isImage: true, src: UI_KIT_IMGS.fundamentos, zoomable: true, caption: { pt: "Fundamentos do UI kit: cores por função, tipografia e ícones.", en: "UI kit foundations: colors by role, typography, and icons." } },
         { isImage: true, src: UI_KIT_IMGS.componentes, zoomable: true, caption: { pt: "Componentes e estados: campos, seleção, botões, envio de arquivo, tags de status, avisos, notificações e tabela.", en: "Components and states: fields, selection, buttons, file upload, status tags, toasts, notifications, and table." } },
         { isImage: true, src: UI_KIT_IMGS.padroes, zoomable: true, caption: { pt: "Padrões do Portal: navegação por papel, andamento da proposta, card de proposta e painéis de dados.", en: "Portal patterns: navigation by role, proposal progress, proposal card, and data panels." } },
-        { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal em funcionamento.", en: "The Portal prototype in action." } },
-        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
-        { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
-        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
-        { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
-        { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
         {
           num: "08",
           title: { pt: "Próximos passos", en: "Next steps" },
@@ -1034,7 +917,7 @@ const projects = [
       ],
     },
   },
-  { id: "nav-saude", file: "nav-saude.app", company: "Dasa", year: "2020", isProtected: false, coverImage: NAVSAUDE_COVER_IMAGE, thumb: NAVSAUDE_THUMB,
+  { id: "nav-saude", big: { v: { pt: "4,9", en: "4.9" }, l: { pt: "na App Store hoje", en: "on the App Store today" } }, file: "nav-saude.app", company: "Dasa", year: "2020", isProtected: false, coverImage: NAVSAUDE_COVER_IMAGE, thumb: NAVSAUDE_THUMB,
     title: { pt: "Nav Saúde", en: "Nav Saúde" },
     desc: { pt: "Discovery e MVP de uma plataforma de agendamento e compra de vacinas para a Dasa.", en: "Discovery and MVP for a vaccine scheduling and purchasing platform for Dasa." },
     industry: { pt: "Saúde", en: "Health" },
@@ -1067,6 +950,9 @@ const projects = [
             { title: { pt: "Solução para agora e para depois", en: "A solution for now and for later" }, desc: { pt: "Definir algo que servisse ao momento do produto e também à visão de futuro.", en: "Define something that fit both the product's current moment and its future vision." } },
           ],
         },
+        { isImage: true, src: NAVSAUDE_SCREENS.vacinas, zoomable: true, caption: { pt: "Escolha das vacinas: convite na home, filtro por idade e mais de uma vacina no mesmo agendamento.", en: "Choosing vaccines: a prompt on the home screen, an age filter, and more than one vaccine in the same booking." } },
+        { isImage: true, src: NAVSAUDE_SCREENS.unidade, zoomable: true, caption: { pt: "Unidade, data e horário: busca por endereço, preço por laboratório e horários de cada vacina.", en: "Unit, date, and time: address search, price per lab, and time slots for each vaccine." } },
+        { isImage: true, src: NAVSAUDE_SCREENS.confirmacao, zoomable: true, caption: { pt: "Resumo, confirmação e o agendamento em destaque na home.", en: "Summary, confirmation, and the booking featured on the home screen." } },
         {
           num: "02",
           title: { pt: "Processo", en: "Process" },
@@ -1084,7 +970,26 @@ const projects = [
             { title: { pt: "Consolidação", en: "Consolidation" }, desc: { pt: "Juntamos o que aprendemos sobre os usuários e os problemas da operação, definimos as soluções futuras e o que caberia naquele momento.", en: "We brought together what we learned about users and operational problems, then defined the future solutions and what would fit at that moment." } },
           ],
         },
-        { isImage: true, src: NAVSAUDE_VACCOV_IMG, centered: true, width: 1999, caption: { pt: "Cobertura vacinal em capitais brasileiras, de 2012 a 2020. No último ano, o total caiu 34% em relação a 2019.", en: "Vaccination coverage in Brazilian state capitals, from 2012 to 2020. In the last year, the total fell 34% compared with 2019." } },
+        {
+          isHeat: true,
+          years: [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020],
+          rows: [
+            ["Fortaleza", 74.98, 70.09, 91.78, 109.68, 60.79, 76.44, 94.60, 72.87, 53.92],
+            ["Recife", 81.80, 64.54, 82.72, 98.60, 47.64, 83.00, 73.18, 62.38, 46.17],
+            ["Salvador", 76.86, 69.61, 81.90, 97.97, 46.73, 74.45, 67.87, 64.10, 42.02],
+            ["Rio de Janeiro", 73.42, 70.62, 84.49, 97.55, 47.54, 86.17, 76.10, 61.72, 48.35],
+            ["São Paulo", 73.93, 72.69, 85.60, 95.42, 36.71, 69.46, 81.42, 73.80, 49.66],
+            ["Curitiba", 72.05, 69.83, 80.61, 88.67, 47.19, 73.03, 77.36, 74.51, 51.70],
+            ["Florianópolis", 75.77, 61.02, 79.51, 85.48, 52.00, 44.19, 47.63, 60.56, 26.73],
+            ["Campo Grande", 84.44, 72.60, 83.31, 103.40, 61.09, 93.17, 108.18, 102.73, 54.52],
+            ["Cuiabá", 74.40, 67.60, 84.43, 92.74, 51.10, 79.28, 66.00, 71.45, 52.31],
+            ["Goiânia", 78.92, 70.00, 84.70, 88.19, 42.77, 67.88, 74.21, 59.70, 37.05],
+            ["Brasília", 64.84, 85.83, 89.33, 71.55, 75.28, 74.89, 82.22, 78.13, 62.39],
+            ["Total", 77.32, 73.29, 86.31, 95.07, 50.44, 72.93, 77.13, 71.92, 47.50],
+          ],
+          title: { pt: "Cobertura vacinal nas capitais, em %", en: "Vaccination coverage in state capitals, in %" },
+          caption: { pt: "Em 2020, a cobertura caiu nas 11 capitais. No total, foi 34% menor que em 2019. Valores acima de 100% aparecem quando as doses aplicadas passam da população estimada.", en: "In 2020, coverage fell in all 11 capitals. Overall, it was 34% lower than in 2019. Values above 100% appear when the doses given exceed the estimated population." },
+        },
         {
           num: "03",
           title: { pt: "Pesquisa: vacinas no Brasil", en: "Research: vaccines in Brazil" },
@@ -1139,7 +1044,23 @@ const projects = [
             { title: { pt: "Pagamento flexível", en: "Flexible payment" }, desc: { pt: "Pagar na hora, no local, ou antes, online.", en: "Pay on site or in advance, online." } },
           ],
         },
-        { isImage: true, src: NAVSAUDE_BENCHMATRIX_IMG, centered: true, width: 1734, caption: { pt: "Matriz de benchmark com as features de cada player de vacinação.", en: "Benchmark matrix with the features of each vaccination player." } },
+        {
+          isMatrix: true,
+          heads: [{ pt: "Agendamento online (nós)", en: "Online scheduling (us)" }, "Beep", { pt: "E-commerce de vacinas", en: "Vaccine e-commerce" }, "Sabin", "Hermes Pardini", "isalab"],
+          rows: [
+            [{ pt: "Vacinação em casa", en: "At-home vaccination" }, ["yes"], ["yes"], ["part", { pt: "Em desenvolvimento", en: "In development" }], ["yes"], ["yes"], ["yes"]],
+            [{ pt: "Vacinação no laboratório", en: "Vaccination at the lab" }, ["yes"], ["no"], ["yes"], ["yes"], ["yes"], ["no"]],
+            [{ pt: "App e web", en: "App and web" }, ["no", { pt: "Só web", en: "Web only" }], ["yes"], ["no", { pt: "Só web", en: "Web only" }], ["no", { pt: "Só web", en: "Web only" }], ["no"], ["no", { pt: "Só web", en: "Web only" }]],
+            [{ pt: "Calendário de vacinação", en: "Vaccination calendar" }, ["no"], ["yes", { pt: "Avisa se está em dia", en: "Tells you if you're up to date" }], ["no"], ["yes", { pt: "Em texto corrido", en: "As plain text" }], ["yes", { pt: "Cartilha para baixar", en: "Booklet to download" }], ["no"]],
+            [{ pt: "Compra por categoria", en: "Purchase by category" }, ["no"], ["yes"], ["yes"], ["yes"], ["yes"], ["no"]],
+            [{ pt: "Kit de vacinas", en: "Vaccine kits" }, ["part", { pt: "Combos pouco claros", en: "Unclear bundles" }], ["yes", { pt: "Pacotes por idade", en: "Packs by age" }], ["no"], ["no"], ["no"], ["no"]],
+            [{ pt: "Escolha de data e horário", en: "Choice of date and time" }, ["yes"], ["yes"], ["part", { pt: "Só o dia", en: "Day only" }], ["no"], ["no"], ["yes"]],
+            [{ pt: "Compra para outra pessoa", en: "Buying for someone else" }, ["no"], ["yes", { pt: "Cria outro perfil", en: "Creates another profile" }], ["yes"], ["no"], ["no"], ["no"]],
+            [{ pt: "Pagamento online", en: "Online payment" }, ["no", { pt: "Só no local", en: "On site only" }], ["yes"], ["yes"], ["yes"], ["yes", { pt: "Ou no local", en: "Or on site" }], ["yes", { pt: "Ou na coleta", en: "Or at collection" }]],
+          ],
+          title: { pt: "O que cada player oferecia em 2020", en: "What each player offered in 2020" },
+          caption: { pt: "O Beep cobria quase tudo. No nosso agendamento faltavam app, calendário, compra por categoria e compra para outra pessoa.", en: "Beep covered almost everything. Our scheduling lacked an app, a calendar, purchase by category, and buying for someone else." },
+        },
         {
           num: "06",
           title: { pt: "Nosso usuário", en: "Our user" },
@@ -1169,8 +1090,8 @@ const projects = [
             ],
           },
           stats: [
-            { v: "45%", l: { pt: "dizem ser fundamental ter clareza de quais vacinas tomar antes de comprar.", en: "say it's essential to be clear on which vaccines to take before buying." } },
-            { v: "25%", l: { pt: "garantem estar com a vacina em dia.", en: "are sure their vaccines are up to date." } },
+            { v: "45%", l: { pt: "querem clareza de quais vacinas tomar antes de comprar", en: "want to be clear on which vaccines to take before buying" } },
+            { v: "25%", l: { pt: "garantem estar com a vacina em dia", en: "are sure their vaccines are up to date" } },
           ],
           items: [
             { title: { pt: "Conscientização", en: "Awareness" }, desc: { pt: "Sem saber quais vacinas são indicadas em cada momento, fica difícil decidir a compra.", en: "Without knowing which vaccines are indicated at each moment, it's hard to decide what to buy." } },
@@ -1178,9 +1099,6 @@ const projects = [
             { title: { pt: "Segurança", en: "Safety" }, desc: { pt: "Na pandemia, havia receio de ir ao laboratório sem necessidade e dúvida se a vacina indicada era mesmo a certa.", en: "During the pandemic, people were wary of visiting a lab unnecessarily and unsure whether the vaccine indicated was really the right one." } },
           ],
         },
-        { isImage: true, src: NAVSAUDE_SCREENS.vacinas, zoomable: true, caption: { pt: "Escolha das vacinas: convite na home, filtro por idade e mais de uma vacina no mesmo agendamento.", en: "Choosing vaccines: a prompt on the home screen, an age filter, and more than one vaccine in the same booking." } },
-        { isImage: true, src: NAVSAUDE_SCREENS.unidade, zoomable: true, caption: { pt: "Unidade, data e horário: busca por endereço, preço por laboratório e horários de cada vacina.", en: "Unit, date, and time: address search, price per lab, and time slots for each vaccine." } },
-        { isImage: true, src: NAVSAUDE_SCREENS.confirmacao, zoomable: true, caption: { pt: "Resumo, confirmação e o agendamento em destaque na home.", en: "Summary, confirmation, and the booking featured on the home screen." } },
         {
           num: "08",
           title: { pt: "Features do MVP", en: "MVP features" },
@@ -1217,8 +1135,8 @@ const projects = [
             ],
           },
           stats: [
-            { v: { pt: "4,9", en: "4.9" }, l: { pt: "de 5: a nota do Nav Dasa na App Store do Brasil (dezembro de 2026).", en: "Nav Dasa's rating on the Brazilian App Store, out of 5 (December 2026)." } },
-            { v: { pt: "31 mil", en: "31K" }, l: { pt: "avaliações na App Store do Brasil.", en: "ratings on the Brazilian App Store." } },
+            { v: { pt: "4,9", en: "4.9" }, l: { pt: "é a nota do Nav Dasa na App Store do Brasil", en: "is Nav Dasa's rating on the Brazilian App Store" }, d: { pt: "De 0 a 5, em dezembro de 2026", en: "Out of 5, in December 2026" } },
+            { v: { pt: "31 mil", en: "31K" }, l: { pt: "avaliações na App Store do Brasil", en: "ratings on the Brazilian App Store" }, d: { pt: "Em dezembro de 2026", en: "In December 2026" } },
           ],
         },
         {
@@ -1375,7 +1293,9 @@ function renderProjectsGrid() {
               <span style="font:500 15px/1.4 'Inter',sans-serif; letter-spacing:-.03em; opacity:.85">${p.desc[lang]}</span>
             </span>
             <span style="display:flex; justify-content:space-between; align-items:center; gap:12px">
-              <span style="font:600 13px/1.2 'Inter',sans-serif; letter-spacing:-.02em; opacity:.85">${co(p)} · ${p.year}</span>
+              ${p.big
+                ? `<span style="display:flex; align-items:baseline; gap:10px; flex-wrap:wrap"><b style="font:600 28px/1 'Inter',sans-serif; letter-spacing:-.05em">${typeof p.big.v === "object" ? p.big.v[lang] : p.big.v}</b><span style="font:500 14px/1.2 'Inter',sans-serif; letter-spacing:-.02em">${p.big.l[lang]}</span></span>`
+                : `<span style="font:600 13px/1.2 'Inter',sans-serif; letter-spacing:-.02em; opacity:.85">${co(p)} · ${p.year}</span>`}
               <span class="go" aria-hidden="true">${arrow}</span>
             </span>
           </span>
@@ -1539,7 +1459,6 @@ function csSection(s) {
 
   if (s.isDirection) {
     const D = dict[lang];
-    const li = (arr) => `<ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px">${arr.map((x) => `<li class="txt soft" style="display:grid; grid-template-columns:14px 1fr; gap:10px"><span aria-hidden="true" style="width:7px; height:7px; border-radius:99px; background:var(--ink); margin-top:8px"></span><span>${x}</span></li>`).join("")}</ul>`;
     return `
       <div ${s.anchor ? `id="${s.anchor}"` : ""} class="mb-20 pb-4">
         <div data-reveal style="display:flex; align-items:center; gap:12px; flex-wrap:wrap" class="mb-4">
@@ -1563,38 +1482,7 @@ function csSection(s) {
         <div data-reveal style="margin-top:56px; display:flex; flex-direction:column; gap:14px">
           <p class="text-[16px] text-[var(--muted)] leading-relaxed">${s.concept[lang]}</p>
           <p class="txt"><b>${D.d_best}:</b> <span class="soft">${s.bestFor[lang]}</span></p>
-        </div>
-
-        <div data-reveal class="cols2" style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:36px">
-          <div><p class="lbl mb-4">${D.d_why}</p>${li(s.strengths[lang])}</div>
-          <div><p class="lbl mb-4">${D.d_asks}</p>${li(s.asks[lang])}</div>
-        </div>
-
-        <div data-reveal style="margin-top:36px; padding:28px; border-radius:16px; background:var(--ink); color:#fff">
-          <p style="margin:0; font:600 12px/1 'Inter',sans-serif; letter-spacing:-.01em; color:var(--pop)">${D.d_ns}</p>
-          <p style="margin:12px 0 0; font:600 clamp(22px,2.2vw,28px)/1.2 'Inter',sans-serif; letter-spacing:-.04em">${s.ns[lang]}</p>
-          <p style="margin:10px 0 0; font:400 15px/1.5 'Inter',sans-serif; color:rgba(255,255,255,.7)">${s.nsWhy[lang]}</p>
-        </div>
-
-        <div data-reveal style="margin-top:28px">
-          <p class="lbl mb-4">${D.d_metrics}</p>
-          <div style="border-radius:16px; overflow:hidden; background:#fff">
-            <table style="width:100%; border-collapse:collapse; font:400 15px/1.4 'Inter',sans-serif; letter-spacing:-.02em">
-              <thead><tr style="text-align:left; color:rgba(10,10,10,.5); font-size:13px"><th style="padding:14px 18px; font-weight:600">${D.d_col_metric}</th><th style="padding:14px 18px; font-weight:600">${D.d_col_how}</th><th style="padding:14px 18px; font-weight:600; white-space:nowrap">${D.d_col_target}</th></tr></thead>
-              <tbody>${s.kpis.map((k) => `<tr style="border-top:1px solid rgba(10,10,10,.08)"><td style="padding:14px 18px; font-weight:600">${T(k[0])}</td><td style="padding:14px 18px; color:rgba(10,10,10,.62)">${T(k[1])}</td><td style="padding:14px 18px; font-weight:600; white-space:nowrap">${T(k[2])}</td></tr>`).join("")}</tbody>
-            </table>
-          </div>
-        </div>
-
-        <div data-reveal class="cols2" style="display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:28px">
-          <div><p class="lbl mb-4">${D.d_guards}</p>${li(s.guards[lang])}</div>
-          <div><p class="lbl mb-4">${D.d_measure}</p><p class="txt soft">${s.measure[lang]}</p></div>
-        </div>
-
-        <div data-reveal class="card" style="margin-top:28px">
-          <p class="lbl mb-3">${D.d_profit}</p>
-          <p class="txt" style="font-size:17px">${s.profit[lang]}</p>
-          <p class="txt mute" style="margin-top:8px; font-size:14px">${s.formula[lang]}</p>
+          <p class="txt"><b>${D.d_asks}:</b> <span class="soft">${s.asks[lang].join(" ")}</span></p>
         </div>
       </div>
     `;
@@ -1613,6 +1501,59 @@ function csSection(s) {
             </table>
           </div>
           <p class="txt mute" style="font-size:14px; margin-top:14px">${s.note[lang]}</p>
+        </div>
+      </div>
+    `;
+  }
+
+  if (s.isHeat) {
+    const num = (n) => Math.round(n).toLocaleString(lang === "pt" ? "pt-BR" : "en-US");
+    const exact = (n) => n.toLocaleString(lang === "pt" ? "pt-BR" : "en-US", { minimumFractionDigits: 2 }) + "%";
+    const tint = (n) => {
+      const a = Math.min(1, Math.max(0, (n - 25) / 75));
+      return `background:rgba(11,26,19,${(0.04 + (1 - a) * 0.62).toFixed(2)}); color:${a < 0.15 ? "#fff" : "#0A0A0A"};`;
+    };
+    return `
+      <div data-reveal class="mb-20">
+        <div ${WIDE}>
+          <p class="text-[16px] font-medium mb-3">${s.title[lang]}</p>
+          <div class="dtable" tabindex="0" role="region" aria-label="${s.title[lang]}">
+            <table>
+              <thead><tr><th scope="col">Capital</th>${s.years.map((y) => `<th scope="col">${y}</th>`).join("")}<th scope="col">2020 x 2019</th></tr></thead>
+              <tbody>${s.rows.map((r) => {
+                const v = r.slice(1);
+                const diff = Math.round((v[8] / v[7] - 1) * 100);
+                return `<tr${r[0] === "Total" ? ' class="total"' : ""}><th scope="row">${r[0]}</th>${v.map((n) => `<td title="${exact(n)}" style="${tint(n)}">${num(n)}</td>`).join("")}<td class="diff">${diff < 0 ? "−" : "+"}${Math.abs(diff)}%</td></tr>`;
+              }).join("")}</tbody>
+            </table>
+          </div>
+          <p class="italic text-[16px] text-[var(--muted)] mt-3">${s.caption[lang]}</p>
+        </div>
+      </div>
+    `;
+  }
+
+  if (s.isMatrix) {
+    const names = lang === "pt" ? { yes: "Tem", part: "Em parte", no: "Não tem" } : { yes: "Yes", part: "Partly", no: "No" };
+    const icon = {
+      yes: '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#1F7A4D"/><path d="M5.8 10.3l2.8 2.8 5.6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      part: '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="#8A5A00" stroke-width="2"/><path d="M10 1a9 9 0 010 18z" fill="#8A5A00"/></svg>',
+      no: '<svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="rgba(10,10,10,.3)" stroke-width="2"/><path d="M6.5 10h7" stroke="rgba(10,10,10,.5)" stroke-width="2" stroke-linecap="round"/></svg>',
+    };
+    return `
+      <div data-reveal class="mb-20">
+        <div ${WIDE}>
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px" class="mb-3">
+            <p class="text-[16px] font-medium">${s.title[lang]}</p>
+            <p style="display:flex; gap:16px; font-size:14px">${["yes", "part", "no"].map((k) => `<span style="display:inline-flex; align-items:center; gap:6px">${icon[k]}${names[k]}</span>`).join("")}</p>
+          </div>
+          <div class="dtable matrix" tabindex="0" role="region" aria-label="${s.title[lang]}">
+            <table>
+              <thead><tr><th scope="col"><span class="sr-only">${lang === "pt" ? "Funcionalidade" : "Feature"}</span></th>${s.heads.map((h) => `<th scope="col">${T(h)}</th>`).join("")}</tr></thead>
+              <tbody>${s.rows.map((r) => `<tr><th scope="row">${r[0][lang]}</th>${r.slice(1).map((c) => `<td><span class="cell">${icon[c[0]]}<span class="sr-only">${names[c[0]]}</span>${c[1] ? `<small>${c[1][lang]}</small>` : ""}</span></td>`).join("")}</tr>`).join("")}</tbody>
+            </table>
+          </div>
+          <p class="italic text-[16px] text-[var(--muted)] mt-3">${s.caption[lang]}</p>
         </div>
       </div>
     `;
@@ -1806,13 +1747,14 @@ function csSection(s) {
 
   if (s.stats) {
     extra += `
-      <div class="grid grid-cols-2 gap-4 mb-[24px]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 mt-8 mb-[32px]">
         ${s.stats
           .map(
             (st) => `
           <div>
             <p style="font:600 clamp(40px,4vw,56px)/1 'Inter',sans-serif; letter-spacing:-.06em">${typeof st.v === "object" ? st.v[lang] : st.v}</p>
-            <p class="text-[14px] text-[var(--muted)] mt-1">${st.l[lang]}</p>
+            <p class="text-[16px] mt-2" style="line-height:1.35">${st.l[lang]}</p>
+            ${st.d ? `<p class="text-[14px] text-[var(--muted)] mt-1">${st.d[lang]}</p>` : ""}
           </div>`
           )
           .join("")}

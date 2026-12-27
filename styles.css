@@ -219,3 +219,23 @@ html::-webkit-scrollbar-thumb, html *::-webkit-scrollbar-thumb { background-colo
 }
 
 .a{fill:#000e40}
+
+/* tabelas de dados dos cases */
+.dtable { overflow-x: auto; border-radius: 16px; background: #fff; }
+.dtable table { width: 100%; min-width: 860px; border-collapse: separate; border-spacing: 2px; padding: 8px; font: 400 15px/1.3 'Inter', sans-serif; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.dtable th { font-weight: 600; font-size: 14px; }
+.dtable thead th { padding: 10px 8px; text-align: center; }
+.dtable tbody th, .dtable thead th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; padding: 8px 12px; text-align: left; white-space: nowrap; }
+.dtable td { padding: 10px 8px; text-align: center; border-radius: 6px; }
+.dtable .diff { font-weight: 600; }
+.dtable .total th, .dtable .total td { font-weight: 700; }
+.dtable:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.dtable.matrix table { border-collapse: collapse; padding: 0; }
+.dtable.matrix td, .dtable.matrix th { border-radius: 0; padding: 14px 12px; vertical-align: top; }
+.dtable.matrix thead th { text-align: left; }
+.dtable.matrix td { text-align: left; }
+.dtable.matrix tbody tr { border-top: 1px solid rgba(10,10,10,.08); }
+.dtable.matrix thead th:nth-child(2), .dtable.matrix td:nth-child(2) { background: rgba(10,10,10,.04); }
+.dtable .cell { display: flex; flex-direction: column; gap: 6px; }
+.dtable small { font-size: 13px; line-height: 1.3; color: rgba(10,10,10,.65); }
+@media (max-width: 640px) { .dtable tbody th, .dtable thead th:first-child { white-space: normal; max-width: 132px; min-width: 116px; } }
