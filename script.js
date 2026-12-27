@@ -129,7 +129,7 @@ const dict = {
   },
 };
 
-const TUTOR_COVER_IMAGE = "tutor-capa-mockup.jpg";
+const TUTOR_COVER_IMAGE = "tutor-capa-mockup-v2.jpg";
 
 const IMG1 = "tutor-antes.jpg";
 const IMG2 = "tutor-onboarding.jpg";
@@ -178,7 +178,7 @@ const AURELIA_COVER_IMAGE = "img-38.jpg";
 const AURELIA_THUMB = "img-36.jpg";
 const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.jpg", "img-29.jpg", "img-30.jpg", "img-31.jpg", "img-32.jpg", "img-33.jpg"];
 const projects = [
-  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mockup-mobile.jpg", homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
+  { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mockup-mobile-v2.jpg", homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
     desc: { pt: "O engajamento era baixo. Descobri que o aluno se perdia antes de chegar ao Tutor, e mudamos o convite.", en: "Engagement was low. I found that students got lost before reaching the Tutor, and we changed the invitation." },
     cs: {
