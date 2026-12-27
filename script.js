@@ -1072,7 +1072,7 @@ const projects = [
           },
           findings: [
             { title: { pt: "Qual vacina tomar?", en: "Which vaccine should I take?" }, desc: { pt: "A vacina certa depende da idade, e muita gente não sabe que precisa se imunizar em todas as fases da vida, inclusive entre a infância e a terceira idade.", en: "The right vaccine depends on age, and many people don't know they need immunization at every stage of life, including the years between childhood and old age." }, verdict: { pt: "Falta de clareza", en: "Lack of clarity" } },
-            { title: { pt: "Calendário de vacinação complexo", en: "A complex vaccination calendar" }, desc: { pt: "Metade dos brasileiros não verifica a própria carteirinha. Isso só muda quando alguém lembra, um médico pede ou aparece um surto, uma epidemia ou uma pandemia.", en: "Half of Brazilians don't check their own vaccination card. That only changes when someone reminds them, a doctor asks for it, or there is an outbreak, epidemic, or pandemic." }, verdict: { pt: "Baixo acompanhamento", en: "Low follow-through" } },
+            { title: { pt: "Calendário de vacinação complexo", en: "A complex vaccination calendar" }, desc: { pt: "Metade dos brasileiros não verifica se a carteirinha está em dia, e uma em cada cinco pessoas só pensa nisso quando o médico pede ou em epidemias e pandemias. Fonte: IBOPE Inteligência para a Pfizer, 2020.", en: "Half of Brazilians don't check whether their vaccination card is up to date, and one in five only thinks about it when a doctor asks or during epidemics and pandemics. Source: IBOPE Inteligência for Pfizer, 2020." }, verdict: { pt: "Baixo acompanhamento", en: "Low follow-through" } },
             { title: { pt: "Falsa sensação de segurança", en: "A false sense of safety" }, desc: { pt: "Como doenças, epidemias e surtos deixaram de ser visíveis no dia a dia, parte da população não vê motivo para se vacinar.", en: "Since diseases, epidemics, and outbreaks are no longer visible in everyday life, part of the population sees no reason to get vaccinated." }, verdict: { pt: "Baixa percepção de risco", en: "Low risk perception" } },
           ],
         },
@@ -1178,6 +1178,34 @@ const projects = [
             { title: { pt: "Compartilhar", en: "Share" }, desc: { pt: "Envia os detalhes do agendamento para outra pessoa.", en: "Sends the booking details to someone else." } },
             { title: { pt: "Card na home", en: "Card on the home screen" }, desc: { pt: "Mantém o próximo agendamento visível na home.", en: "Keeps the next booking visible on the home screen." } },
           ],
+        },
+        {
+          num: "09",
+          title: { pt: "Resultado", en: "Outcome" },
+          body: {
+            pt: [
+              "O MVP foi lançado, e o aplicativo continua no ar. Hoje o Nav Dasa também reúne exames e consultas, e marcar vacinas segue entre as funções.",
+            ],
+            en: [
+              "The MVP launched, and the app is still live. Nav Dasa now also covers exams and medical appointments, and scheduling vaccines is still one of its features.",
+            ],
+          },
+          stats: [
+            { v: { pt: "4,9", en: "4.9" }, l: { pt: "de 5: a nota do Nav Dasa na App Store do Brasil (dezembro de 2026).", en: "Nav Dasa's rating on the Brazilian App Store, out of 5 (December 2026)." } },
+            { v: { pt: "31 mil", en: "31K" }, l: { pt: "avaliações na App Store do Brasil.", en: "ratings on the Brazilian App Store." } },
+          ],
+        },
+        {
+          num: "10",
+          title: { pt: "Meu papel", en: "My role" },
+          body: {
+            pt: [
+              "Fui Staff Product Designer do Nav Saúde desde a concepção do produto até o pós-lançamento. Atuei na pesquisa, na definição do MVP e no desenho do fluxo de agendamento.",
+            ],
+            en: [
+              "I was the Staff Product Designer on Nav Saúde from the product's conception through post-launch. I worked on the research, the MVP definition, and the design of the scheduling flow.",
+            ],
+          },
         },
       ],
     },
@@ -1757,7 +1785,7 @@ function csSection(s) {
           .map(
             (st) => `
           <div>
-            <p style="font:600 clamp(40px,4vw,56px)/1 'Inter',sans-serif; letter-spacing:-.06em">${st.v}</p>
+            <p style="font:600 clamp(40px,4vw,56px)/1 'Inter',sans-serif; letter-spacing:-.06em">${typeof st.v === "object" ? st.v[lang] : st.v}</p>
             <p class="text-[14px] text-[var(--muted)] mt-1">${st.l[lang]}</p>
           </div>`
           )
