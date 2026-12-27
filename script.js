@@ -1092,13 +1092,14 @@ function csSection(s) {
   }
 
   if (s.isPrototypes) {
+    const one = s.protos.length === 1; // um só protótipo: segue a coluna do texto
     return `
       <div id="prototypes" data-reveal class="mb-10 pb-10 last:mb-0 last:pb-0">
         <p class="lbl mb-4">(${s.num})</p>
         <h3 class="h3 mb-4" style="font-size:clamp(26px,2.6vw,36px)">${s.title[lang]}</h3>
         ${s.body[lang].map((p) => `<p class="text-[16px] text-[var(--muted)] leading-relaxed mb-3">${p}</p>`).join("")}
-        <div ${BREAKOUT}>
-          <ul class="wrap" style="list-style:none; margin-top:32px; display:grid; grid-template-columns:${s.protos.length === 1 ? "minmax(0, 560px)" : "repeat(auto-fit, minmax(280px, 1fr))"}; gap:20px">
+        <div ${one ? "" : BREAKOUT}>
+          <ul class="${one ? "" : "wrap"}" style="list-style:none; ${one ? "padding:0; margin:32px 0 0" : "margin-top:32px"}; display:grid; grid-template-columns:${one ? "minmax(0, 1fr)" : "repeat(auto-fit, minmax(280px, 1fr))"}; gap:20px">
             ${s.protos.map((p) => `
               <li class="card" style="display:flex; flex-direction:column; gap:16px; padding:16px">
                 <a href="${protoUrl(p.i)}" target="_blank" rel="noopener" style="display:block; border-radius:12px; overflow:hidden" aria-label="${dict[lang].proto_open}: ${p.name[lang]}">
@@ -1114,7 +1115,7 @@ function csSection(s) {
                 <div style="padding:0 8px 8px; margin-top:auto">${protoButton(p.i)}</div>
               </li>`).join("")}
           </ul>
-          <p class="wrap txt mute" style="font-size:13px; margin-top:14px">${dict[lang].proto_note}</p>
+          <p class="${one ? "" : "wrap "}txt mute" style="font-size:13px; margin-top:14px">${dict[lang].proto_note}</p>
         </div>
       </div>
     `;
