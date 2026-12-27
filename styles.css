@@ -239,3 +239,16 @@ html::-webkit-scrollbar-thumb, html *::-webkit-scrollbar-thumb { background-colo
 .dtable .cell { display: flex; flex-direction: column; gap: 6px; }
 .dtable small { font-size: 13px; line-height: 1.3; color: rgba(10,10,10,.65); }
 @media (max-width: 640px) { .dtable tbody th, .dtable thead th:first-child { white-space: normal; max-width: 132px; min-width: 116px; } }
+
+/* contribuição e decisões nos cases */
+.role { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; padding: 24px; border-radius: 16px; background: #fff; }
+.role ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.role li { font-size: 16px; line-height: 1.5; }
+.decisions { list-style: none; margin: 0; padding: 0; }
+.decisions li { display: grid; grid-template-columns: 44px 1fr; gap: 8px; padding: 24px 0; border-top: 1px solid var(--hairline); }
+.decisions li:first-child { border-top: 0; padding-top: 8px; }
+.decisions .dn { font: 600 28px/1.15 'Inter', sans-serif; letter-spacing: -.05em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.decisions h4 { margin: 0 0 10px; font: 600 22px/1.25 'Inter', sans-serif; letter-spacing: -.03em; text-wrap: balance; }
+.decisions p { margin: 0 0 6px; font-size: 16px; line-height: 1.55; color: var(--muted); }
+.decisions p b { font-weight: 600; color: var(--ink); }
+@media (max-width: 640px) { .role { grid-template-columns: 1fr; gap: 24px; padding: 20px; } .decisions li { grid-template-columns: 32px 1fr; } }

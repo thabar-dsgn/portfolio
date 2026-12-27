@@ -179,7 +179,7 @@ const ABOUT_GALLERY_IMAGES = ["img-25.jpg", "img-26.jpg", "img-27.jpg", "img-28.
 const projects = [
   { id: "tutor", big: { v: "+118%", l: { pt: "de conversão no Tutor", en: "conversion in the Tutor" } }, file: "tutor.app", company: "Hotmart", year: "2026", isProtected: false, gated: false, coverImage: TUTOR_COVER_IMAGE, coverImageMobile: "tutor-capa-mockup-mobile.jpg", homeImage: "tutor-home.jpg", coverPos: "50% 20%", thumb: TUTOR_THUMB,
     title: { pt: "Tutor IA", en: "Tutor AI" },
-    desc: { pt: "Redesign do assistente de IA do Hotmart Club: de chatbot de dúvidas a concierge do aluno.", en: "Redesigning Hotmart Club's AI assistant: from Q&A chatbot to the student's concierge." },
+    desc: { pt: "O engajamento era baixo. Descobri que o aluno se perdia antes de chegar ao Tutor, e mudamos o convite.", en: "Engagement was low. I found that students got lost before reaching the Tutor, and we changed the invitation." },
     cs: {
       eyebrow: { pt: "Case de Product Design · Hotmart Club · 2026", en: "Product Design Case · Hotmart Club · 2026" },
       title: { pt: "Tutor IA", en: "Tutor AI" },
@@ -193,112 +193,61 @@ const projects = [
       sections: [
         {
           num: "01",
-          title: { pt: "O que é o Tutor e onde eu entro", en: "What the Tutor is and where I came in" },
-          body: {
-            pt: [
-              "O Tutor é o guia com IA do Hotmart Club. Fica disponível 24 horas dentro da experiência de curso e adapta as trilhas de conhecimento ao objetivo de cada aluno.",
-              "Entrei no time para descobrir o motivo de um engajamento baixo. A primeira leitura era que a feature não engajava. Na pesquisa, vi que os alunos se perdiam na jornada antes de perceber o valor do produto, e esse diagnóstico guiou o resto do trabalho.",
-              "Cuidei dos dois lados do produto: a experiência do aluno durante o uso e a de configuração, feita pelo creator. Conduzi a pesquisa (sessões moderadas e não moderadas no Maze), defini a tese de design, desenhei as intervenções e acompanhei os resultados com dados e produto.",
-            ],
-            en: [
-              "The Tutor is Hotmart Club's AI guide. It is available 24 hours a day inside the course experience and adapts learning tracks to each student's goal.",
-              "I joined the team to find out why engagement was low. The first read was that the feature wasn't engaging. In the research, I saw that students were getting lost in the journey before they noticed the product's value, and that diagnosis guided the rest of the work.",
-              "I took care of both sides of the product: the student's experience while using it and the setup experience for creators. I ran the research (moderated and unmoderated sessions on Maze), defined the design thesis, designed the interventions, and tracked results with data and product.",
-            ],
-          },
+          title: { pt: "O desafio", en: "The challenge" },
+          body: { pt: ["O Tutor é o guia com IA do Hotmart Club. O engajamento era baixo, e a primeira leitura era que a feature não engajava. Entrei no time para descobrir o motivo."], en: ["The Tutor is Hotmart Club's AI guide. Engagement was low, and the first read was that the feature wasn't engaging. I joined the team to find out why."] },
+          role: { mine: [{ pt: "Conduzi a pesquisa, com sessões moderadas e não moderadas no Maze.", en: "I ran the research, with moderated and unmoderated sessions on Maze." }, { pt: "Defini a tese de design e desenhei as intervenções, para o aluno e para o creator.", en: "I defined the design thesis and designed the interventions, for students and creators." }], team: [{ pt: "Dados e produto: o experimento de março e o acompanhamento dos resultados.", en: "Data and product: the March experiment and tracking the results." }] },
         },
         { isImage: true, src: IMG1, caption: { pt: "Como era o fluxo do Tutor: uma ferramenta reativa, que respondia dúvidas sobre um curso específico.", en: "How the Tutor flow used to be: a reactive tool that answered questions about a specific course." } },
         {
           num: "02",
-          title: { pt: "O experimento que mudou as prioridades", en: "The experiment that changed our priorities" },
-          body: {
-            pt: [
-              "Em março de 2026, testamos se uma jornada guiada, com onboarding, anamnese e recomendação, aumentaria a recorrência e o engajamento com o Tutor. Foram cerca de 517 mil usuários por grupo durante 5 dias, com análise ITT.",
-            ],
-            en: [
-              "In March 2026, we tested whether a guided journey, with onboarding, intake, and recommendation, would increase recurrence and engagement with the Tutor. The test had about 517k users per group over 5 days, with ITT analysis.",
-            ],
-          },
+          title: { pt: "O que eu descobri", en: "What I found" },
+          body: { pt: ["O aluno se perdia na jornada antes de perceber o valor do produto. Em março de 2026, testamos uma jornada guiada com cerca de 517 mil usuários por grupo, durante 5 dias, com análise ITT."], en: ["Students were getting lost in the journey before they noticed the product's value. In March 2026, we tested a guided journey with about 517k users per group, over 5 days, with ITT analysis."] },
           findings: [
-            { title: { pt: "A jornada ativa, mas não retém", en: "The journey activates but doesn't retain" }, desc: { pt: "O engajamento orgânico subiu 4,6 p.p. entre novos usuários, mas a recorrência em D1, D3 e D7 quase não mudou com o teste (variação perto de 0 p.p.).", en: "Organic engagement rose 4.6 p.p. among new users, but D1, D3, and D7 recurrence barely changed with the test (a variation close to 0 p.p.)." }, verdict: { pt: "+4,6 p.p. de engajamento", en: "+4.6 p.p. engagement" } },
-            { title: { pt: "O gargalo vem antes da experiência", en: "The bottleneck comes before the experience" }, desc: { pt: "A maior perda acontecia antes de o aluno ver qualquer tela: 87,3% dos alunos aptos nunca clicaram na jornada.", en: "The biggest loss happened before students saw any screen: 87.3% of eligible students never clicked into the journey." }, verdict: { pt: "87,3% nunca clicam", en: "87.3% never click" } },
-            { title: { pt: "O sinal mais forte veio do creator", en: "The strongest signal came from the creator" }, desc: { pt: "Quando o creator divulgava o Tutor, o engajamento chegava a 4x. Isso apontava para um problema de distribuição.", en: "When the creator promoted the Tutor, engagement reached 4x. That pointed to a distribution problem." }, verdict: { pt: "4x com o creator", en: "4x with the creator" } },
+            { title: { pt: "A jornada ativa, mas não retém", en: "The journey activates but doesn't retain" }, desc: { pt: "O engajamento orgânico subiu entre novos usuários. A recorrência em D1, D3 e D7 quase não mudou.", en: "Organic engagement rose among new users. D1, D3, and D7 recurrence barely changed." }, verdict: { pt: "+4,6 p.p. de engajamento", en: "+4.6 p.p. engagement" } },
+            { title: { pt: "O gargalo vem antes da experiência", en: "The bottleneck comes before the experience" }, desc: { pt: "A maior perda acontecia antes de o aluno ver qualquer tela.", en: "The biggest loss happened before students saw any screen." }, verdict: { pt: "87,3% nunca clicam", en: "87.3% never click" } },
+            { title: { pt: "O sinal mais forte veio do creator", en: "The strongest signal came from the creator" }, desc: { pt: "Quando ele divulgava o Tutor, muito mais gente usava.", en: "When creators promoted the Tutor, far more people used it." }, verdict: { pt: "4x com o creator", en: "4x with the creator" } },
           ],
-          signal: { pt: "Com esses resultados, paramos de otimizar a experiência dentro do Tutor e fomos resolver o convite até ela, com o creator como principal canal.", en: "With these results, we stopped optimizing the experience inside the Tutor and went to fix the invitation to it, with the creator as the main channel." },
         },
         { isImage: true, src: IMG2, caption: { pt: "O Tutor depois da entrega do onboarding e da anamnese.", en: "The Tutor after the onboarding and intake release." } },
         {
           num: "03",
-          title: { pt: "A decisão de deixar a abertura cair", en: "The decision to let the open rate drop" },
-          body: {
-            pt: [
-              "Entre janeiro e abril, colocamos fricção de propósito no onboarding e na anamnese do Tutor, sabendo que a taxa de abertura ia cair. O time precisou aceitar ver esse número descer antes de o resultado aparecer.",
-            ],
-            en: [
-              "Between January and April, we added friction on purpose to the Tutor's onboarding and intake, knowing the open rate would fall. The team had to accept watching that number go down before the result showed up.",
-            ],
-          },
-          stats: [
-            { v: "+118%", l: { pt: "de conversão entre quem abre o Tutor", en: "conversion among people who open the Tutor" }, d: { pt: "De 12,7% para 27,7%", en: "From 12.7% to 27.7%" } },
-            { v: { pt: "+0,2", en: "+0.2" }, l: { pt: "pergunta por aluno", en: "questions per student" }, d: { pt: "De 5,0 para 5,2", en: "From 5.0 to 5.2" } },
-            { v: { pt: "−12,6 p.p.", en: "−12.6 p.p." }, l: { pt: "na taxa de abertura, a queda que já esperávamos", en: "in open rate, the drop we expected" }, d: { pt: "De 28,2% para 15,6%", en: "From 28.2% to 15.6%" } },
-            { v: { pt: "69,5%", en: "69.5%" }, l: { pt: "dos usuários voltam depois do primeiro contato", en: "of users come back after first contact" }, d: { pt: "Medido em abril de 2026", en: "Measured in April 2026" } },
+          title: { pt: "As decisões", en: "The decisions" },
+          body: { pt: [], en: [] },
+          decisions: [
+            { title: { pt: "Resolver o convite antes da experiência", en: "Fix the invitation before the experience" }, why: { pt: "87,3% dos alunos aptos nunca clicavam na jornada. Melhorar as telas de dentro não chegaria até eles.", en: "87.3% of eligible students never clicked into the journey. Improving the screens inside wouldn't reach them." }, cost: { pt: "Paramos de otimizar a experiência dentro do Tutor.", en: "We stopped optimizing the experience inside the Tutor." } },
+            { title: { pt: "Deixar a taxa de abertura cair", en: "Let the open rate drop" }, why: { pt: "Colocamos fricção de propósito no onboarding e na anamnese. O que importava era o que a pessoa fazia depois de abrir.", en: "We added friction on purpose to the onboarding and intake. What mattered was what people did after opening." }, cost: { pt: "O time precisou aceitar ver esse número descer antes de o resultado aparecer.", en: "The team had to accept watching that number go down before the result showed up." } },
+            { title: { pt: "Desenhar também para o creator", en: "Design for the creator too" }, why: { pt: "O creator só recomenda aquilo em que confia, e sem ele pouca gente chega ao Tutor.", en: "Creators only recommend what they trust, and without them few people reach the Tutor." }, cost: { pt: "O escopo cresceu: redesenhamos toda a configuração, do nome da IA às regras do que ela pode dizer.", en: "The scope grew: we redesigned the whole setup, from the AI's name to the rules on what it can say." } },
           ],
         },
         {
           num: "04",
-          title: { pt: "As intervenções para aluno e creator", en: "The interventions for students and creators" },
-          body: {
-            pt: [
-              "Para o aluno, cada uma das três intervenções responde a uma causa do diagnóstico. Para o creator, a entrega dá controle pedagógico e visibilidade, porque o resultado do aluno depende de ele confiar no Tutor.",
-            ],
-            en: [
-              "For students, each of the three interventions answers one cause from the diagnosis. For creators, the delivery gives pedagogical control and visibility, because student results depend on creators trusting the Tutor.",
-            ],
-          },
+          title: { pt: "A solução", en: "The solution" },
+          body: { pt: ["O Tutor deixou de esperar a pergunta e passou a aparecer conforme o momento do aluno."], en: ["The Tutor stopped waiting for the question and started showing up according to what the student is doing."] },
           items: [
-            { title: { pt: "Tour guiado", en: "Guided tour" }, desc: { pt: "Substitui a tela de marketing estática por tooltips contextuais sobre o player.", en: "Replaces the static marketing screen with contextual tooltips on the player." } },
-            { title: { pt: "FAB (botão flutuante)", en: "FAB (floating action button)" }, desc: { pt: "Substitui o item estático da navbar por um elemento flutuante, mais difícil de ignorar.", en: "Replaces the static navbar item with a floating element that is harder to ignore." } },
-            { title: { pt: "Nudges contextuais", en: "Contextual nudges" }, desc: { pt: "O Tutor se expande sozinho conforme o momento do aluno, por exemplo quando ele pausa o vídeo.", en: "The Tutor expands on its own based on what the student is doing, for example when they pause the video." } },
-            { title: { pt: "Nome para o Tutor", en: "A name for the Tutor" }, desc: { pt: "O creator batiza a IA e define o papel dela no curso.", en: "The creator names the AI and defines its role in the course." } },
-            { title: { pt: "Controle sobre o material", en: "Control over the material" }, desc: { pt: "Regras impedem o Tutor de antecipar conteúdo de módulos futuros.", en: "Rules stop the Tutor from revealing content from future modules." } },
-            { title: { pt: "Dashboards de comportamento", en: "Behavior dashboards" }, desc: { pt: "Mostram ao creator onde os alunos travam, para ele agir.", en: "Show creators where students get stuck, so they can act on it." } },
+            { title: { pt: "Nudges contextuais", en: "Contextual nudges" }, desc: { pt: "O Tutor se expande sozinho, por exemplo quando o aluno pausa o vídeo.", en: "The Tutor expands on its own, for example when the student pauses the video." } },
+            { title: { pt: "Botão flutuante", en: "Floating button" }, desc: { pt: "Substitui o item estático da navbar, que era fácil de ignorar.", en: "Replaces the static navbar item, which was easy to ignore." } },
+            { title: { pt: "Tour guiado", en: "Guided tour" }, desc: { pt: "Troca a tela de marketing por tooltips sobre o player.", en: "Replaces the marketing screen with tooltips on the player." } },
+            { title: { pt: "Controle do creator", en: "Creator control" }, desc: { pt: "Ele dá nome à IA, define o papel dela e impede que antecipe módulos futuros.", en: "Creators name the AI, define its role, and stop it from revealing future modules." } },
           ],
           case: { pt: "A creator Dúnnia batizou sua IA de \"Tutor Lip\" e chegou a 54% de engajamento, mais de 6x a meta oficial do trimestre.", en: "Creator Dúnnia named her AI \"Tutor Lip\" and reached 54% engagement, more than 6x the quarter's official target." },
         },
         { isGallery: true, images: [IMG3, IMG4, IMG5], caption: { pt: "Tutor proativo, presente em todo o Hotmart Club e não só dentro de um curso. Ele aparece de acordo com o momento do aluno.", en: "Proactive Tutor, present across all of Hotmart Club and not only inside a course. It shows up according to what the student is doing." } },
+        { isSlider: true, images: [IMG6, IMG7, IMG8] },
         {
           num: "05",
-          title: { pt: "Resultados de janeiro a abril de 2026", en: "Results from January to April 2026" },
-          body: {
-            pt: [
-              "Menos alunos abriram o Tutor, e uma parte maior de quem abriu usou de verdade: a conversão passou de 12,7% para 27,7%.",
-            ],
-            en: [
-              "Fewer students opened the Tutor, and a larger share of those who did put it to use: conversion went from 12.7% to 27.7%.",
-            ],
-          },
-          table: {
-            head: { pt: ["Métrica", "Jan 2026", "Abr 2026"], en: ["Metric", "Jan 2026", "Apr 2026"] },
-            rows: [
-              [{ pt: "Taxa de abertura", en: "Open rate" }, { pt: "28,2%", en: "28.2%" }, { pt: "15,6%", en: "15.6%" }],
-              [{ pt: "Conversão (engajamento / abertura)", en: "Conversion (engagement / open)" }, { pt: "12,7%", en: "12.7%" }, { pt: "27,7%", en: "27.7%" }],
-              [{ pt: "Perguntas por aluno", en: "Questions per student" }, { pt: "5,0", en: "5.0" }, { pt: "5,2", en: "5.2" }],
-              [{ pt: "Usuários recorrentes (LTV)", en: "Returning users (LTV)" }, { pt: "n/d", en: "n/a" }, { pt: "69,5%", en: "69.5%" }],
-            ],
-          },
-          learnings: [
-            { title: { pt: "Volume e qualidade contam histórias diferentes", en: "Volume and quality tell different stories" }, desc: { pt: "Aprendi a combinar com o time qual métrica guia a decisão antes de agir.", en: "I learned to agree with the team on which metric guides the decision before acting." } },
-            { title: { pt: "Quem convida pesa mais que a interface", en: "Who invites matters more than the interface" }, desc: { pt: "Sem o endosso do creator, pouca gente chega ao Tutor.", en: "Without the creator's endorsement, few people reach the Tutor." } },
-            { title: { pt: "Experimentar não garante que a pessoa volte", en: "Trying it doesn't mean coming back" }, desc: { pt: "A jornada guiada fez mais gente testar o Tutor, mas a recorrência quase não mudou.", en: "The guided journey got more people to try the Tutor, but recurrence barely changed." } },
-            { title: { pt: "O creator também precisava ver valor", en: "Creators needed to see value too" }, desc: { pt: "O creator só recomenda aquilo em que confia. Por isso redesenhamos toda a configuração do Tutor, com controle sobre a ferramenta: da identidade da IA às regras do que ela pode ou não dizer.", en: "Creators only recommend what they trust. So we redesigned the whole Tutor setup, with control over the tool: from the AI's identity to the rules on what it can and can't say." } },
+          title: { pt: "O que aconteceu depois", en: "What happened next" },
+          body: { pt: ["Entre janeiro e abril de 2026, menos alunos abriram o Tutor, e uma parte maior de quem abriu usou de verdade."], en: ["Between January and April 2026, fewer students opened the Tutor, and a larger share of those who did put it to use."] },
+          stats: [
+            { v: "+118%", l: { pt: "de conversão entre quem abre o Tutor", en: "conversion among people who open the Tutor" }, d: { pt: "De 12,7% para 27,7%", en: "From 12.7% to 27.7%" } },
+            { v: { pt: "−12,6 p.p.", en: "−12.6 p.p." }, l: { pt: "na taxa de abertura, a queda que já esperávamos", en: "in open rate, the drop we expected" }, d: { pt: "De 28,2% para 15,6%", en: "From 28.2% to 15.6%" } },
+            { v: { pt: "+0,2", en: "+0.2" }, l: { pt: "pergunta por aluno", en: "questions per student" }, d: { pt: "De 5,0 para 5,2", en: "From 5.0 to 5.2" } },
+            { v: { pt: "69,5%", en: "69.5%" }, l: { pt: "dos usuários voltam depois do primeiro contato", en: "of users come back after first contact" }, d: { pt: "Medido em abril de 2026", en: "Measured in April 2026" } },
           ],
-          closing: {
-            headline: { pt: "O que mudou no produto", en: "What changed in the product" },
-            text: { pt: "O Tutor deixou de esperar a pergunta do aluno e passou a acompanhar a jornada dele no Hotmart Club. O creator ganhou controle sobre o que a IA diz no curso.", en: "The Tutor stopped waiting for the student's question and started following their journey across Hotmart Club. Creators gained control over what the AI says in their course." },
-          },
+          items: [
+            { title: { pt: "Aprendizado", en: "What I learned" }, desc: { pt: "Volume e qualidade contam histórias diferentes. Hoje combino com o time qual métrica guia a decisão antes de agir.", en: "Volume and quality tell different stories. I now agree with the team on which metric guides the decision before acting." } },
+            { title: { pt: "Limite", en: "Limit" }, desc: { pt: "A comparação de janeiro a abril é de antes e depois, sem grupo de controle. Outros fatores podem ter influenciado.", en: "The January to April comparison is before and after, without a control group. Other factors may have played a part." } },
+          ],
         },
-        { isSlider: true, images: [IMG6, IMG7, IMG8] },
       ],
     },
   },
@@ -415,7 +364,7 @@ const projects = [
   },
   { id: "home-app-hotmart", file: "home-app.app", company: { pt: "Hotmart · estudo independente", en: "Hotmart · independent study" }, year: "2026", isProtected: false, gated: false, coverImage: HOMEAPP_IMGS.cover, thumb: HOMEAPP_IMGS.thumb,
     title: { pt: "Home do app Hotmart", en: "Hotmart app home" },
-    desc: { pt: "Redesign da home do app para o comprador voltar: criadores, retomada e o próximo produto numa tela só.", en: "Redesigning the app home so buyers come back: creators, resuming and the next product on one screen." },
+    desc: { pt: "Uma home igual para todos. Neste estudo, ela muda conforme o que a pessoa já comprou.", en: "One home for everyone. In this study, it changes based on what the person already bought." },
     cs: {
       eyebrow: { pt: "Estudo de caso independente · home do app Hotmart · novembro de 2026", en: "Independent case study · Hotmart app home · November 2026" },
       title: { pt: "A home que faz o comprador voltar", en: "The home that brings buyers back" },
@@ -429,119 +378,56 @@ const projects = [
       sections: [
         {
           num: "01",
-          title: { pt: "O problema: a retomada e os criadores ficam fora da home", en: "The problem: resuming and creators live outside the home" },
-          body: {
-            pt: [
-              "A aba Início mostra um banner que leva ao Marketplace e os logos das áreas de membros. \"Continue de onde parou\" fica na aba Produtos. Quem tem um conteúdo só lê na tela que não comprou nada.",
-            ],
-            en: [
-              "The Home tab shows a banner that leads to the Marketplace and the logos of members' areas. \"Continue where you left off\" lives in the Products tab. Someone with a single product reads a screen that says they haven't bought anything.",
-            ],
-          },
-          items: [
-            { title: { pt: "Descoberta genérica", en: "Generic discovery" }, desc: { pt: "Novidades leva para fora do app, sem saber o que a pessoa estuda.", en: "\"What's new\" takes people out of the app, without knowing what they study." } },
-            { title: { pt: "Criador sem rosto", en: "Faceless creators" }, desc: { pt: "Áreas de membros aparecem como logo, sem atividade nem conversa.", en: "Members' areas show up as a logo, with no activity or conversation." } },
-            { title: { pt: "Retomada fora da home", en: "Resuming outside the home" }, desc: { pt: "A ação de maior valor exige trocar de aba.", en: "The highest-value action requires switching tabs." } },
-            { title: { pt: "Sem físicos e sem estado", en: "No physical goods, no state" }, desc: { pt: "Produtos físicos não aparecem, e a home é a mesma para todos.", en: "Physical products don't appear, and the home is the same for everyone." } },
-          ],
-          case: { pt: "O comprador escolhe pelo criador, mas costuma levar alguns dias para decidir. A home pode manter o criador na tela durante esse intervalo.", en: "Buyers choose by creator, but usually take a few days to decide. The home can keep the creator on screen during that window." },
+          title: { pt: "O desafio", en: "The challenge" },
+          body: { pt: ["A aba Início mostra um banner para o Marketplace e logos. \"Continue de onde parou\" fica em outra aba, e quem tem um conteúdo só lê que não comprou nada."], en: ["The Home tab shows a banner for the Marketplace and logos. \"Continue where you left off\" lives in another tab, and someone with a single product reads that they haven't bought anything."] },
+          role: { mine: [{ pt: "Fiz este estudo sozinha, depois de sair da Hotmart: problema, versões, protótipo, motion e métricas.", en: "I did this study on my own, after leaving Hotmart: problem, versions, prototype, motion, and metrics." }], team: [{ pt: "Sem time e sem dados de uso. As direções são hipóteses e não foram lançadas.", en: "No team and no usage data. The directions are hypotheses and were not launched." }] },
         },
         { isImage: true, src: HOMEAPP_IMGS.atual, zoomable: true, caption: { pt: "A home atual: aba Início e aba Produtos.", en: "The current home: Home tab and Products tab." } },
         {
           num: "02",
-          title: { pt: "A proposta: três homes, conforme o que a pessoa já comprou", en: "The proposal: three homes, based on what the person already bought" },
-          body: {
-            pt: [
-              "Quem tem vários produtos, um só ou nenhum vê uma home diferente. Cada versão tem uma métrica principal, o número que mostra se ela funciona.",
-              "Os princípios: criador primeiro, com rosto, nome e atividade; continuar antes de descobrir; físico e digital juntos, com o formato virando selo; prévia antes da compra; comunidade com sinal de vida; uma lista só no lugar das três abas.",
-            ],
-            en: [
-              "Someone with many products, one product or none sees a different home. Each version has a primary metric, the number that shows whether it works.",
-              "The principles: creator first, with face, name and activity; resume before discovering; physical and digital together, with format as a tag; preview before buying; a community with signs of life; one list instead of three tabs.",
-            ],
-          },
-        },
-        { isVideo: true, loop: true, src: "home-nav.mp4", poster: "img-47.jpg", caption: { pt: "Versão A · vários produtos, em navegação: stories, retomada, comunidades com resposta rápida, Para você com preço e um story com produto. Gravado do protótipo.", en: "Version A · many products, in use: stories, resume, communities with quick replies, For you with prices and a story with a product. Recorded from the prototype." } },
-        {
-          num: "03",
-          title: { pt: "A · vários produtos: a home se organiza pelo que a pessoa mais usa", en: "A · many products: the home organises around what the person uses most" },
-          body: {
-            pt: [
-              "Stories dos criadores fixos no topo, com live, produto e preço. Continue de onde parou com prévia em vídeo, que começa muda. Para você com o motivo da indicação. Comunidades com resposta do criador e respostas rápidas. Pedido com rastreio e compras por formato.",
-              "Métrica principal: quem estuda ou compra de novo em até 7 dias a partir da home. Um toque numa capa pode ser só curiosidade, então a métrica conta aula assistida ou compra.",
-            ],
-            en: [
-              "Creator stories pinned at the top, with live, product and price. Continue where you left off with a video preview that starts muted. For you with the reason for each pick. Communities with creator replies and quick responses. Order tracking and purchases by format.",
-              "Primary metric: people who study or buy again within 7 days from the home. A tap on a cover can be mere curiosity, so the metric counts a lesson watched or a purchase.",
-            ],
-          },
-        },
-        { isImage: true, src: HOMEAPP_IMGS.b, zoomable: true, caption: { pt: "Versão B · um produto: conteúdo em destaque, primeiros passos e a comunidade do criador.", en: "Version B · one product: featured content, first steps and the creator's community." } },
-        {
-          num: "04",
-          title: { pt: "B · um produto: o primeiro produto vira o primeiro hábito", en: "B · one product: the first product becomes the first habit" },
-          body: {
-            pt: [
-              "\"Comece seu conteúdo por aqui\" mostra o conteúdo em destaque, três passos e a aula 2. Stories do criador e perfis sugeridos, com Seguir dentro do story. A comunidade vem incluída no conteúdo.",
-              "Métrica principal: aula 2 concluída em até 7 dias. A primeira aula costuma ser vista logo após a compra; a segunda já mostra intenção de continuar.",
-            ],
-            en: [
-              "\"Start your content here\" shows the featured content, three steps and lesson 2. Creator stories and suggested profiles, with Follow inside the story. The community comes included with the content.",
-              "Primary metric: lesson 2 completed within 7 days. The first lesson is usually watched right after purchase; the second already shows intent to continue.",
-            ],
-          },
-        },
-        { isImage: true, src: HOMEAPP_IMGS.c, zoomable: true, caption: { pt: "Versão C · sem produtos: busca, interesses, criadores em alta e mais vendidos com preço.", en: "Version C · no products: search, interests, trending creators and best sellers with prices." } },
-        {
-          num: "05",
-          title: { pt: "C · sem produtos: quem ainda não comprou descobre pelo criador", en: "C · no products: people who haven't bought yet discover through creators" },
-          body: {
-            pt: [
-              "Busca e interesses mudam criadores, prévias e ofertas. Criadores em alta com prévia em vídeo, muda por padrão. Mais vendidos com preço. No fim, uma linha para quem comprou com outro e-mail entrar com a outra conta.",
-              "Métrica principal: primeira compra em até 14 dias. Para quem ainda não comprou, a home funciona como vitrine.",
-            ],
-            en: [
-              "Search and interests change creators, previews and offers. Trending creators with a video preview, muted by default. Best sellers with prices. At the end, a line for people who bought with another email to sign in with that account.",
-              "Primary metric: first purchase within 14 days. For people who haven't bought yet, the home works as a storefront.",
-            ],
-          },
-        },
-        {
-          num: "06",
           title: { pt: "A aposta", en: "The bet" },
-          body: {
-            pt: ["O comprador volta quando encontra na home uma aula pela metade ou um post novo de quem acompanha. Vender de novo para quem já comprou custa menos e converte mais do que conquistar um cliente novo."],
-            en: ["Buyers come back when the home shows a half-finished lesson or a new post from someone they follow. Selling again to existing buyers costs less and converts better than winning a new customer."],
-          },
-          quote: {
-            pt: "\"Se a home mostrar o progresso, os criadores e as comunidades do que a pessoa já comprou, então mais compradores vão estudar ou comprar de novo em até 7 dias, porque sempre haverá uma aula a terminar ou uma novidade de quem eles seguem.\"",
-            en: "\"If the home shows progress, creators and communities from what the person already bought, then more buyers will study or buy again within 7 days, because there will always be a lesson to finish or news from someone they follow.\"",
-          },
-          cite: { pt: "— Hipótese do redesign", en: "— Redesign hypothesis" },
+          body: { pt: ["O comprador volta quando encontra na home uma aula pela metade ou um post novo de quem acompanha."], en: ["Buyers come back when the home shows a half-finished lesson or a new post from someone they follow."] },
           stats: [
             { v: { pt: "60% a 70%", en: "60% to 70%" }, l: { pt: "de chance de vender para quem já é cliente", en: "chance of selling to an existing customer" }, d: { pt: "Cliente novo: 5% a 20%. Marketing Metrics", en: "New customer: 5% to 20%. Marketing Metrics" } },
             { v: { pt: "10% a 15%", en: "10% to 15%" }, l: { pt: "de conclusão média em cursos no próprio ritmo", en: "average completion of self-paced courses" }, d: { pt: "Kajabi, 2026", en: "Kajabi, 2026" } },
-            { v: "34%", l: { pt: "completaram o cartão de fidelidade que já vinha com dois carimbos", en: "completed the loyalty card that came with two stamps" }, d: { pt: "Sem os carimbos: 19%. Nunes e Drèze, 2006", en: "Without the stamps: 19%. Nunes & Drèze, 2006" } },
-            { v: "81%", l: { pt: "dos brasileiros já compraram por indicação de influenciador", en: "of Brazilians have bought on an influencer's recommendation" }, d: { pt: "YOUPIX e Nielsen, 2026", en: "YOUPIX & Nielsen, 2026" } },
           ],
         },
         {
-          num: "07",
-          title: { pt: "Como provar", en: "How to prove it" },
-          body: {
-            pt: ["Métrica norte para as três homes: compradores que estudam ou compram em até 7 dias a partir da home. Sem dados de uso nesta etapa, as direções são hipóteses."],
-            en: ["North-star metric for all three homes: buyers who study or buy within 7 days starting from the home. With no usage data at this stage, the directions are hypotheses."],
-          },
-          findings: [
-            { title: { pt: "Linha de base", en: "Baseline" }, desc: { pt: "Medir a home atual por 2 a 4 semanas.", en: "Measure the current home for 2 to 4 weeks." }, verdict: { pt: "Passo 1", en: "Step 1" } },
-            { title: { pt: "Estado C primeiro", en: "State C first" }, desc: { pt: "Não tem compra a perder e mostra o efeito em vendas mais cedo. Depois o B, medindo a aula 2; por último o A.", en: "There's no purchase to lose and sales effects show earlier. Then B, measuring lesson 2; A last." }, verdict: { pt: "Passo 2", en: "Step 2" } },
-            { title: { pt: "Guardrails", en: "Guardrails" }, desc: { pt: "Tempo até retomar a aula, reembolsos em 7 dias de compras pela home, carregamento e tempo de resposta do criador.", en: "Time to resume a lesson, 7-day refunds on purchases from the home, loading and creator response time." }, verdict: { pt: "Proteção", en: "Protection" } },
+          num: "03",
+          title: { pt: "As decisões", en: "The decisions" },
+          body: { pt: [], en: [] },
+          decisions: [
+            { title: { pt: "Três homes, conforme o que a pessoa já comprou", en: "Three homes, based on what the person already bought" }, why: { pt: "Quem tem vários produtos, um só ou nenhum precisa de coisas diferentes. A home atual é a mesma para todos.", en: "People with several products, one, or none need different things. The current home is the same for everyone." } },
+            { title: { pt: "O criador antes do produto", en: "The creator before the product" }, why: { pt: "O comprador escolhe pelo criador e costuma levar alguns dias para decidir. A home mantém o criador na tela nesse intervalo.", en: "Buyers choose by creator and usually take a few days to decide. The home keeps the creator on screen during that time." } },
+            { title: { pt: "Medir aula assistida ou compra", en: "Measure lessons watched or purchases" }, why: { pt: "Um toque numa capa pode ser só curiosidade.", en: "A tap on a cover may be just curiosity." } },
           ],
-          signal: { pt: "Preços, descontos, posts e nomes de alunos são exemplos de interface. A mídia dos criadores foi fornecida para o protótipo.", en: "Prices, discounts, posts and student names are interface examples. Creator media was provided for the prototype." },
+        },
+        {
+          num: "04",
+          title: { pt: "A solução", en: "The solution" },
+          body: { pt: [], en: [] },
+          items: [
+            { title: { pt: "A · vários produtos", en: "A · several products" }, desc: { pt: "Stories dos criadores, retomada com prévia em vídeo e comunidades com resposta rápida. Métrica: estudar ou comprar de novo em até 7 dias.", en: "Creator stories, resume with video preview, and communities with quick replies. Metric: study or buy again within 7 days." } },
+            { title: { pt: "B · um produto", en: "B · one product" }, desc: { pt: "Conteúdo em destaque, três primeiros passos e a comunidade do criador. Métrica: aula 2 concluída em até 7 dias.", en: "Featured content, three first steps, and the creator's community. Metric: lesson 2 completed within 7 days." } },
+            { title: { pt: "C · sem produtos", en: "C · no products" }, desc: { pt: "Busca, interesses, criadores em alta e mais vendidos com preço. Métrica: primeira compra em até 14 dias.", en: "Search, interests, trending creators, and best sellers with prices. Metric: first purchase within 14 days." } },
+          ],
+        },
+        { isVideo: true, loop: true, src: "home-nav.mp4", poster: "img-47.jpg", caption: { pt: "Versão A · vários produtos, em navegação: stories, retomada, comunidades com resposta rápida, Para você com preço e um story com produto. Gravado do protótipo.", en: "Version A · many products, in use: stories, resume, communities with quick replies, For you with prices and a story with a product. Recorded from the prototype." } },
+        { isImage: true, src: HOMEAPP_IMGS.b, zoomable: true, caption: { pt: "Versão B · um produto: conteúdo em destaque, primeiros passos e a comunidade do criador.", en: "Version B · one product: featured content, first steps and the creator's community." } },
+        { isImage: true, src: HOMEAPP_IMGS.c, zoomable: true, caption: { pt: "Versão C · sem produtos: busca, interesses, criadores em alta e mais vendidos com preço.", en: "Version C · no products: search, interests, trending creators and best sellers with prices." } },
+        {
+          num: "05",
+          title: { pt: "Como eu testaria", en: "How I would test it" },
+          body: { pt: [], en: [] },
+          items: [
+            { title: { pt: "Linha de base", en: "Baseline" }, desc: { pt: "Medir a home atual por 2 a 4 semanas.", en: "Measure the current home for 2 to 4 weeks." } },
+            { title: { pt: "Estado C primeiro", en: "State C first" }, desc: { pt: "Não tem compra a perder e mostra o efeito em vendas mais cedo. Depois o B e, por último, o A.", en: "It has no purchase to lose and shows the effect on sales sooner. Then B and, last, A." } },
+            { title: { pt: "Proteção", en: "Guardrails" }, desc: { pt: "Tempo até retomar a aula, reembolsos em 7 dias e carregamento.", en: "Time to resume a lesson, refunds within 7 days, and loading." } },
+          ],
         },
         {
           isPrototypes: true,
-          num: "08",
+          num: "06",
           title: { pt: "Navegue no protótipo", en: "Try the prototype" },
           body: {
             pt: ["O estudo completo tem o protótipo navegável das três versões dentro de um celular, nos modos claro e escuro, além dos oito efeitos de motion, a revisão de acessibilidade (WCAG 2.2 AA) e as regras de iOS e Android."],
@@ -556,7 +442,7 @@ const projects = [
   },
   { id: "homepage-creditas", big: { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "de conversão para Auto", en: "conversion to Auto" } }, file: "portal-parceiro.app", company: "Creditas", year: "2024", isProtected: false, coverImage: HOMEPAGE_COVER_IMAGE, thumb: HOMEPAGE_THUMB,
     title: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
-    desc: { pt: "Redesign da homepage da Creditas para converter mais e construir marca na mesma página.", en: "Redesign of the Creditas homepage to convert more and build the brand on the same page." },
+    desc: { pt: "Cada área queria uma página diferente. A nova homepage converte e constrói marca ao mesmo tempo.", en: "Each team wanted a different page. The new homepage converts and builds the brand at the same time." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
     service: { pt: "Design de produto", en: "Product design" },
     solution: { pt: "Redesign da Homepage", en: "Homepage Redesign" },
@@ -573,47 +459,14 @@ const projects = [
       sections: [
         {
           num: "01",
-          title: { pt: "O problema", en: "The problem" },
-          body: {
-            pt: [
-              "A homepage é a principal vitrine da Creditas e o primeiro lugar onde as pessoas descobrem o que a empresa oferece.",
-              "Entre 2023 e 2024, a Creditas fez um rebranding com a agência Rebu. Aproveitamos o projeto para repensar como a homepage contribui para a percepção da marca, a confiança dos clientes e o resultado do negócio.",
-            ],
-            en: [
-              "The homepage is Creditas' main showcase and the first place where people find out what the company offers.",
-              "Between 2023 and 2024, Creditas went through a rebranding with the agency Rebu. We used the project to rethink how the homepage contributes to brand perception, customer trust, and business results.",
-            ],
-          },
+          title: { pt: "O desafio", en: "The challenge" },
+          body: { pt: ["A homepage é o primeiro lugar onde as pessoas descobrem o que a Creditas oferece. Com o rebranding feito com a agência Rebu, entre 2023 e 2024, tivemos a chance de repensar o que ela faz pela marca e pelo negócio."], en: ["The homepage is the first place where people discover what Creditas offers. The rebranding with the Rebu agency, between 2023 and 2024, gave us the chance to rethink what it does for the brand and the business."] },
+          role: { mine: [{ pt: "Liderei o redesign do discovery à entrega.", en: "I led the redesign from discovery to delivery." }, { pt: "Redefini a arquitetura, prototipei e validei as telas.", en: "I redefined the architecture, prototyped, and validated the screens." }], team: [{ pt: "Marketing, engenharia e unidades de negócio, em todas as etapas.", en: "Marketing, engineering, and business units, at every stage." }] },
         },
         {
           num: "02",
-          title: { pt: "Meu papel e processo", en: "My role and process" },
-          body: {
-            pt: [
-              "Como Staff Product Designer, liderei o redesign do discovery à entrega. Trabalhei com marketing, engenharia e unidades de negócio em todas as etapas.",
-            ],
-            en: [
-              "As Staff Product Designer, I led the redesign from discovery to delivery. I worked with marketing, engineering, and business units at every stage.",
-            ],
-          },
-          items: [
-            { title: { pt: "Discovery e pesquisa", en: "Discovery and research" }, desc: { pt: "Análise de dados, entrevistas com usuários e benchmarking.", en: "Data analysis, user interviews, and benchmarking." } },
-            { title: { pt: "Definição", en: "Definition" }, desc: { pt: "Identifiquei os pontos de dor e redefini a arquitetura.", en: "I identified pain points and redefined the architecture." } },
-            { title: { pt: "Design", en: "Design" }, desc: { pt: "Prototipação, validação e testes A/B.", en: "Prototyping, validation, and A/B testing." } },
-            { title: { pt: "Entrega", en: "Delivery" }, desc: { pt: "Lançamento e comparação das métricas de antes e depois.", en: "Launch and comparison of before and after metrics." } },
-          ],
-        },
-        {
-          num: "03",
-          title: { pt: "O que os dados mostraram", en: "What the data showed" },
-          body: {
-            pt: [
-              "Analisamos heatmaps de abril de 2024 e dados do Google Analytics para entender como as pessoas usavam a página. Elas gastavam mais tempo tentando achar informação relevante do que explorando o conteúdo da marca.",
-            ],
-            en: [
-              "We analyzed heatmaps from April 2024 and Google Analytics data to understand how people used the page. They spent more time trying to find relevant information than exploring brand content.",
-            ],
-          },
+          title: { pt: "O que eu descobri", en: "What I found" },
+          body: { pt: ["Heatmaps de abril de 2024 e dados do Google Analytics mostraram que as pessoas gastavam mais tempo procurando informação do que explorando a marca.", "No benchmark, a maioria dos concorrentes já usava storytelling para explicar o produto com clareza."], en: ["Heatmaps from April 2024 and Google Analytics data showed that people spent more time looking for information than exploring the brand.", "In the benchmark, most competitors already used storytelling to explain the product clearly."] },
           stats: [
             { v: { pt: "9,2 mil", en: "9.2K" }, l: { pt: "cliques em \"Entrar\" no desktop", en: "desktop clicks on \"Log in\"" }, d: { pt: "Bem mais do que nas simulações de empréstimo", en: "Far more than on the loan simulations" } },
             { v: { pt: "13,2 mil", en: "13.2K" }, l: { pt: "cliques no menu no mobile", en: "mobile clicks on the menu" }, d: { pt: "O menu não resolvia a busca por informação", en: "The menu didn't help people find information" } },
@@ -621,94 +474,41 @@ const projects = [
         },
         { isImage: true, src: HOMEPAGE_HEATMAP_IMG, centered: true, width: 768, caption: { pt: "Heatmap da homepage da Creditas antes do redesign, em abril de 2024.", en: "Creditas homepage heatmap before the redesign, April 2024." } },
         {
-          num: "04",
-          title: { pt: "Benchmarking e arquitetura de conteúdo", en: "Benchmarking and content architecture" },
-          body: {
-            pt: [
-              "Mapeamos concorrentes diretos e indiretos do setor financeiro e de fintechs. A maioria já usava páginas com storytelling, que explicavam o produto com clareza e criavam conexão emocional.",
-              "Cruzamos isso com uma revisão do conteúdo e da arquitetura da nossa homepage. A oportunidade era fazer a página converter e construir marca ao mesmo tempo.",
-            ],
-            en: [
-              "We mapped direct and indirect competitors in finance and fintech. Most of them already used storytelling pages that explained the product clearly and created an emotional connection.",
-              "We cross-checked this with a review of our homepage's content and architecture. The opportunity was to make the page convert and build the brand at the same time.",
-            ],
-          },
+          num: "03",
+          title: { pt: "As decisões", en: "The decisions" },
+          body: { pt: [], en: [] },
+          decisions: [
+            { title: { pt: "Manter marca e conteúdo educativo na página", en: "Keep brand and educational content on the page" }, why: { pt: "Cada unidade de negócio queria a página focada em converter para o próprio produto. Levei dados de navegação e referências de mercado para a liderança de cada uma.", en: "Each business unit wanted the page focused on converting for its own product. I took navigation data and market references to each unit's leadership." }, cost: { pt: "O alinhamento foi demorado, e entregamos no prazo.", en: "Alignment took time, and we delivered on schedule." } },
+            { title: { pt: "Refazer a arquitetura junto com o visual", en: "Rework the architecture along with the visuals" }, why: { pt: "Só trocar a identidade manteria as pessoas perdidas na busca por informação.", en: "Changing only the identity would leave people lost while looking for information." } },
+          ],
         },
         {
-          num: "05",
-          title: { pt: "Design", en: "Design" },
-          body: {
-            pt: [
-              "A nova homepage leva a identidade do rebranding para a página em quatro frentes.",
-            ],
-            en: [
-              "The new homepage brings the rebranded identity to the page in four areas.",
-            ],
-          },
-          items: [
-            { title: { pt: "Hero dinâmico", en: "Dynamic hero" }, desc: { pt: "Imagens que mudam e mostram histórias reais de clientes.", en: "Changing visuals that show real customer stories." } },
-            { title: { pt: "Microinterações", en: "Microinteractions" }, desc: { pt: "Animações curtas e transições suaves, com a personalidade da marca.", en: "Short animations and smooth transitions, with the brand's personality." } },
-            { title: { pt: "Cards de produto", en: "Product cards" }, desc: { pt: "Aparecem junto de conteúdo educativo e histórias de parceiros.", en: "They appear next to educational content and partner stories." } },
-            { title: { pt: "Layout responsivo", en: "Responsive layout" }, desc: { pt: "A experiência é consistente entre dispositivos.", en: "The experience is consistent across devices." } },
-          ],
+          num: "04",
+          title: { pt: "A solução", en: "The solution" },
+          body: { pt: ["Os produtos agora aparecem ao lado de conteúdo educativo e histórias de parceiros. O hero mostra histórias reais de clientes, e as microinterações levam a personalidade da marca para o desktop e o celular."], en: ["Products now appear next to educational content and partner stories. The hero shows real customer stories, and microinteractions bring the brand's personality to desktop and mobile."] },
         },
         { isVideo: true, src: HOMEPAGE_DEMO_VIDEO, caption: { pt: "A nova homepage em funcionamento.", en: "The new homepage in action." } },
         {
-          num: "06",
-          title: { pt: "Resultados", en: "Results" },
-          body: {
-            pt: [
-              "As páginas de produto que recebem visitas da homepage ganharam engajamento, e a conversão da homepage para Auto cresceu.",
-            ],
-            en: [
-              "The product pages that get visits from the homepage gained engagement, and conversion from the homepage to Auto grew.",
-            ],
-          },
+          num: "05",
+          title: { pt: "O que aconteceu depois", en: "What happened next" },
+          body: { pt: ["As páginas de produto que recebem visitas da homepage ganharam engajamento, e a conversão para Auto cresceu."], en: ["The product pages that get visits from the homepage gained engagement, and conversion to Auto grew."] },
           stats: [
+            { v: "+37%", l: { pt: "de cliques na homepage", en: "homepage clicks" }, d: { pt: "De 453 para 623, em períodos equivalentes", en: "From 453 to 623, in equivalent periods" } },
+            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "na conversão da homepage para Auto", en: "conversion from the homepage to Auto" }, d: { pt: "Novembro de 2024 a abril de 2025", en: "November 2024 to April 2025" } },
             { v: "+45%", l: { pt: "de engajamento com a landing page de Auto", en: "engagement with the Auto landing page" } },
             { v: "+111%", l: { pt: "de engajamento com a landing page de Home Equity", en: "engagement with the Home Equity landing page" } },
-            { v: { pt: "+14,5%", en: "+14.5%" }, l: { pt: "na conversão da homepage para Auto", en: "conversion from the homepage to Auto" }, d: { pt: "Novembro de 2024 a abril de 2025", en: "November 2024 to April 2025" } },
           ],
-        },
-        {
-          num: "07",
-          title: { pt: "Métricas de antes e depois", en: "Before and after metrics" },
-          body: {
-            pt: [
-              "Comparamos dois períodos equivalentes, antes e depois do lançamento, e cruzamos os números com a pesquisa qualitativa do discovery.",
-              "Os cliques subiram 37%, enquanto o tempo na página caiu um pouco e a taxa de rejeição aumentou 3,8 p.p. Nossa leitura foi que as pessoas passaram a achar o que procuravam mais rápido.",
-            ],
-            en: [
-              "We compared two equivalent periods, before and after launch, and cross-checked the numbers with the qualitative research from discovery.",
-              "Click-throughs rose 37%, while time on page fell slightly and the bounce rate went up 3.8 p.p. Our reading was that people started finding what they needed faster.",
-            ],
-          },
-          table: {
-            head: { pt: ["Métrica", "Antes", "Depois"], en: ["Metric", "Before", "After"] },
-            rows: [
-              [{ pt: "Sessões totais", en: "Total sessions" }, { pt: "4,8 mil", en: "4.8K" }, { pt: "5,2 mil (+8%)", en: "5.2K (+8%)" }],
-              [{ pt: "Cliques (click-throughs)", en: "Click-throughs" }, "453", "623 (+37%)"],
-              [{ pt: "Tempo médio na página", en: "Avg. time on page" }, "1:00", "0:57 (-5%)"],
-              [{ pt: "Taxa de rejeição", en: "Bounce rate" }, { pt: "58,5%", en: "58.5%" }, { pt: "62,3% (+3,8 p.p.)", en: "62.3% (+3.8 p.p.)" }],
-              [{ pt: "Usuários recorrentes", en: "Returning users" }, { pt: "33,9%", en: "33.9%" }, { pt: "40,5% (+6,6 p.p.)", en: "40.5% (+6.6 p.p.)" }],
-            ],
-          },
-          learnings: [
-            { title: { pt: "Negócio e experiência na mesma decisão", en: "Business and experience in the same decision" }, desc: { pt: "Em cada decisão do projeto, coloquei lado a lado a necessidade do negócio e a experiência de quem usa.", en: "In every project decision, I weighed the business need and the user's experience side by side." } },
-            { title: { pt: "Marca também é como a pessoa percebe valor", en: "Brand is also how people perceive value" }, desc: { pt: "Repensar a marca nos fez rever como a página comunica valor, além do visual.", en: "Rethinking the brand made us review how the page communicates value, beyond the visuals." } },
-            { title: { pt: "Alinhar as áreas foi o maior desafio", en: "Aligning teams was the biggest challenge" }, desc: { pt: "Várias unidades de negócio e o marketing tinham expectativas diferentes para a mesma página.", en: "Several business units and marketing had different expectations for the same page." } },
+          items: [
+            { title: { pt: "Aprendizado", en: "What I learned" }, desc: { pt: "Alinhar as áreas foi o maior desafio. Colocar negócio e experiência lado a lado em cada decisão ajudou na conversa.", en: "Aligning the teams was the biggest challenge. Putting business and experience side by side in each decision helped the conversation." } },
+            { title: { pt: "Limite", en: "Limit" }, desc: { pt: "A taxa de rejeição subiu 3,8 p.p. e o tempo na página caiu 5%. Nossa leitura foi que as pessoas achavam mais rápido o que queriam, e falta confirmar isso com pesquisa.", en: "Bounce rate rose 3.8 p.p. and time on page fell 5%. Our read was that people found what they wanted faster, and research still needs to confirm it." } },
           ],
-          closing: {
-            headline: { pt: "Entrega no prazo", en: "Delivered on schedule" },
-            text: { pt: "Mesmo com pouco tempo, entregamos o redesign no prazo. A homepage passou a mostrar a nova identidade da Creditas, e a conversão que vem dela para Auto cresceu 14,5%.", en: "Even with little time, we delivered the redesign on schedule. The homepage now shows Creditas' new identity, and conversion from it to Auto grew 14.5%." },
-          },
         },
       ],
     },
   },
   { id: "portal-parceiro", big: { v: "+23 p.p.", l: { pt: "de conversão de leads", en: "lead conversion" } }, file: "portal-parceiro-2.app", company: "Creditas", year: "2025", isProtected: false, coverImage: PARTNER2_COVER_IMAGE, coverVideo: PORTAL_DASHBOARD_VIDEO, coverVideoStart: "portal-capa-inicio.jpg", coverVideoStill: PORTAL_DASHBOARD_POSTER, thumb: PARTNER2_THUMB,
     title: { pt: "Portal do Parceiro", en: "Partner Portal" },
-    desc: { pt: "Discovery e redesign do Portal do Parceiro da Creditas, para o parceiro depender menos dos executivos e resolver mais coisas sozinho.", en: "Discovery and redesign of Creditas' Partner Portal, so partners rely less on account executives and get more done on their own." },
+    desc: { pt: "O parceiro dependia do executivo para tudo. Encurtei o formulário e deixei o status da proposta à vista.", en: "Partners depended on executives for everything. I shortened the form and made proposal status visible." },
     industry: { pt: "Financeiro · Crédito", en: "Financial · Credit" },
     service: { pt: "Design de produto", en: "Product design" },
     solution: { pt: "Portal do Parceiro", en: "Partner Portal" },
@@ -725,193 +525,57 @@ const projects = [
       sections: [
         {
           num: "01",
-          title: { pt: "O problema", en: "The problem" },
-          body: {
-            pt: [
-              "As parcerias de Home Equity e Auto cresceram e, com elas, o número de parceiros para treinar. O onboarding continuava manual e sem padrão: cada executivo de conta treinava e acompanhava os próprios parceiros do seu jeito.",
-              "Na prática, os materiais não batiam entre si, era difícil medir o que o parceiro tinha entendido e as mesmas dúvidas voltavam o tempo todo. Simular e criar um lead, dois passos críticos, também travavam.",
-              "Comecei pelo discovery, para entender a jornada do parceiro de ponta a ponta e desenhar como o Portal poderia ensinar e apoiar a operação em um só lugar.",
-            ],
-            en: [
-              "Home Equity and Auto partnerships were growing, and so was the number of partners to train. Onboarding was still manual, with no standard: each account executive trained and supported their own partners in their own way.",
-              "In practice, materials didn't match, it was hard to measure what partners had understood, and the same questions kept coming back. Two critical steps, simulating and creating a lead, were also getting stuck.",
-              "I started with discovery, to understand the partner journey end to end and design how the Portal could teach and support daily operations in one place.",
-            ],
-          },
+          title: { pt: "O desafio", en: "The challenge" },
+          body: { pt: ["As parcerias de Home Equity e Auto cresceram, e o onboarding continuava manual: cada executivo de conta treinava os próprios parceiros do seu jeito. As mesmas dúvidas voltavam o tempo todo, e simular e criar um lead travavam."], en: ["Home Equity and Auto partnerships were growing, and onboarding was still manual: each account executive trained their own partners in their own way. The same questions kept coming back, and simulating and creating a lead were getting stuck."] },
+          role: { mine: [{ pt: "Conduzi o discovery de ponta a ponta: pesquisa, entrevistas e síntese.", en: "I led the discovery end to end: research, interviews, and synthesis." }, { pt: "Desenhei os fluxos, a arquitetura, as telas e o UI kit.", en: "I designed the flows, the architecture, the screens, and the UI kit." }, { pt: "Priorizei o que ia primeiro para desenvolvimento.", en: "I prioritized what went to development first." }], team: [{ pt: "Produto, Vendas, Performance e Gestão de Parceiros.", en: "Product, Sales, Performance, and Partner Management." }] },
         },
         { isVideo: true, src: PORTAL_DEMO_VIDEO, centered: true, width: 1280, loop: true, caption: { pt: "Protótipo do Portal em funcionamento.", en: "The Portal prototype in action." } },
-        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
         {
           num: "02",
-          title: { pt: "Objetivos do discovery", en: "Discovery goals" },
-          body: {
-            pt: [
-              "O recorte foi a jornada inteira: da prospecção (hunting) ao onboarding e ao relacionamento contínuo (farming).",
-            ],
-            en: [
-              "The scope was the whole journey: from prospecting (hunting) to onboarding and the ongoing relationship (farming).",
-            ],
-          },
+          title: { pt: "O que eu descobri", en: "What I found" },
+          body: { pt: ["Ouvi 5 executivos e 3 hunters, e 90 parceiros responderam à pesquisa. Todos apontaram a mesma causa: o suporte era fragmentado e dependia de pessoas. No Amplitude, vi queda nas simulações e na criação de leads de Home Equity."], en: ["I interviewed 5 executives and 3 hunters, and 90 partners answered the survey. All of them pointed to the same cause: support was fragmented and depended on people. In Amplitude, I saw a drop in Home Equity simulations and lead creation."] },
           items: [
-            { title: { pt: "Reduzir dependência", en: "Reduce dependency" }, desc: { pt: "Encontrar o que o parceiro poderia resolver sem acionar o executivo de conta.", en: "Find what partners could solve without calling their account executive." } },
-            { title: { pt: "Mapear dores", en: "Map pain points" }, desc: { pt: "Entender dores, necessidades e expectativas de executivos, hunters e parceiros.", en: "Understand the pains, needs, and expectations of executives, hunters, and partners." } },
-            { title: { pt: "Analisar dados", en: "Analyze data" }, desc: { pt: "Ver nos dados do Portal como as pessoas se comportavam e onde abandonavam o fluxo.", en: "Use Portal data to see how people behaved and where they dropped off." } },
-            { title: { pt: "Propor melhorias", en: "Propose improvements" }, desc: { pt: "Sugerir mudanças de produto para aumentar adoção, autonomia e geração de leads.", en: "Suggest product changes to increase adoption, autonomy, and lead generation." } },
-          ],
-        },
-        {
-          num: "03",
-          title: { pt: "Metodologia", en: "Methodology" },
-          body: {
-            pt: [
-              "Fiz o mapeamento da jornada (journey mapping) em todo o ciclo de vida do parceiro, procurando onde faltava informação, onde a operação travava e quais dúvidas se repetiam. Ouvi três públicos, e todos apontaram a mesma causa: o suporte era fragmentado e dependia de pessoas.",
-              "No Amplitude, vi queda nas simulações e na criação de leads de Home Equity, dois passos críticos para a receita.",
-            ],
-            en: [
-              "I mapped the journey across the full partner lifecycle, looking for missing information, operational bottlenecks, and recurring questions. I listened to three groups, and all of them pointed to the same cause: support was fragmented and depended on people.",
-              "In Amplitude, I saw a drop in Home Equity simulations and lead creation, two revenue-critical steps.",
-            ],
-          },
-          findings: [
-            { title: { pt: "Executivos", en: "Executives" }, desc: { pt: "Falaram de materiais desatualizados, regras de elegibilidade confusas e da dificuldade de saber se o parceiro tinha entendido.", en: "They mentioned outdated materials, confusing eligibility rules, and how hard it was to know whether partners had understood." }, verdict: { pt: "5 entrevistados", en: "5 interviewed" } },
-            { title: { pt: "Hunters", en: "Hunters" }, desc: { pt: "Pediram apresentações atualizadas, materiais fáceis de usar e mais clareza sobre o status das propostas.", en: "They asked for updated presentations, easy-to-use materials, and more clarity on proposal status." }, verdict: { pt: "3 entrevistados", en: "3 interviewed" } },
-            { title: { pt: "Pesquisa com parceiros", en: "Partner survey" }, desc: { pt: "Mediu o que os parceiros sabiam, a qualidade do onboarding e as dúvidas mais comuns sobre Auto e Home Equity.", en: "It measured what partners knew, the quality of onboarding, and the most common questions about Auto and Home Equity." }, verdict: { pt: "90 respondentes", en: "90 respondents" } },
+            { title: { pt: "Onboarding sem padrão", en: "No standard onboarding" }, desc: { pt: "O material mudava de executivo para executivo e muitas vezes estava desatualizado.", en: "Materials changed from one executive to another and were often outdated." } },
+            { title: { pt: "Status pouco visível", en: "Low status visibility" }, desc: { pt: "O parceiro não entendia as etapas, os documentos necessários nem os motivos de reprovação.", en: "Partners didn't understand the stages, the documents required, or the reasons for rejection." } },
+            { title: { pt: "Abandono em passos críticos", en: "Drop-off in critical steps" }, desc: { pt: "Simulação e criação de lead perdiam gente, com impacto direto na receita.", en: "Simulation and lead creation were losing people, with a direct impact on revenue." } },
+            { title: { pt: "Vontade de aprender sozinho", en: "Demand for self-learning" }, desc: { pt: "Executivos e parceiros pediram vídeos, guias e resumos de política.", en: "Executives and partners asked for videos, guides, and policy summaries." } },
           ],
         },
         { isImage: true, src: PARTNER_JOURNEY_IMG, centered: true, width: 1920, caption: { pt: "Jornada do parceiro em Home Equity, do primeiro contato comercial ao atendimento recorrente.", en: "The partner journey in Home Equity, from first commercial contact to ongoing support." } },
         {
-          num: "04",
-          title: { pt: "Principais insights", en: "Main insights" },
-          body: {
-            pt: [
-              "Cruzei os dados com as entrevistas e a pesquisa. A experiência do parceiro dependia demais de pessoas e pouco do produto.",
-            ],
-            en: [
-              "I cross-checked the data with the interviews and the survey. The partner experience depended too much on people and too little on the product.",
-            ],
-          },
-          items: [
-            { title: { pt: "Onboarding sem padrão", en: "No standard onboarding" }, desc: { pt: "O material de treinamento mudava de executivo para executivo, muitas vezes estava desatualizado e o parceiro raramente voltava a ele.", en: "Training materials changed from one executive to another, were often outdated, and partners rarely went back to them." } },
-            { title: { pt: "Vontade de aprender sozinho", en: "Demand for self-learning" }, desc: { pt: "Executivos e parceiros pediram vídeos, guias passo a passo, resumos de política e diretrizes comerciais.", en: "Executives and partners asked for videos, step-by-step guides, policy summaries, and commercial guidelines." } },
-            { title: { pt: "Status da proposta pouco visível", en: "Low visibility of proposal status" }, desc: { pt: "O parceiro tinha dificuldade para entender as etapas, os documentos necessários, a elegibilidade e os motivos de reprovação.", en: "Partners struggled to understand the stages, the documents required, eligibility, and the reasons for rejection." } },
-            { title: { pt: "Atrito em fluxos críticos", en: "Friction in critical flows" }, desc: { pt: "A simulação e a criação de lead tinham abandono alto, com impacto direto na receita.", en: "Simulation and lead creation had high drop-off, with a direct impact on revenue." } },
-            { title: { pt: "Alta rotatividade de executivos", en: "High executive turnover" }, desc: { pt: "Com a troca de executivos, o suporte ao parceiro ficava irregular.", en: "As executives changed, partner support became uneven." } },
+          num: "03",
+          title: { pt: "As decisões", en: "The decisions" },
+          body: { pt: [], en: [] },
+          decisions: [
+            { title: { pt: "Priorizar o formulário e o acompanhamento da proposta", en: "Prioritize the form and proposal tracking" }, why: { pt: "O discovery apontou quatro frentes: autoaprendizagem, permissões, transparência da proposta e relatórios. Priorizei pelo impacto no negócio e pela necessidade do parceiro.", en: "The discovery pointed to four areas: self-learning, permissions, proposal transparency, and reports. I prioritized by business impact and partner needs." }, cost: { pt: "O onboarding personalizado ficou para os próximos passos.", en: "Personalized onboarding was left for the next steps." } },
+            { title: { pt: "Um formulário de uma página, com 19 campos em vez de 31", en: "A one-page form, with 19 fields instead of 31" }, why: { pt: "Criar um lead era um passo crítico, com abandono alto.", en: "Creating a lead was a critical step, with high drop-off." }, cost: { pt: "Em Home Equity, pedimos também os dados do cônjuge: eles melhoram o lead e evitam retrabalho na análise de crédito.", en: "In Home Equity, we also ask for spouse data: it improves the lead and avoids rework in credit analysis." } },
+            { title: { pt: "Um UI kit modular para o Portal", en: "A modular UI kit for the Portal" }, why: { pt: "Outros designers integram seus produtos ao Portal. Com as mesmas peças, a linguagem visual se mantém.", en: "Other designers integrate their products into the Portal. With the same parts, the visual language holds." } },
           ],
         },
+        {
+          num: "04",
+          title: { pt: "A solução", en: "The solution" },
+          body: { pt: ["Lançamos o novo formulário, os dados do cônjuge, o envio de documentos, a listagem, o detalhe da proposta e a nova dashboard do agente."], en: ["We launched the new form, spouse data, document submission, the proposal listing, the proposal detail, and the new agent dashboard."] },
+        },
+        { isImage: true, src: PORTAL_SCREENS.criacao, zoomable: true, caption: { pt: "Criação de proposta: formulário em página única, com dados do cônjuge, e escolha do tipo de análise de crédito.", en: "Proposal creation: one-page form with spouse data, and the choice of credit analysis type." } },
+        { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
+        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
+        { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
+        { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
+        { isImage: true, src: UI_KIT_IMGS.fundamentos, zoomable: true, caption: { pt: "Fundamentos do UI kit: cores por função, tipografia e ícones.", en: "UI kit foundations: colors by role, typography, and icons." } },
+        { isImage: true, src: UI_KIT_IMGS.componentes, zoomable: true, caption: { pt: "Componentes e estados: campos, seleção, botões, envio de arquivo, tags de status, avisos, notificações e tabela.", en: "Components and states: fields, selection, buttons, file upload, status tags, toasts, notifications, and table." } },
+        { isImage: true, src: UI_KIT_IMGS.padroes, zoomable: true, caption: { pt: "Padrões do Portal: navegação por papel, andamento da proposta, card de proposta e painéis de dados.", en: "Portal patterns: navigation by role, proposal progress, proposal card, and data panels." } },
         {
           num: "05",
-          title: { pt: "Oportunidades identificadas", en: "Opportunities" },
-          body: {
-            pt: [
-              "O discovery apontou quatro frentes. Todas tiravam do executivo o peso de ser a única fonte de informação e controle.",
-            ],
-            en: [
-              "The discovery pointed to four areas. All of them took away from executives the burden of being the only source of information and control.",
-            ],
-          },
-          items: [
-            { title: { pt: "A. Hub de autoaprendizagem", en: "A. Self-learning hub" }, desc: { pt: "Um lugar com apresentações atualizadas, vídeos curtos (as \"pílulas de conhecimento\"), resumos de política, regras de elegibilidade, condições comerciais, checklists de documentos e scripts de venda. A informação fica igual para todos, e o parceiro depende menos do executivo.", en: "One place with updated presentations, short videos (\"knowledge pills\"), policy summaries, eligibility rules, commercial conditions, document checklists, and sales scripts. Everyone sees the same information, and partners rely less on executives." } },
-            { title: { pt: "B. Novo modelo de permissões", en: "B. New permission model" }, desc: { pt: "Quatro papéis para organizar a gestão do Portal conforme ele cresce: Admin da matriz, Admin de filial, Consultor/Agente e Desenvolvedor.", en: "Four roles to keep the Portal manageable as it grows: Head Office Admin, Branch Admin, Consultant/Agent, and Developer." } },
-            { title: { pt: "C. Transparência de proposta e status", en: "C. Proposal and status transparency" }, desc: { pt: "Todas as etapas em kanban, detalhe do funil, envio de documentos mais simples e motivos de reprovação com o próximo passo.", en: "Every stage on a kanban board, funnel detail, simpler document upload, and rejection reasons with the next step." } },
-            { title: { pt: "D. Relatórios e performance", en: "D. Reporting and performance" }, desc: { pt: "Originação, funil de leads (aprovados, em andamento, recusados), performance de crédito e histórico de comportamento. Tudo isso dependia de planilhas manuais, e a proposta era centralizar e automatizar no Portal.", en: "Origination, lead funnel (approved, in progress, declined), credit performance, and historical behavior. All of it depended on manual spreadsheets, and the proposal was to centralize and automate it in the Portal." } },
-          ],
-        },
-        {
-          num: "06",
-          title: { pt: "Resultados", en: "Results" },
-          body: {
-            pt: [
-              "Lançamos as cinco entregas abaixo e a nova dashboard do agente. O ganho mais direto veio do formulário, na conversão.",
-            ],
-            en: [
-              "We launched the five releases below and the new agent dashboard. The most direct gain came from the form, in conversion.",
-            ],
-          },
+          title: { pt: "O que aconteceu depois", en: "What happened next" },
+          body: { pt: ["O ganho mais direto veio do formulário. O parceiro também passou a depender menos do executivo na operação."], en: ["The most direct gain came from the form. Partners also came to rely less on executives for daily operations."] },
           stats: [
             { v: "+23 p.p.", l: { pt: "de conversão no funil de lead", en: "in lead funnel conversion" }, d: { pt: "De 60,8% para 83,8%", en: "From 60.8% to 83.8%" } },
             { v: "−12", l: { pt: "campos no formulário", en: "fields in the form" }, d: { pt: "De 31 para 19", en: "From 31 to 19" } },
           ],
           items: [
-            { title: { pt: "Formulário em uma página", en: "One-page form" }, desc: { pt: "O fluxo passou a caber em uma única página, com 19 campos em vez de 31. A conversão foi de 60,8% para 83,8%.", en: "The flow now fits on a single page, with 19 fields instead of 31. Conversion went from 60.8% to 83.8%." } },
-            { title: { pt: "Dados do cônjuge", en: "Spouse data" }, desc: { pt: "Em Home Equity, coletar esses dados melhora a qualidade do lead e evita retrabalho na análise de crédito.", en: "In Home Equity, collecting this data improves lead quality and avoids rework in credit analysis." } },
-            { title: { pt: "Envio de documentos", en: "Document submission" }, desc: { pt: "O parceiro anexa todos os documentos do cliente de uma vez e escolhe o tipo de cada um.", en: "Partners attach all of the client's documents at once and choose the type of each one." } },
-            { title: { pt: "Listagem de propostas", en: "Proposal listing" }, desc: { pt: "O parceiro acompanha as propostas sozinho, o que reduz dúvidas repetidas e retrabalho dos executivos.", en: "Partners track proposals on their own, which cuts repeated questions and rework for executives." } },
-            { title: { pt: "Detalhe da proposta", en: "Proposal detail" }, desc: { pt: "Mostra em que etapa a proposta está e o que falta para ela avançar.", en: "Shows which stage the proposal is in and what it still needs to move forward." } },
-          ],
-        },
-        { isImage: true, src: PORTAL_SCREENS.acompanhamento, zoomable: true, caption: { pt: "Proposta confirmada: o parceiro vê o próximo passo e o andamento de cada etapa.", en: "Proposal confirmed: the partner sees the next step and the progress of every stage." } },
-        { isImage: true, src: PORTAL_SCREENS.documentos, zoomable: true, caption: { pt: "Envio de documentos: todos os arquivos de uma vez, e o parceiro escolhe o tipo de cada um.", en: "Document submission: all files at once, and the partner chooses the type of each one." } },
-        { isImage: true, src: PORTAL_SCREENS.lista, zoomable: true, caption: { pt: "Listagem de propostas em lista, com resumo e ação pendente na própria linha.", en: "Proposal listing as a list, with summary and pending action in the row itself." } },
-        { isImage: true, src: PORTAL_SCREENS.kanban, zoomable: true, caption: { pt: "Listagem em grade: propostas por etapa, com as ações pendentes na primeira coluna.", en: "Listing as a board: proposals by stage, with pending actions in the first column." } },
-        {
-          num: "07",
-          title: { pt: "UI kit", en: "UI kit" },
-          body: {
-            pt: [
-              "Criei um UI kit próprio para o Portal do Parceiro. Os componentes são modulares, para que outros designers integrem seus produtos ao Portal com facilidade.",
-            ],
-            en: [
-              "I created a dedicated UI kit for the Partner Portal. Its components are modular, so other designers can easily integrate their products into the Portal.",
-            ],
-          },
-          items: [
-            { title: { pt: "Painéis de dados", en: "Data panels" }, desc: { pt: "Performance e relatórios para cada nível de gestão, do parceiro ao time de executivos.", en: "Performance and reports for each management level, from partners to the executive team." } },
-            { title: { pt: "Navegação por papel", en: "Navigation by role" }, desc: { pt: "O menu organiza o acesso conforme o papel de cada usuário no Portal.", en: "The menu organizes access according to each user's role in the Portal." } },
-            { title: { pt: "Componentes reutilizáveis", en: "Reusable components" }, desc: { pt: "Outros times de design usam as mesmas peças, e os novos produtos mantêm a linguagem visual do Portal.", en: "Other design teams use the same parts, and new products keep the Portal's visual language." } },
-          ],
-        },
-        { isImage: true, src: UI_KIT_IMGS.fundamentos, zoomable: true, caption: { pt: "Fundamentos do UI kit: cores por função, tipografia e ícones.", en: "UI kit foundations: colors by role, typography, and icons." } },
-        { isImage: true, src: UI_KIT_IMGS.componentes, zoomable: true, caption: { pt: "Componentes e estados: campos, seleção, botões, envio de arquivo, tags de status, avisos, notificações e tabela.", en: "Components and states: fields, selection, buttons, file upload, status tags, toasts, notifications, and table." } },
-        { isImage: true, src: UI_KIT_IMGS.padroes, zoomable: true, caption: { pt: "Padrões do Portal: navegação por papel, andamento da proposta, card de proposta e painéis de dados.", en: "Portal patterns: navigation by role, proposal progress, proposal card, and data panels." } },
-        {
-          num: "08",
-          title: { pt: "Próximos passos", en: "Next steps" },
-          body: {
-            pt: [
-              "A visão de longo prazo é um Portal que ensina, usa dados e dá autonomia ao parceiro.",
-            ],
-            en: [
-              "The long-term vision is a Portal that teaches, uses data, and gives partners autonomy.",
-            ],
-          },
-          items: [
-            { title: { pt: "Onboarding personalizado", en: "Personalized onboarding" }, desc: { pt: "Conteúdo e orientações diferentes para cada tipo de parceiro.", en: "Different content and guidance for each type of partner." } },
-            { title: { pt: "Evolução da dashboard", en: "Dashboard evolution" }, desc: { pt: "Mais visões de funil, KPIs e performance, com relatórios mais flexíveis.", en: "More funnel, KPI, and performance views, with more flexible reports." } },
-            { title: { pt: "Autonomia de ponta a ponta", en: "End-to-end autonomy" }, desc: { pt: "Mais clareza sobre as etapas e os motivos de negativa.", en: "More clarity on the stages and the reasons for rejection." } },
-          ],
-        },
-        {
-          num: "09",
-          title: { pt: "Impacto", en: "Impact" },
-          body: {
-            pt: [
-              "O discovery deu aos times uma visão comum do que o parceiro precisa e um roadmap de curto, médio e longo prazo. Com as entregas no ar, os ajustes guiados por dados aumentaram a conversão de leads.",
-              "Os parceiros passaram a depender menos dos executivos na operação, e o Portal ficou mais consistente e didático, com uma base mais fácil de escalar.",
-            ],
-            en: [
-              "The discovery gave teams a shared view of what partners need and a short-, mid-, and long-term roadmap. With the releases live, data-informed changes increased lead conversion.",
-              "Partners came to rely less on executives for daily operations, and the Portal became more consistent and educational, with a base that is easier to scale.",
-            ],
-          },
-        },
-        {
-          num: "10",
-          title: { pt: "Meu papel", en: "My role" },
-          body: {
-            pt: [
-              "Conduzi o discovery de ponta a ponta e desenhei a nova experiência do Portal.",
-            ],
-            en: [
-              "I led the discovery end to end and designed the new Portal experience.",
-            ],
-          },
-          items: [
-            { title: { pt: "Discovery", en: "Discovery" }, desc: { pt: "Planejei a pesquisa, conduzi o processo e fiz a síntese.", en: "I planned the research, ran the process, and did the synthesis." } },
-            { title: { pt: "Pesquisa", en: "Research" }, desc: { pt: "Análise de dados, entrevistas com stakeholders, pesquisa com parceiros e mapeamento da jornada.", en: "Data analysis, stakeholder interviews, a partner survey, and journey mapping." } },
-            { title: { pt: "Oportunidades e requisitos", en: "Opportunities and requirements" }, desc: { pt: "Defini o que a nova experiência do Portal precisava resolver.", en: "I defined what the new Portal experience needed to solve." } },
-            { title: { pt: "Fluxos e arquitetura", en: "Flows and architecture" }, desc: { pt: "Desenhei os fluxos, os modelos de interação e a arquitetura da informação.", en: "I designed the flows, interaction models, and information architecture." } },
-            { title: { pt: "Trabalho com outros times", en: "Working with other teams" }, desc: { pt: "Trabalhei com Produto, Vendas, Performance e Gestão de Parceiros.", en: "I worked with Product, Sales, Performance, and Partner Management." } },
-            { title: { pt: "Priorização", en: "Prioritization" }, desc: { pt: "Priorizei o que ia primeiro para desenvolvimento, pelo impacto no negócio e pela necessidade do parceiro.", en: "I prioritized what went to development first, based on business impact and partner needs." } },
+            { title: { pt: "Próximos passos", en: "Next steps" }, desc: { pt: "Onboarding diferente para cada tipo de parceiro, relatórios mais flexíveis e mais clareza sobre os motivos de negativa.", en: "Different onboarding for each type of partner, more flexible reports, and more clarity on the reasons for rejection." } },
+            { title: { pt: "Efeito no time", en: "Effect on the team" }, desc: { pt: "O discovery deu às áreas uma visão comum do parceiro e um roadmap de curto, médio e longo prazo.", en: "The discovery gave the teams a shared view of the partner and a short-, mid-, and long-term roadmap." } },
           ],
         },
       ],
@@ -919,7 +583,7 @@ const projects = [
   },
   { id: "nav-saude", big: { v: { pt: "4,9", en: "4.9" }, l: { pt: "na App Store hoje", en: "on the App Store today" } }, file: "nav-saude.app", company: "Dasa", year: "2020", isProtected: false, coverImage: NAVSAUDE_COVER_IMAGE, thumb: NAVSAUDE_THUMB,
     title: { pt: "Nav Saúde", en: "Nav Saúde" },
-    desc: { pt: "Discovery e MVP de uma plataforma de agendamento e compra de vacinas para a Dasa.", en: "Discovery and MVP for a vaccine scheduling and purchasing platform for Dasa." },
+    desc: { pt: "Muita gente não sabia qual vacina tomar. Da pesquisa ao MVP do agendamento, no ar até hoje.", en: "Many people didn't know which vaccine to take. From research to a scheduling MVP that is still live." },
     industry: { pt: "Saúde", en: "Health" },
     service: { pt: "Design de produto", en: "Product design" },
     solution: { pt: "Nav Saúde", en: "Nav Saúde" },
@@ -935,39 +599,20 @@ const projects = [
       sections: [
         {
           num: "01",
-          title: { pt: "Objetivos do projeto", en: "Project goals" },
-          body: {
-            pt: [
-              "Entender o cenário de vacinas no Brasil e na Dasa, mapear do que as pessoas precisavam e propor uma solução para o MVP, já pensando nas melhorias seguintes.",
-            ],
-            en: [
-              "Understand the vaccination scenario in Brazil and at Dasa, map what people needed, and propose a solution for the MVP, with the next improvements already in mind.",
-            ],
-          },
-          items: [
-            { title: { pt: "Panorama de vacinação", en: "Vaccination overview" }, desc: { pt: "Levantar como estava a vacinação no Brasil e na Dasa e alinhar o time em torno disso.", en: "Find out where vaccination stood in Brazil and at Dasa, and align the team around it." } },
-            { title: { pt: "Necessidades do cliente", en: "Client needs" }, desc: { pt: "Mapear necessidades, dores, ganhos e oportunidades de quem compra vacinas.", en: "Map the needs, pain points, gains, and opportunities of people who buy vaccines." } },
-            { title: { pt: "Solução para agora e para depois", en: "A solution for now and for later" }, desc: { pt: "Definir algo que servisse ao momento do produto e também à visão de futuro.", en: "Define something that fit both the product's current moment and its future vision." } },
-          ],
+          title: { pt: "O desafio", en: "The challenge" },
+          body: { pt: ["A Dasa queria crescer em vacinação e ser reconhecida pela melhor experiência. Faltava entender do que as pessoas precisavam e decidir o que caberia em um MVP, em plena pandemia."], en: ["Dasa wanted to grow in vaccination and be recognized for the best experience. We still had to understand what people needed and decide what would fit in an MVP, in the middle of the pandemic."] },
+          role: { mine: [{ pt: "Fui Staff Product Designer da concepção ao pós-lançamento.", en: "I was the Staff Product Designer from conception through post-launch." }, { pt: "Atuei na pesquisa, na definição do MVP e no desenho do fluxo de agendamento.", en: "I worked on the research, the MVP definition, and the design of the scheduling flow." }], team: [{ pt: "UX Research, PM e Tech Lead.", en: "UX Research, a PM, and a Tech Lead." }] },
         },
         { isImage: true, src: NAVSAUDE_SCREENS.vacinas, zoomable: true, caption: { pt: "Escolha das vacinas: convite na home, filtro por idade e mais de uma vacina no mesmo agendamento.", en: "Choosing vaccines: a prompt on the home screen, an age filter, and more than one vaccine in the same booking." } },
         { isImage: true, src: NAVSAUDE_SCREENS.unidade, zoomable: true, caption: { pt: "Unidade, data e horário: busca por endereço, preço por laboratório e horários de cada vacina.", en: "Unit, date, and time: address search, price per lab, and time slots for each vaccine." } },
         { isImage: true, src: NAVSAUDE_SCREENS.confirmacao, zoomable: true, caption: { pt: "Resumo, confirmação e o agendamento em destaque na home.", en: "Summary, confirmation, and the booking featured on the home screen." } },
         {
           num: "02",
-          title: { pt: "Processo", en: "Process" },
-          body: {
-            pt: [
-              "A pesquisa juntou dados quantitativos e qualitativos, em três etapas.",
-            ],
-            en: [
-              "The research combined quantitative and qualitative data, in three stages.",
-            ],
-          },
-          items: [
-            { title: { pt: "Levantamento de dados", en: "Data gathering" }, desc: { pt: "Analytics do e-commerce e do agendamento de vacinas, NPS, CRM, benchmark e desk research.", en: "E-commerce and vaccine-scheduling analytics, NPS, CRM, benchmarking, and desk research." } },
-            { title: { pt: "Entrevistas e iterações", en: "Interviews and iterations" }, desc: { pt: "Entrevistas com os times de e-commerce e de operação de vacinas, pesquisa qualitativa com 6 pessoas que compraram vacinas e quantitativa com 6.500 pessoas no Lavoisier e no Delboni.", en: "Interviews with the e-commerce and vaccine operations teams, qualitative research with 6 people who had bought vaccines, and quantitative research with 6,500 people at Lavoisier and Delboni." } },
-            { title: { pt: "Consolidação", en: "Consolidation" }, desc: { pt: "Juntamos o que aprendemos sobre os usuários e os problemas da operação, definimos as soluções futuras e o que caberia naquele momento.", en: "We brought together what we learned about users and operational problems, then defined the future solutions and what would fit at that moment." } },
+          title: { pt: "O que a pesquisa mostrou", en: "What the research showed" },
+          body: { pt: ["Conversamos com 6 pessoas que compraram vacinas e com os times de e-commerce e operação, e 6.500 pessoas responderam à pesquisa no Lavoisier e no Delboni. O que mais atrapalhava era não saber qual vacina tomar e encaixar na agenda."], en: ["We talked to 6 people who had bought vaccines and to the e-commerce and operations teams, and 6,500 people answered the survey at Lavoisier and Delboni. What got in the way most was not knowing which vaccine to take and fitting it into their schedule."] },
+          stats: [
+            { v: "45%", l: { pt: "querem clareza de quais vacinas tomar antes de comprar", en: "want to be clear on which vaccines to take before buying" } },
+            { v: "25%", l: { pt: "garantem estar com a vacina em dia", en: "are sure their vaccines are up to date" } },
           ],
         },
         {
@@ -991,60 +636,6 @@ const projects = [
           caption: { pt: "Em 2020, a cobertura caiu nas 11 capitais. No total, foi 34% menor que em 2019. Valores acima de 100% aparecem quando as doses aplicadas passam da população estimada.", en: "In 2020, coverage fell in all 11 capitals. Overall, it was 34% lower than in 2019. Values above 100% appear when the doses given exceed the estimated population." },
         },
         {
-          num: "03",
-          title: { pt: "Pesquisa: vacinas no Brasil", en: "Research: vaccines in Brazil" },
-          body: {
-            pt: [
-              "Três achados orientaram a estratégia de conscientização e o desenho do agendamento.",
-            ],
-            en: [
-              "Three findings guided the awareness strategy and the design of the scheduling journey.",
-            ],
-          },
-          findings: [
-            { title: { pt: "Qual vacina tomar?", en: "Which vaccine should I take?" }, desc: { pt: "A vacina certa depende da idade, e muita gente não sabe que precisa se imunizar em todas as fases da vida, inclusive entre a infância e a terceira idade.", en: "The right vaccine depends on age, and many people don't know they need immunization at every stage of life, including the years between childhood and old age." }, verdict: { pt: "Falta de clareza", en: "Lack of clarity" } },
-            { title: { pt: "Calendário de vacinação complexo", en: "A complex vaccination calendar" }, desc: { pt: "Metade dos brasileiros não verifica se a carteirinha está em dia, e uma em cada cinco pessoas só pensa nisso quando o médico pede ou em epidemias e pandemias. Fonte: IBOPE Inteligência para a Pfizer, 2020.", en: "Half of Brazilians don't check whether their vaccination card is up to date, and one in five only thinks about it when a doctor asks or during epidemics and pandemics. Source: IBOPE Inteligência for Pfizer, 2020." }, verdict: { pt: "Baixo acompanhamento", en: "Low follow-through" } },
-            { title: { pt: "Falsa sensação de segurança", en: "A false sense of safety" }, desc: { pt: "Como doenças, epidemias e surtos deixaram de ser visíveis no dia a dia, parte da população não vê motivo para se vacinar.", en: "Since diseases, epidemics, and outbreaks are no longer visible in everyday life, part of the population sees no reason to get vaccinated." }, verdict: { pt: "Baixa percepção de risco", en: "Low risk perception" } },
-          ],
-        },
-        {
-          num: "04",
-          title: { pt: "OKRs", en: "OKRs" },
-          body: {
-            pt: [
-              "O projeto respondia a três objetivos de negócio de longo prazo.",
-            ],
-            en: [
-              "The project answered to three long-term business objectives.",
-            ],
-          },
-          items: [
-            { title: { pt: "Liderança", en: "Leadership" }, desc: { pt: "Ser a maior empresa de vacinação do país.", en: "Be the country's largest vaccination company." } },
-            { title: { pt: "Experiência do cliente", en: "Customer experience" }, desc: { pt: "Ser reconhecida pela melhor experiência em vacinação.", en: "Be recognized for the best vaccination experience." } },
-            { title: { pt: "Diversificação de receita", en: "Revenue diversification" }, desc: { pt: "Abrir novas frentes de vacinação, em B2B e B2C.", en: "Open new vaccination revenue streams, in B2B and B2C." } },
-          ],
-        },
-        {
-          num: "05",
-          title: { pt: "Benchmark", en: "Benchmark" },
-          body: {
-            pt: [
-              "Estas funcionalidades se repetiam entre os principais players de vacinação e ajudaram a priorizar o MVP.",
-            ],
-            en: [
-              "These features kept appearing across the main vaccination players and helped us prioritize the MVP.",
-            ],
-          },
-          items: [
-            { title: { pt: "Vacinação domiciliar", en: "At-home vaccination" }, desc: { pt: "A pessoa recebe a vacina em casa.", en: "People get the vaccine at home." } },
-            { title: { pt: "Conferência da carteirinha", en: "Vaccine record check" }, desc: { pt: "Mostra quais vacinas já foram tomadas e quais estão em dia.", en: "Shows which vaccines have been taken and which are up to date." } },
-            { title: { pt: "Compra por categoria", en: "Purchase by category" }, desc: { pt: "Filtro por tipo, como infantil, viagem ou gripe.", en: "Filter by type, such as children's, travel, or flu." } },
-            { title: { pt: "Combos de vacina", en: "Vaccine bundles" }, desc: { pt: "Mais de uma vacina em uma única compra.", en: "More than one vaccine in a single purchase." } },
-            { title: { pt: "Compra para outra pessoa", en: "Buying for someone else" }, desc: { pt: "Agendar e pagar a vacina de filhos e familiares.", en: "Schedule and pay for a child's or family member's vaccine." } },
-            { title: { pt: "Pagamento flexível", en: "Flexible payment" }, desc: { pt: "Pagar na hora, no local, ou antes, online.", en: "Pay on site or in advance, online." } },
-          ],
-        },
-        {
           isMatrix: true,
           heads: [{ pt: "Agendamento online (nós)", en: "Online scheduling (us)" }, "Beep", { pt: "E-commerce de vacinas", en: "Vaccine e-commerce" }, "Sabin", "Hermes Pardini", "isalab"],
           rows: [
@@ -1062,94 +653,26 @@ const projects = [
           caption: { pt: "O Beep cobria quase tudo. No nosso agendamento faltavam app, calendário, compra por categoria e compra para outra pessoa.", en: "Beep covered almost everything. Our scheduling lacked an app, a calendar, purchase by category, and buying for someone else." },
         },
         {
-          num: "06",
-          title: { pt: "Nosso usuário", en: "Our user" },
-          body: {
-            pt: [
-              "Quem agenda vacina ainda usa os canais tradicionais, mas está pronto para o digital.",
-            ],
-            en: [
-              "People who schedule vaccines still use traditional channels, but they are ready for digital.",
-            ],
-          },
-          items: [
-            { title: { pt: "Canal de agendamento", en: "Scheduling channel" }, desc: { pt: "Primeiro vai pessoalmente, depois liga e só por último usa o site da clínica ou do laboratório.", en: "They go in person first, then call, and only then use the clinic's or lab's website." } },
-            { title: { pt: "Para quem agenda", en: "Who they schedule for" }, desc: { pt: "Marca a própria vacina primeiro. Para os filhos, o agendamento costuma ser sazonal.", en: "They schedule their own vaccine first. For children, scheduling tends to be seasonal." } },
-            { title: { pt: "Critérios de escolha", en: "Selection criteria" }, desc: { pt: "Decide por localização, data, horário e disponibilidade da vacina.", en: "They decide based on location, date, time, and vaccine availability." } },
+          num: "03",
+          title: { pt: "As decisões", en: "The decisions" },
+          body: { pt: ["Definimos dez features para o MVP. Estas três respondem direto à pesquisa."], en: ["We defined ten features for the MVP. These three answer the research directly."] },
+          decisions: [
+            { title: { pt: "Começar pela idade", en: "Start with age" }, why: { pt: "A vacina certa depende da idade, e muita gente não sabe que precisa se imunizar em todas as fases da vida.", en: "The right vaccine depends on age, and many people don't know they need immunization at every stage of life." } },
+            { title: { pt: "Mais de uma vacina no mesmo agendamento", en: "More than one vaccine in the same booking" }, why: { pt: "Quem trabalha e tem filhos vive conciliando horários.", en: "People with jobs and children are always juggling schedules." } },
+            { title: { pt: "Unidade, data e horário na mesma etapa", en: "Unit, date, and time in the same step" }, why: { pt: "As pessoas decidem por localização, data, horário e disponibilidade da vacina.", en: "People decide based on location, date, time, and vaccine availability." } },
           ],
         },
         {
-          num: "07",
-          title: { pt: "Necessidades", en: "Needs" },
-          body: {
-            pt: [
-              "A pesquisa quantitativa confirmou as entrevistas: o que mais atrapalha é a falta de clareza e de organização.",
-            ],
-            en: [
-              "The quantitative research confirmed the interviews: what gets in the way most is a lack of clarity and organization.",
-            ],
-          },
-          stats: [
-            { v: "45%", l: { pt: "querem clareza de quais vacinas tomar antes de comprar", en: "want to be clear on which vaccines to take before buying" } },
-            { v: "25%", l: { pt: "garantem estar com a vacina em dia", en: "are sure their vaccines are up to date" } },
-          ],
-          items: [
-            { title: { pt: "Conscientização", en: "Awareness" }, desc: { pt: "Sem saber quais vacinas são indicadas em cada momento, fica difícil decidir a compra.", en: "Without knowing which vaccines are indicated at each moment, it's hard to decide what to buy." } },
-            { title: { pt: "Organização e planejamento", en: "Organization and planning" }, desc: { pt: "Quem trabalha e tem filhos vive conciliando horários. O agendamento precisa respeitar esse tempo.", en: "People with jobs and children are always juggling schedules. Booking has to respect their time." } },
-            { title: { pt: "Segurança", en: "Safety" }, desc: { pt: "Na pandemia, havia receio de ir ao laboratório sem necessidade e dúvida se a vacina indicada era mesmo a certa.", en: "During the pandemic, people were wary of visiting a lab unnecessarily and unsure whether the vaccine indicated was really the right one." } },
-          ],
-        },
-        {
-          num: "08",
-          title: { pt: "Features do MVP", en: "MVP features" },
-          body: {
-            pt: [
-              "Com base na pesquisa e no benchmark, definimos dez features para o MVP.",
-            ],
-            en: [
-              "Based on the research and the benchmark, we defined ten features for the MVP.",
-            ],
-          },
-          items: [
-            { title: { pt: "Filtro por idade", en: "Age filter" }, desc: { pt: "Mostra as vacinas indicadas para cada faixa etária.", en: "Shows the vaccines indicated for each age group." } },
-            { title: { pt: "Mais de uma vacina", en: "More than one vaccine" }, desc: { pt: "Todas no mesmo agendamento.", en: "All in the same booking." } },
-            { title: { pt: "Busca por endereço ou CEP", en: "Search by address or zip code" }, desc: { pt: "Encontra as unidades a partir do endereço ou do CEP cadastrado.", en: "Finds units from the registered address or zip code." } },
-            { title: { pt: "Filtrar e ordenar", en: "Filter and sort" }, desc: { pt: "Refina a lista de unidades disponíveis.", en: "Refines the list of available units." } },
-            { title: { pt: "Laboratório, data e horário", en: "Lab, date, and time" }, desc: { pt: "A pessoa escolhe onde e quando se vacinar.", en: "People choose where and when to get vaccinated." } },
-            { title: { pt: "Resumo do agendamento", en: "Booking summary" }, desc: { pt: "Reúne os dados do agendamento e do pagamento.", en: "Brings together booking and payment details." } },
-            { title: { pt: "Comprovante", en: "Confirmation" }, desc: { pt: "Aparece assim que o agendamento é concluído.", en: "Appears as soon as the booking is complete." } },
-            { title: { pt: "Adicionar ao calendário", en: "Add to calendar" }, desc: { pt: "Leva a vacinação para o calendário pessoal.", en: "Adds the vaccination to a personal calendar." } },
-            { title: { pt: "Compartilhar", en: "Share" }, desc: { pt: "Envia os detalhes do agendamento para outra pessoa.", en: "Sends the booking details to someone else." } },
-            { title: { pt: "Card na home", en: "Card on the home screen" }, desc: { pt: "Mantém o próximo agendamento visível na home.", en: "Keeps the next booking visible on the home screen." } },
-          ],
-        },
-        {
-          num: "09",
-          title: { pt: "Resultado", en: "Outcome" },
-          body: {
-            pt: [
-              "O MVP foi lançado, e o aplicativo continua no ar. Hoje o Nav Dasa também reúne exames e consultas, e marcar vacinas segue entre as funções.",
-            ],
-            en: [
-              "The MVP launched, and the app is still live. Nav Dasa now also covers exams and medical appointments, and scheduling vaccines is still one of its features.",
-            ],
-          },
+          num: "04",
+          title: { pt: "O que aconteceu depois", en: "What happened next" },
+          body: { pt: ["O MVP foi lançado, e o aplicativo continua no ar. Marcar vacinas segue entre as funções."], en: ["The MVP launched, and the app is still live. Scheduling vaccines is still one of its features."] },
           stats: [
             { v: { pt: "4,9", en: "4.9" }, l: { pt: "é a nota do Nav Dasa na App Store do Brasil", en: "is Nav Dasa's rating on the Brazilian App Store" }, d: { pt: "De 0 a 5, em dezembro de 2026", en: "Out of 5, in December 2026" } },
             { v: { pt: "31 mil", en: "31K" }, l: { pt: "avaliações na App Store do Brasil", en: "ratings on the Brazilian App Store" }, d: { pt: "Em dezembro de 2026", en: "In December 2026" } },
           ],
-        },
-        {
-          num: "10",
-          title: { pt: "Meu papel", en: "My role" },
-          body: {
-            pt: [
-              "Fui Staff Product Designer do Nav Saúde desde a concepção do produto até o pós-lançamento. Atuei na pesquisa, na definição do MVP e no desenho do fluxo de agendamento, ao lado de UX Research, PM e Tech Lead.",
-            ],
-            en: [
-              "I was the Staff Product Designer on Nav Saúde from the product's conception through post-launch. I worked on the research, the MVP definition, and the design of the scheduling flow, alongside UX Research, a PM, and a Tech Lead.",
-            ],
-          },
+          items: [
+            { title: { pt: "Limite", en: "Limit" }, desc: { pt: "A nota é do aplicativo atual, que também reúne exames e consultas. Ela não mede só o agendamento de vacinas.", en: "The rating is for the current app, which also covers exams and appointments. It doesn't measure vaccine scheduling alone." } },
+          ],
         },
       ],
     },
@@ -1728,6 +1251,15 @@ function csSection(s) {
       </div>`;
   }
 
+  if (s.role) {
+    const col = (label, arr) => `<div class="rolecol"><p class="lbl mb-3">${label}</p><ul>${arr.map((x) => `<li>${x[lang]}</li>`).join("")}</ul></div>`;
+    extra += `
+      <div class="role mt-8 mb-4">
+        ${col(lang === "pt" ? "O que foi meu" : "What was mine", s.role.mine)}
+        ${col(lang === "pt" ? "Com quem" : "Who with", s.role.team)}
+      </div>`;
+  }
+
   if (s.findings) {
     extra += `
       <div class="grid grid-cols-1 gap-3 mb-4">
@@ -1743,6 +1275,25 @@ function csSection(s) {
           .join("")}
       </div>
       ${s.signal ? `<p class="text-[16px] text-[var(--muted)] italic">${s.signal[lang]}</p>` : ""}`;
+  }
+
+  if (s.decisions) {
+    extra += `
+      <ol class="decisions mb-4">
+        ${s.decisions
+          .map(
+            (d, i) => `
+          <li>
+            <span class="dn" aria-hidden="true">${i + 1}</span>
+            <div>
+              <h4>${d.title[lang]}</h4>
+              <p><b>${lang === "pt" ? "Por quê:" : "Why:"}</b> ${d.why[lang]}</p>
+              ${d.cost ? `<p><b>${lang === "pt" ? "O que isso implicou:" : "What it meant:"}</b> ${d.cost[lang]}</p>` : ""}
+            </div>
+          </li>`
+          )
+          .join("")}
+      </ol>`;
   }
 
   if (s.stats) {
