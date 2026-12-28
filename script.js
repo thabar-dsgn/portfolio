@@ -727,7 +727,7 @@ const career = [
   { co: "Creditas", when: { pt: "jul 2022 – set 2025", en: "Jul 2022 – Sep 2025" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Unidade B2B: Portal do Parceiro e redesign da homepage.", en: "B2B unit: Partner Portal and homepage redesign." } },
   { co: "ADPList", when: { pt: "mai 2022 – out 2023", en: "May 2022 – Oct 2023" }, role: { pt: "Mentora de Design", en: "Design Mentor" }, d: { pt: "Mentorias de carreira e portfólio para designers.", en: "Career and portfolio mentoring for designers." } },
   { co: "Dasa", when: { pt: "jul 2020 – jun 2022", en: "Jul 2020 – Jun 2022" }, role: { pt: "Staff Product Designer", en: "Staff Product Designer" }, d: { pt: "Nav Saúde: discovery e MVP de agendamento e compra de vacinas.", en: "Nav Saúde: discovery and MVP for vaccine scheduling and purchase." } },
-  { co: "Neon", when: { pt: "nov 2018 – abr 2020", en: "Nov 2018 – Apr 2020" }, role: { pt: "Senior Product Designer", en: "Senior Product Designer" }, d: { pt: "Produto digital de banco.", en: "Digital banking product." } },
+  { co: "Neon", when: { pt: "nov 2018 – abr 2020", en: "Nov 2018 – Apr 2020" }, role: { pt: "Senior Product Designer", en: "Senior Product Designer" }, d: { pt: "Designer responsável pelo produto de cartão de crédito.", en: "Designer responsible for the credit card product." } },
   { co: "Bradesco", when: { pt: "mai – nov 2018", en: "May – Nov 2018" }, role: { pt: "UX/IA Designer", en: "UX/IA Designer" }, d: { pt: "Arquitetura de informação e UX.", en: "Information architecture and UX." } },
 ];
 
